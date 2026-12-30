@@ -1,0 +1,184 @@
+\documentclass[tikz,border=2pt]{standalone}
+\usepackage{newtxtext,newtxmath}
+\usepackage{xcolor}
+\usetikzlibrary{arrows.meta, calc, positioning, shapes.geometric, shapes.misc}
+
+% =========================================================================
+% Anti-Leakage Source-Recording Protocol & Exchangeability Scope
+% Native 7.15 in (18.15 cm) 1:1 Print Canvas — ALL fonts >= 7.2 pt!
+% ALL border-straddling titles uniformly use pure white background (fill=white).
+% =========================================================================
+\definecolor{tfContainer}{HTML}{FFFFFF}
+\definecolor{tfContainerBd}{HTML}{1A1A1A}
+\definecolor{tfSubBg}{HTML}{F3F3F6}
+\definecolor{tfSubBd}{HTML}{64748B}
+\definecolor{tfPeach}{HTML}{FCE6D2}
+\definecolor{tfSky}{HTML}{D5EAF8}
+\definecolor{tfYellow}{HTML}{FBF2CE}
+\definecolor{tfRose}{HTML}{F8E1E4}
+\definecolor{tfMint}{HTML}{D9F0DC}
+\definecolor{tfLavender}{HTML}{E2DDF5}
+\definecolor{tfTeal}{HTML}{D3EEEB}
+\definecolor{tfStone}{HTML}{E9EDF2}
+\definecolor{tfInk}{HTML}{1A1A1A}
+\definecolor{tfMuted}{HTML}{4A5568}
+\definecolor{tfStroke}{HTML}{2D3748}
+\definecolor{sgRed}{HTML}{B91C1C}
+\definecolor{sgBg}{HTML}{FEE2E2}
+\definecolor{edgePass}{HTML}{2E7D32}
+\definecolor{edgeFail}{HTML}{B84A39}
+
+\tikzset{
+    >={Stealth[length=2.1mm, width=1.45mm]},
+    tfcontainer/.style={rounded corners=5.5pt, fill=tfContainer, draw=tfContainerBd, line width=0.90pt},
+    tfsubbox/.style={rounded corners=4.5pt, fill=tfSubBg, draw=tfSubBd, line width=0.78pt, dashed},
+    tfblock/.style={
+        rectangle, rounded corners=3.0pt, fill=#1, draw=tfStroke, line width=0.82pt,
+        align=center, inner xsep=3.2pt, inner ysep=2.8pt, text=tfInk,
+        font=\fontsize{7.4}{8.4}\selectfont,
+    },
+    tfpill/.style={
+        rounded rectangle, fill=#1, draw=tfStroke, line width=0.80pt,
+        align=center, inner xsep=5.2pt, inner ysep=2.2pt, text=tfInk,
+        font=\fontsize{7.2}{8.0}\selectfont\bfseries,
+    },
+    tfdb/.style={
+        cylinder, cylinder uses custom fill, cylinder body fill=#1, cylinder end fill=#1!82!white,
+        shape border rotate=90, aspect=0.22, draw=tfStroke, line width=0.82pt,
+        align=center, inner xsep=2.8pt, inner ysep=2.6pt, text=tfInk,
+        font=\fontsize{7.2}{8.2}\selectfont,
+    },
+    tfopw/.style={
+        circle, fill=white, draw=tfStroke, line width=0.90pt, minimum size=0.80cm,
+        inner sep=0pt, text=tfInk, font=\fontsize{7.4}{8.0}\selectfont\bfseries,
+    },
+    tfsg/.style={
+        rounded rectangle, fill=sgBg, draw=sgRed, line width=0.90pt,
+        align=center, inner xsep=4.8pt, inner ysep=1.8pt, text=sgRed,
+        font=\fontsize{7.2}{7.8}\selectfont\bfseries,
+    },
+    tfarr/.style={->, line width=1.12pt, color=tfStroke, rounded corners=0pt},
+    tfarrpass/.style={->, line width=1.20pt, color=edgePass, rounded corners=0pt},
+    tflinefail/.style={line width=1.14pt, dashed, color=edgeFail, rounded corners=0pt},
+    tfarrfail/.style={->, line width=1.14pt, dashed, color=edgeFail, rounded corners=0pt},
+    tflblon/.style={font=\fontsize{7.2}{8.0}\selectfont, text=tfInk, fill=#1, inner sep=1.8pt},
+}
+
+\newcommand{\btitle}[1]{{\fontsize{7.6}{8.6}\selectfont\bfseries #1}}
+\newcommand{\bsub}[1]{{\fontsize{7.2}{8.0}\selectfont #1}}
+
+\begin{document}
+\begin{tikzpicture}[font=\rmfamily]
+
+% =========================================================================
+% STAGE 1 (COL 1: x = 0.00..5.15, y = 0.00..7.10) — OFFICIAL CULANE AUDIT
+% =========================================================================
+\draw[tfcontainer] (0.00, 0.00) rectangle (5.15, 7.10);
+\node[tflblon=white, anchor=west, font=\fontsize{8.0}{9.0}\selectfont\bfseries] at (0.28, 7.10)
+    {Stage 1: CULane Audit (759 Clips)};
+
+\draw[tfsubbox] (0.20, 0.28) rectangle (4.95, 6.68);
+
+\node[tfpill=tfSky] (drv23) at (1.02, 6.08) {Drv 23};
+\node[tfpill=tfLavender] (drv161) at (2.57, 6.08) {Drv 161};
+\node[tfpill=tfTeal] (drv182) at (4.12, 6.08) {Drv 182};
+\node[font=\fontsize{7.2}{8.0}\selectfont, text=tfMuted] at (2.57, 5.50) {98,555 fr $\cdot$ 34 sessions (3 drivers)};
+
+% Leakage-Discovery Card
+\draw[rounded corners=3.5pt, fill=tfStone, draw=tfStroke, line width=0.80pt] (0.36, 2.52) rectangle (4.79, 5.10);
+\node[font=\fontsize{7.4}{8.2}\selectfont\bfseries, text=sgRed] at (2.57, 4.78) {Contiguous May 17 Session};
+
+\node[tfblock=tfSky, minimum width=1.86cm, text width=1.70cm, minimum height=0.88cm] (otrain) at (1.42, 3.92)
+    {\btitle{drv23 Train}\\[-0.5pt]\bsub{08:35--08:38}};
+\draw[sgRed, line width=1.15pt, dashed] (2.52, 3.24) -- (2.52, 4.44);
+\node[tfblock=tfRose, draw=sgRed, minimum width=1.92cm, text width=1.76cm, minimum height=0.88cm] (oval) at (3.68, 3.92)
+    {{\fontsize{7.5}{8.4}\selectfont\bfseries\color{sgRed} Official Val}\\[-0.5pt]{\fontsize{7.2}{8.0}\selectfont\color{sgRed} 08:38--11:19}};
+
+\node[tfsg] at (2.57, 2.86) {0-min gap (0 clip overlap)};
+
+\node[tfblock=tfYellow, minimum width=4.42cm, text width=4.18cm, minimum height=1.10cm] (repool) at (2.57, 1.24)
+    {\btitle{Re-Pool by Gap $\ge 5\,\mathrm{min}$}\\[1.5pt]\bsub{34 Session-Disjoint Sessions}};
+\draw[tfarr] (2.57, 2.52) -- (repool.north);
+
+% =========================================================================
+% STAGE 2 (COL 2: x = 5.72..11.24, y = 0.00..7.10) — ZERO-OVERLAP MACRO SPLIT
+% =========================================================================
+\draw[tfcontainer] (5.72, 0.00) rectangle (11.24, 7.10);
+\node[tflblon=white, anchor=west, font=\fontsize{8.0}{9.0}\selectfont\bfseries] at (5.98, 7.10)
+    {Stage 2: Zero-Overlap Splits};
+
+\draw[tfsubbox] (5.92, 0.28) rectangle (11.04, 6.68);
+
+% Track A (D_train)
+\node[tfdb=tfSky, minimum width=1.40cm, minimum height=1.06cm] (dtr) at (6.78, 5.56)
+    {\btitle{$\mathcal{D}_{\text{train}}$}\\[-0.5pt]\bsub{20 sess.}};
+\node[tfblock=tfPeach, minimum width=1.28cm, text width=1.14cm, minimum height=0.82cm] (dhash) at (8.54, 5.56)
+    {\btitle{dHash$\le$4}\\[-0.5pt]\bsub{$-33.2\%$}};
+\node[tfblock=tfSky, minimum width=1.28cm, text width=1.14cm, minimum height=0.82cm] (oof3) at (10.26, 5.56)
+    {\btitle{34k fr}\\[-0.5pt]\bsub{Strict OOF}};
+\draw[tfarr] (dtr.east) -- (dhash.west);
+\draw[tfarr] (dhash.east) -- (oof3.west);
+
+% Track B (D_select)
+\node[tfdb=tfLavender, minimum width=1.50cm, minimum height=1.06cm] (dsel) at (6.84, 3.52)
+    {\btitle{$\mathcal{D}_{\text{select}}$}\\[-0.5pt]\bsub{5 sess.}};
+\node[tfblock=tfLavender, minimum width=2.84cm, text width=2.64cm, minimum height=0.86cm] (sel_ops) at (9.42, 3.52)
+    {\btitle{Select $\cdot$ Platt $\cdot$ EMA $\beta$}\\[-0.5pt]\bsub{17,418 fr (all 3 drivers)}};
+\draw[tfarr] (dsel.east) -- (sel_ops.west);
+
+% Track C (D_eval_pool)
+\node[tfdb=tfYellow, minimum width=1.50cm, minimum height=1.06cm] (deval) at (6.84, 1.24)
+    {\btitle{$\mathcal{D}_{\text{eval}}$}\\[-0.5pt]\bsub{9 sess.}};
+\node[tfopw] (split50) at (9.42, 1.24) {50/50};
+\node[font=\fontsize{7.2}{7.8}\selectfont, text=tfMuted] at (9.42, 0.56) {100 random draws};
+\draw[tfarr] (deval.east) -- (split50.west);
+
+\draw[tfarr] (repool.east) -- (5.44, 1.24) |- (dtr.west);
+\draw[tfarr] (5.44, 1.24) |- (dsel.west);
+\draw[tfarr] (5.44, 1.24) -- (deval.west);
+
+% =========================================================================
+% STAGE 3 (COL 3: x = 11.78..18.10, y = 0.00..7.10) — GUARANTEE VS OOD SCOPE
+% =========================================================================
+\draw[tfcontainer] (11.78, 0.00) rectangle (18.10, 7.10);
+\node[tflblon=white, anchor=west, font=\fontsize{8.0}{9.0}\selectfont\bfseries] at (12.04, 7.10)
+    {Stage 3: Guarantee vs.\ OOD Scope};
+
+% Top Peach Sub-Zone: External Shift Audits (x = 12.24..17.90, center = 15.07)
+\draw[rounded corners=4.5pt, fill=tfPeach!38!white, draw=edgeFail, dashed, line width=0.84pt]
+    (12.24, 4.18) rectangle (17.90, 6.68);
+\node[tflblon=white, anchor=center, text=edgeFail, font=\fontsize{7.4}{8.2}\selectfont\bfseries] at (15.07, 6.68)
+    {External Shifts (Empirical — No Guarantee)};
+
+\node[tfdb=tfPeach, minimum width=1.60cm, minimum height=1.28cm] (ext1) at (13.14, 5.36)
+    {\btitle{CULane}\\[-0.5pt]\bsub{34.7k Test}\\[-0.5pt]\bsub{37/100/193}};
+\node[tfdb=tfPeach, minimum width=1.60cm, minimum height=1.28cm] (ext2) at (15.07, 5.36)
+    {\btitle{CULane-C}\\[-0.5pt]\bsub{800 fr (0 cr)}\\[-0.5pt]\bsub{26 shifts}};
+\node[tfdb=tfPeach, minimum width=1.60cm, minimum height=1.28cm] (ext3) at (17.00, 5.36)
+    {\btitle{VIL-100}\\[-0.5pt]\bsub{2k / 20 vid}\\[-0.5pt]\bsub{3 modes}};
+
+% Bottom Green Sub-Zone: Within-Pool Clip Exchangeability (x = 12.24..17.90, center = 15.07)
+\draw[rounded corners=4.5pt, fill=tfMint!38!white, draw=edgePass, dashed, line width=0.84pt]
+    (12.24, 0.28) rectangle (17.90, 2.90);
+\node[tflblon=white, anchor=center, text=edgePass, font=\fontsize{7.4}{8.2}\selectfont\bfseries] at (15.07, 2.90)
+    {Within-Pool Exchangeability ($\mathcal{D}_{\text{cal}}\to\mathcal{D}_{\text{test\_in}}$)};
+
+\node[tfdb=tfTeal, minimum width=2.08cm, minimum height=1.26cm] (dcal) at (13.52, 1.24)
+    {\btitle{$\mathcal{D}_{\text{cal}}$ (118 act.)}\\[-0.5pt]\bsub{15,033 fr}\\[-0.5pt]\bsub{Fit $\hat{\lambda}_\alpha,\,\hat{q}$}};
+\node[tfdb=tfMint, minimum width=2.08cm, minimum height=1.26cm] (dti) at (16.64, 1.24)
+    {\btitle{$\mathcal{D}_{\text{test\_in}}$ (118)}\\[-0.5pt]\bsub{15,166 fr}\\[-0.5pt]\bsub{Audit $\mathbb{E}[L_V]$}};
+
+\draw[tfarr] (split50.east) -- (dcal.west);
+\draw[tfarrpass] (dcal.east) -- (dti.west);
+\node[tflblon=tfMint!38!white, text=edgePass, font=\fontsize{7.2}{7.8}\selectfont\bfseries] at (15.08, 1.62) {Exch.};
+
+% Single-Pass Dashed Orange Bus: exits top-center of dcal -> up to y=2.34 -> detours LEFT to x=12.02 -> up around left of green box to y=3.54 -> right to ext1/ext2/ext3
+\draw[tflinefail] (dcal.north) -- (13.52, 2.34) -- (12.02, 2.34) -- (12.02, 3.54) -- (17.00, 3.54);
+\draw[tfarrfail] (13.14, 3.54) -- (ext1.south);
+\draw[tfarrfail] (15.07, 3.54) -- (ext2.south);
+\draw[tfarrfail] (17.00, 3.54) -- (ext3.south);
+\node[tflblon=white, anchor=center, text=edgeFail, font=\fontsize{7.2}{7.8}\selectfont\bfseries] at (15.07, 3.54)
+    {Frozen $\hat{\lambda}_\alpha$ (zero re-tuning)};
+
+\end{tikzpicture}
+\end{document}

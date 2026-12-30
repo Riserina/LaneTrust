@@ -1,0 +1,11 @@
+detector,head,n_cal_active_clips,n_draws,mass_mean,mass_std,accept_mean,accept_std
+UFLDv2-R18,oof_logreg,30,30,0.01599,0.00729,0.07501,0.05416
+UFLDv2-R18,oof_logreg,50,30,0.02229,0.00473,0.11608,0.04198
+UFLDv2-R18,oof_logreg,70,30,0.02636,0.00361,0.15319,0.04249
+UFLDv2-R18,oof_logreg,90,30,0.03046,0.00233,0.20554,0.03823
+UFLDv2-R18,oof_logreg,118,1,0.03195,0.0,0.22516,0.0
+SegLane-R34,oof_logreg,30,30,0.01524,0.0048,0.35816,0.0305
+SegLane-R34,oof_logreg,50,30,0.02623,0.00596,0.41732,0.02613
+SegLane-R34,oof_logreg,70,30,0.03158,0.00408,0.44077,0.01416
+SegLane-R34,oof_logreg,90,30,0.03406,0.00329,0.44921,0.00991
+SegLane-R34,oof_logreg,118,1,0.0362,0.0,0.45552,0.0

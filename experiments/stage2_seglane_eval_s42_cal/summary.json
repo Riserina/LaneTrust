@@ -1,0 +1,97 @@
+{
+  "run_id": "stage2_seglane_eval_s42_cal",
+  "detector": "SegLane-R34",
+  "timestamp": "2026-12-28T21:30:01",
+  "git_commit": "0aeb67f",
+  "split": "cal",
+  "split_sha256": "38d5d7e767856c1c",
+  "weights": "experiments\\stage2_seglane_r34_full_s42\\model_final.pth",
+  "n_frames": 15033,
+  "n_videos": 120,
+  "elapsed_sec": 218.15,
+  "throughput_fps": 68.9,
+  "overall_line_iou_f1_pct": 76.89,
+  "per_category_f1": {},
+  "has_gt_ego_frames": 13833,
+  "no_gt_ego_frames": 1200,
+  "no_gt_ego_fp_rate": 0.1883,
+  "failure_prevalence": {
+    "y_fail": 0.3993,
+    "y_miss": 0.3471,
+    "y_lat": 0.0672,
+    "y_fp": 0.2837,
+    "zero_lane": 0.0357
+  },
+  "zero_shot_uncertainty_baselines": {
+    "vanilla_risk": {
+      "auroc": 0.8152,
+      "aupr": 0.7775,
+      "aupr_ci95": [
+        0.728,
+        0.8181
+      ],
+      "aurc": 0.2034,
+      "e_aurc": 0.1103,
+      "sel_f1@80": 83.24,
+      "sel_f1@90": 81.68,
+      "sel_risk@80": 0.2951,
+      "sel_risk@90": 0.3359
+    },
+    "ego_h_loc_mean": {
+      "auroc": 0.8633,
+      "aupr": 0.8333,
+      "aupr_ci95": [
+        0.7894,
+        0.8676
+      ],
+      "aurc": 0.1667,
+      "e_aurc": 0.0735,
+      "sel_f1@80": 84.9,
+      "sel_f1@90": 81.96,
+      "sel_risk@80": 0.276,
+      "sel_risk@90": 0.3341
+    },
+    "ego_h_ex_mean": {
+      "auroc": 0.6895,
+      "aupr": 0.6445,
+      "aupr_ci95": [
+        0.5796,
+        0.7031
+      ],
+      "aurc": 0.3176,
+      "e_aurc": 0.2245,
+      "sel_f1@80": 77.51,
+      "sel_f1@90": 76.64,
+      "sel_risk@80": 0.3958,
+      "sel_risk@90": 0.4054
+    },
+    "ego_energy_mean": {
+      "auroc": 0.8193,
+      "aupr": 0.7505,
+      "aupr_ci95": [
+        0.6988,
+        0.7945
+      ],
+      "aurc": 0.1873,
+      "e_aurc": 0.0942,
+      "sel_f1@80": 81.11,
+      "sel_f1@90": 80.71,
+      "sel_risk@80": 0.3185,
+      "sel_risk@90": 0.3433
+    },
+    "neg_ego_yes_min": {
+      "auroc": 0.6922,
+      "aupr": 0.665,
+      "aupr_ci95": [
+        0.5958,
+        0.7236
+      ],
+      "aurc": 0.2905,
+      "e_aurc": 0.1974,
+      "sel_f1@80": 82.76,
+      "sel_f1@90": 80.76,
+      "sel_risk@80": 0.3164,
+      "sel_risk@90": 0.3471
+    }
+  }
+}

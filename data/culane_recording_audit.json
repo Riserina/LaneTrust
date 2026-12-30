@@ -1,0 +1,82 @@
+{
+  "culane_root": "datasets\\CULane",
+  "frame_counts": {
+    "train": 88880,
+    "val": 9675,
+    "test": 34680
+  },
+  "drivers": {
+    "train": [
+      "161",
+      "182",
+      "23"
+    ],
+    "val": [
+      "23"
+    ],
+    "test": [
+      "100",
+      "193",
+      "37"
+    ]
+  },
+  "clip_counts": {
+    "train": 705,
+    "val": 54,
+    "test": 419,
+    "train_val_exact_clip_overlap": 0
+  },
+  "session_gap_sweep": {
+    "gap_0min": {
+      "train_recordings": 705,
+      "val_recordings": 54,
+      "train_val_recording_overlap": 0,
+      "est_d_cal_15pct": 106,
+      "est_d_cal_20pct": 141,
+      "min_per_group_G3_at_20pct": 47.0,
+      "min_per_group_G4_at_20pct": 35.2,
+      "re_pool_required": false
+    },
+    "gap_5min": {
+      "train_recordings": 34,
+      "val_recordings": 1,
+      "train_val_recording_overlap": 1,
+      "est_d_cal_15pct": 5,
+      "est_d_cal_20pct": 7,
+      "min_per_group_G3_at_20pct": 2.3,
+      "min_per_group_G4_at_20pct": 1.7,
+      "re_pool_required": true
+    },
+    "gap_15min": {
+      "train_recordings": 29,
+      "val_recordings": 1,
+      "train_val_recording_overlap": 1,
+      "est_d_cal_15pct": 4,
+      "est_d_cal_20pct": 6,
+      "min_per_group_G3_at_20pct": 1.9,
+      "min_per_group_G4_at_20pct": 1.5,
+      "re_pool_required": true
+    },
+    "gap_60min": {
+      "train_recordings": 11,
+      "val_recordings": 1,
+      "train_val_recording_overlap": 1,
+      "est_d_cal_15pct": 2,
+      "est_d_cal_20pct": 2,
+      "min_per_group_G3_at_20pct": 0.7,
+      "min_per_group_G4_at_20pct": 0.6,
+      "re_pool_required": true
+    }
+  },
+  "test_categories": {
+    "test0_normal": 9621,
+    "test1_crowd": 8113,
+    "test2_hlight": 486,
+    "test3_shadow": 930,
+    "test4_noline": 4067,
+    "test5_arrow": 890,
+    "test6_curve": 422,
+    "test7_cross": 3122,
+    "test8_night": 7029
+  }
+}

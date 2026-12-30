@@ -1,0 +1,126 @@
+{
+  "ufldv2_strict_oof3": {
+    "prefix": "stage2_ufldv2_strict_oof3",
+    "total_expected_frames": 34019,
+    "total_oof_union_frames": 34019,
+    "exact_full_coverage": true,
+    "total_unique_sessions": 20,
+    "cross_fold_session_overlaps": 0,
+    "cross_fold_clip_overlaps": 0,
+    "cross_fold_frame_overlaps": 0,
+    "cross_fold_same_session_boundary_pairs": 0,
+    "strict_session_disjoint_verified": true,
+    "folds": {
+      "fold_0": {
+        "n_val_frames": 7398,
+        "n_val_clips": 123,
+        "n_val_sessions": 7,
+        "sessions": [
+          "drv161_0603_s000",
+          "drv182_0601_s000",
+          "drv182_0601_s006",
+          "drv182_0601_s011",
+          "drv182_0601_s012",
+          "drv23_0515_s000",
+          "drv23_0516_s003"
+        ],
+        "epochs": 15,
+        "final_train_loss": 3.002
+      },
+      "fold_1": {
+        "n_val_frames": 6891,
+        "n_val_clips": 99,
+        "n_val_sessions": 7,
+        "sessions": [
+          "drv161_0603_s004",
+          "drv182_0531_s000",
+          "drv182_0601_s001",
+          "drv182_0601_s002",
+          "drv182_0601_s009",
+          "drv182_0601_s014",
+          "drv23_0516_s001"
+        ],
+        "epochs": 15,
+        "final_train_loss": 2.9468
+      },
+      "fold_2": {
+        "n_val_frames": 19730,
+        "n_val_clips": 175,
+        "n_val_sessions": 6,
+        "sessions": [
+          "drv161_0603_s001",
+          "drv182_0601_s007",
+          "drv182_0601_s008",
+          "drv182_0601_s010",
+          "drv182_0601_s013",
+          "drv23_0516_s000"
+        ],
+        "epochs": 15,
+        "final_train_loss": 3.8067
+      }
+    },
+    "cross_fold_same_session_boundary_pairs_note": "Derived directly from cross_fold_session_overlaps == 0 (no session is split across folds, so zero same-session cross-fold adjacent pairs exist; not a cross-session dHash scan)."
+  },
+  "seglane_r34_strict_oof3": {
+    "prefix": "stage2_seglane_r34_strict_oof3",
+    "total_expected_frames": 34019,
+    "total_oof_union_frames": 34019,
+    "exact_full_coverage": true,
+    "total_unique_sessions": 20,
+    "cross_fold_session_overlaps": 0,
+    "cross_fold_clip_overlaps": 0,
+    "cross_fold_frame_overlaps": 0,
+    "cross_fold_same_session_boundary_pairs": 0,
+    "strict_session_disjoint_verified": true,
+    "folds": {
+      "fold_0": {
+        "n_val_frames": 7398,
+        "n_val_clips": 123,
+        "n_val_sessions": 7,
+        "sessions": [
+          "drv161_0603_s000",
+          "drv182_0601_s000",
+          "drv182_0601_s006",
+          "drv182_0601_s011",
+          "drv182_0601_s012",
+          "drv23_0515_s000",
+          "drv23_0516_s003"
+        ],
+        "epochs": 12,
+        "final_train_loss": 0.2091
+      },
+      "fold_1": {
+        "n_val_frames": 6891,
+        "n_val_clips": 99,
+        "n_val_sessions": 7,
+        "sessions": [
+          "drv161_0603_s004",
+          "drv182_0531_s000",
+          "drv182_0601_s001",
+          "drv182_0601_s002",
+          "drv182_0601_s009",
+          "drv182_0601_s014",
+          "drv23_0516_s001"
+        ],
+        "epochs": 12,
+        "final_train_loss": 0.2033
+      },
+      "fold_2": {
+        "n_val_frames": 19730,
+        "n_val_clips": 175,
+        "n_val_sessions": 6,
+        "sessions": [
+          "drv161_0603_s001",
+          "drv182_0601_s007",
+          "drv182_0601_s008",
+          "drv182_0601_s010",
+          "drv182_0601_s013",
+          "drv23_0516_s000"
+        ],
+        "epochs": 12,
+        "final_train_loss": 0.2184
+      }
+    },
+    "cross_fold_same_session_boundary_pairs_note": "Derived directly from cross_fold_session_overlaps == 0 (no session is split across folds, so zero same-session cross-fold adjacent pairs exist; not a cross-session dHash scan)."
+  }
+}

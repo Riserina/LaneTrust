@@ -1,0 +1,98 @@
+{
+  "rule_definitions": {
+    "locked_code_rule": "eval/metrics.py::identify_ego_gt_indices: closest lane left of W/2 in [-0.25W, W/2) and closest lane right of W/2 in [W/2, 1.25W] at y_ref=590",
+    "literal_center_band_rule": "W/2 +/- 0.25W = [0.25W, 0.75W] at y_ref=590",
+    "option_selected": "Option A (retain locked eval/metrics.py rule; fix manuscript prose, remove vacuous VIL-100 100% validation claim, report sensitivity)"
+  },
+  "vil100_test": {
+    "n_total_frames": 2000,
+    "actual_resolution_histogram_HxW": {
+      "1080x1920": 1400,
+      "378x672": 100,
+      "474x960": 100,
+      "480x960": 200,
+      "720x1280": 200
+    },
+    "modes": {
+      "anisotropic_direct_resize": {
+        "n_gt_bearing_frames": 1960,
+        "code_rule_has_ego_count": 1960,
+        "code_rule_has_ego_rate": 1.0,
+        "code_rule_both_ego_sides_rate": 0.9913,
+        "literal_center_band_has_ego_count": 670,
+        "literal_center_band_has_ego_rate": 0.3418,
+        "literal_center_band_both_ego_sides_rate": 0.0332,
+        "exact_ego_pair_agreement_rate": 0.0413,
+        "frames_code_has_ego_but_literal_none": 1290
+      },
+      "aspect_preserving_bottom_crop": {
+        "n_gt_bearing_frames": 1960,
+        "code_rule_has_ego_count": 1960,
+        "code_rule_has_ego_rate": 1.0,
+        "code_rule_both_ego_sides_rate": 0.9913,
+        "literal_center_band_has_ego_count": 670,
+        "literal_center_band_has_ego_rate": 0.3418,
+        "literal_center_band_both_ego_sides_rate": 0.0332,
+        "exact_ego_pair_agreement_rate": 0.0413,
+        "frames_code_has_ego_but_literal_none": 1290
+      },
+      "aspect_preserving_letterbox": {
+        "n_gt_bearing_frames": 1960,
+        "code_rule_has_ego_count": 1960,
+        "code_rule_has_ego_rate": 1.0,
+        "code_rule_both_ego_sides_rate": 1.0,
+        "literal_center_band_has_ego_count": 1349,
+        "literal_center_band_has_ego_rate": 0.6883,
+        "literal_center_band_both_ego_sides_rate": 0.2806,
+        "exact_ego_pair_agreement_rate": 0.2806,
+        "frames_code_has_ego_but_literal_none": 611
+      }
+    }
+  },
+  "culane_test": {
+    "n_total_frames": 34680,
+    "n_gt_bearing_frames": 30753,
+    "code_rule_has_ego_count": 30746,
+    "code_rule_has_ego_rate_all": 0.8866,
+    "code_rule_has_ego_rate_among_gt": 0.9998,
+    "literal_center_band_has_ego_count": 24044,
+    "literal_center_band_has_ego_rate_all": 0.6933,
+    "literal_center_band_has_ego_rate_among_gt": 0.7818,
+    "has_ego_agreement_code_vs_literal": 0.8067,
+    "exact_pair_agreement_code_vs_literal": 0.2,
+    "delta_has_ego_frames_code_minus_literal": 6702
+  },
+  "culane_c_stratified800": {
+    "n_total_frames": 800,
+    "n_gt_bearing_frames": 776,
+    "code_rule_has_ego_count": 776,
+    "code_rule_has_ego_rate_all": 0.97,
+    "code_rule_has_ego_rate_among_gt": 1.0,
+    "literal_center_band_has_ego_count": 601,
+    "literal_center_band_has_ego_rate_all": 0.7512,
+    "literal_center_band_has_ego_rate_among_gt": 0.7745,
+    "has_ego_agreement_code_vs_literal": 0.7812,
+    "exact_pair_agreement_code_vs_literal": 0.12,
+    "delta_has_ego_frames_code_minus_literal": 175
+  },
+  "culane_train_val_vs_4slot": {
+    "n_total_frames": 98555,
+    "n_gt_bearing_frames": 87357,
+    "code_rule_has_ego_count": 87351,
+    "code_rule_has_ego_rate_all": 0.8863,
+    "code_rule_has_ego_rate_among_gt": 0.9999,
+    "literal_center_band_has_ego_count": 75508,
+    "literal_center_band_has_ego_rate_all": 0.7662,
+    "literal_center_band_has_ego_rate_among_gt": 0.8644,
+    "has_ego_agreement_code_vs_literal": 0.8798,
+    "exact_pair_agreement_code_vs_literal": 0.2861,
+    "delta_has_ego_frames_code_minus_literal": 11843,
+    "slot_gt_validation": {
+      "n_slot_frames": 98555,
+      "code_rule_exact_pair_agreement": 0.9779,
+      "literal_center_band_exact_pair_agreement": 0.2779,
+      "code_rule_has_ego_agreement": 0.9999,
+      "literal_center_band_has_ego_agreement": 0.8798
+    }
+  }
+}

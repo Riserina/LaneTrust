@@ -1,0 +1,18 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "torch": "2.6.0+cu124",
+  "ufldv2_fp16_bs1_ms": 5.478,
+  "ufldv2_fp16_fps": 182.6,
+  "ufldv2_infer_peak_vram_mb": 1236.8,
+  "ufldv2_train_fp16_bs8_peak_vram_mb": 2899.5,
+  "monitor_base_bs1_ms": 0.159,
+  "monitor_row_rope_bs1_ms": 1.6218,
+  "monitor_row_rope_params": 77935,
+  "tok18_shape": [
+    1,
+    18,
+    4,
+    8
+  ],
+  "decoded_lanes_dummy": 0
+}

@@ -1,0 +1,7299 @@
+{
+  "generated_at": "2026-12-30",
+  "verifier_version": "round4_eaai_v3_tier2",
+  "checks_total": 631,
+  "checks_passed": 631,
+  "mismatch_count": 0,
+  "abstract_rendered_words": 227,
+  "pdf_pages": 21,
+  "mismatches": [],
+  "checks": [
+    {
+      "group": "B1_ego",
+      "name": "train_val_code_exact_pair",
+      "expected_any": [
+        "97.79\\%"
+      ],
+      "raw_val": 0.9779,
+      "source": "stage1_ego_rule_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "B1_ego",
+      "name": "train_val_code_has_ego",
+      "expected_any": [
+        "99.99\\%"
+      ],
+      "raw_val": 0.9999,
+      "source": "stage1_ego_rule_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "B1_ego",
+      "name": "train_val_literal_exact_pair",
+      "expected_any": [
+        "27.79\\%"
+      ],
+      "raw_val": 0.2779,
+      "source": "stage1_ego_rule_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "B1_ego",
+      "name": "train_val_literal_has_ego",
+      "expected_any": [
+        "87.98\\%"
+      ],
+      "raw_val": 0.8798,
+      "source": "stage1_ego_rule_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "B1_ego",
+      "name": "vil_aniso_literal",
+      "expected_any": [
+        "34.18\\%"
+      ],
+      "raw_val": 0.3418,
+      "source": "stage1_ego_rule_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "B1_ego",
+      "name": "vil_botcrop_literal",
+      "expected_any": [
+        "34.18\\%"
+      ],
+      "raw_val": 0.3418,
+      "source": "stage1_ego_rule_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "B1_ego",
+      "name": "vil_letterbox_literal",
+      "expected_any": [
+        "68.83\\%"
+      ],
+      "raw_val": 0.6883,
+      "source": "stage1_ego_rule_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "P2_21_dselect",
+      "name": "ufldv2_oof_logreg_sel_aupr",
+      "expected_any": [
+        "0.9500"
+      ],
+      "raw_val": 0.95,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "P2_21_dselect",
+      "name": "ufldv2_oof_deepsets_sel_aupr",
+      "expected_any": [
+        "0.9486"
+      ],
+      "raw_val": 0.9486,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "P2_21_dselect",
+      "name": "ufldv2_oof_output_img_mlp_sel_aupr",
+      "expected_any": [
+        "0.9399"
+      ],
+      "raw_val": 0.9399,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "P2_21_dselect",
+      "name": "ufldv2_oof_anchor_set_row_rope_sel_aupr",
+      "expected_any": [
+        "0.9433"
+      ],
+      "raw_val": 0.9433,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "P2_21_dselect",
+      "name": "seglane_oof_logreg_sel_aupr",
+      "expected_any": [
+        "0.9259"
+      ],
+      "raw_val": 0.9259,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "P2_21_dselect",
+      "name": "seglane_oof_deepsets_sel_aupr",
+      "expected_any": [
+        "0.9233"
+      ],
+      "raw_val": 0.9233,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "P2_21_dselect",
+      "name": "seglane_oof_output_img_mlp_sel_aupr",
+      "expected_any": [
+        "0.9238"
+      ],
+      "raw_val": 0.9238,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "P2_21_dselect",
+      "name": "seglane_oof_anchor_set_row_rope_sel_aupr",
+      "expected_any": [
+        "0.9221"
+      ],
+      "raw_val": 0.9221,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_vanilla_risk_aupr",
+      "expected_any": [
+        "0.8481\\pm0.0030"
+      ],
+      "raw_val": {
+        "mean": 0.8481,
+        "std": 0.003
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_vanilla_risk_auroc",
+      "expected_any": [
+        "0.8779\\pm0.0031"
+      ],
+      "raw_val": {
+        "mean": 0.8779,
+        "std": 0.0031
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_vanilla_risk_e_aurc",
+      "expected_any": [
+        "0.0584\\pm0.0019"
+      ],
+      "raw_val": {
+        "mean": 0.0584,
+        "std": 0.0019
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_vanilla_risk_self1_80",
+      "expected_any": [
+        "83.08\\pm0.20"
+      ],
+      "raw_val": {
+        "mean": 83.085,
+        "std": 0.195
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_vanilla_risk_ece",
+      "expected_any": [
+        "0.3756\\pm0.0108"
+      ],
+      "raw_val": {
+        "mean": 0.3756,
+        "std": 0.0108
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_vanilla_risk_brier",
+      "expected_any": [
+        "0.3241\\pm0.0029"
+      ],
+      "raw_val": {
+        "mean": 0.3241,
+        "std": 0.0029
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_temp_scaling_aupr",
+      "expected_any": [
+        "0.8481\\pm0.0030"
+      ],
+      "raw_val": {
+        "mean": 0.8481,
+        "std": 0.003
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_temp_scaling_auroc",
+      "expected_any": [
+        "0.8779\\pm0.0031"
+      ],
+      "raw_val": {
+        "mean": 0.8779,
+        "std": 0.0031
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_temp_scaling_e_aurc",
+      "expected_any": [
+        "0.0584\\pm0.0019"
+      ],
+      "raw_val": {
+        "mean": 0.0584,
+        "std": 0.0019
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_temp_scaling_self1_80",
+      "expected_any": [
+        "83.08\\pm0.20"
+      ],
+      "raw_val": {
+        "mean": 83.085,
+        "std": 0.195
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_temp_scaling_ece",
+      "expected_any": [
+        "0.0687\\pm0.0051"
+      ],
+      "raw_val": {
+        "mean": 0.0687,
+        "std": 0.0051
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_temp_scaling_brier",
+      "expected_any": [
+        "0.1416\\pm0.0039"
+      ],
+      "raw_val": {
+        "mean": 0.1416,
+        "std": 0.0039
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_ego_energy_mean_aupr",
+      "expected_any": [
+        "0.8643\\pm0.0020"
+      ],
+      "raw_val": {
+        "mean": 0.8643,
+        "std": 0.002
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_ego_energy_mean_auroc",
+      "expected_any": [
+        "0.8887\\pm0.0029"
+      ],
+      "raw_val": {
+        "mean": 0.8887,
+        "std": 0.0029
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_ego_energy_mean_e_aurc",
+      "expected_any": [
+        "0.0551\\pm0.0022"
+      ],
+      "raw_val": {
+        "mean": 0.0551,
+        "std": 0.0022
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_ego_energy_mean_self1_80",
+      "expected_any": [
+        "83.23\\pm0.37"
+      ],
+      "raw_val": {
+        "mean": 83.2271,
+        "std": 0.3743
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_ego_h_loc_mean_aupr",
+      "expected_any": [
+        "0.8849\\pm0.0029"
+      ],
+      "raw_val": {
+        "mean": 0.8849,
+        "std": 0.0029
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_ego_h_loc_mean_auroc",
+      "expected_any": [
+        "0.9038\\pm0.0036"
+      ],
+      "raw_val": {
+        "mean": 0.9038,
+        "std": 0.0036
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_ego_h_loc_mean_e_aurc",
+      "expected_any": [
+        "0.0472\\pm0.0021"
+      ],
+      "raw_val": {
+        "mean": 0.0472,
+        "std": 0.0021
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_ego_h_loc_mean_self1_80",
+      "expected_any": [
+        "83.70\\pm0.27"
+      ],
+      "raw_val": {
+        "mean": 83.7017,
+        "std": 0.2686
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_mahalanobis_ood_aupr",
+      "expected_any": [
+        "0.7122\\pm0.0220"
+      ],
+      "raw_val": {
+        "mean": 0.7122,
+        "std": 0.022
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_mahalanobis_ood_auroc",
+      "expected_any": [
+        "0.7002\\pm0.0183"
+      ],
+      "raw_val": {
+        "mean": 0.7002,
+        "std": 0.0183
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_mahalanobis_ood_e_aurc",
+      "expected_any": [
+        "0.1981\\pm0.0082"
+      ],
+      "raw_val": {
+        "mean": 0.1981,
+        "std": 0.0082
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_mahalanobis_ood_self1_80",
+      "expected_any": [
+        "82.33\\pm0.27"
+      ],
+      "raw_val": {
+        "mean": 82.3343,
+        "std": 0.267
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_oof_logreg_aupr",
+      "expected_any": [
+        "0.9011\\pm0.0048"
+      ],
+      "raw_val": {
+        "mean": 0.9011,
+        "std": 0.0048
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_oof_logreg_auroc",
+      "expected_any": [
+        "0.9024\\pm0.0059"
+      ],
+      "raw_val": {
+        "mean": 0.9024,
+        "std": 0.0059
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_oof_logreg_e_aurc",
+      "expected_any": [
+        "0.0700\\pm0.0022"
+      ],
+      "raw_val": {
+        "mean": 0.07,
+        "std": 0.0022
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_oof_logreg_self1_80",
+      "expected_any": [
+        "83.94\\pm0.06"
+      ],
+      "raw_val": {
+        "mean": 83.9377,
+        "std": 0.0591
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_oof_logreg_ece",
+      "expected_any": [
+        "0.1006\\pm0.0056"
+      ],
+      "raw_val": {
+        "mean": 0.1006,
+        "std": 0.0056
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_oof_logreg_brier",
+      "expected_any": [
+        "0.1301\\pm0.0033"
+      ],
+      "raw_val": {
+        "mean": 0.1301,
+        "std": 0.0033
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_oof_deepsets_aupr",
+      "expected_any": [
+        "0.9026\\pm0.0055"
+      ],
+      "raw_val": {
+        "mean": 0.9026,
+        "std": 0.0055
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_oof_deepsets_auroc",
+      "expected_any": [
+        "0.9085\\pm0.0071"
+      ],
+      "raw_val": {
+        "mean": 0.9085,
+        "std": 0.0071
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_oof_deepsets_e_aurc",
+      "expected_any": [
+        "0.0572\\pm0.0052"
+      ],
+      "raw_val": {
+        "mean": 0.0572,
+        "std": 0.0052
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_oof_deepsets_self1_80",
+      "expected_any": [
+        "83.85\\pm0.06"
+      ],
+      "raw_val": {
+        "mean": 83.8471,
+        "std": 0.0566
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_oof_deepsets_ece",
+      "expected_any": [
+        "0.0821\\pm0.0059"
+      ],
+      "raw_val": {
+        "mean": 0.0821,
+        "std": 0.0059
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_oof_deepsets_brier",
+      "expected_any": [
+        "0.1221\\pm0.0042"
+      ],
+      "raw_val": {
+        "mean": 0.1221,
+        "std": 0.0042
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_oof_output_img_mlp_aupr",
+      "expected_any": [
+        "0.8901\\pm0.0033"
+      ],
+      "raw_val": {
+        "mean": 0.8901,
+        "std": 0.0033
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_oof_output_img_mlp_auroc",
+      "expected_any": [
+        "0.8872\\pm0.0054"
+      ],
+      "raw_val": {
+        "mean": 0.8872,
+        "std": 0.0054
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_oof_output_img_mlp_e_aurc",
+      "expected_any": [
+        "0.0790\\pm0.0057"
+      ],
+      "raw_val": {
+        "mean": 0.079,
+        "std": 0.0057
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_oof_output_img_mlp_self1_80",
+      "expected_any": [
+        "83.92\\pm0.06"
+      ],
+      "raw_val": {
+        "mean": 83.9176,
+        "std": 0.0631
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_oof_output_img_mlp_ece",
+      "expected_any": [
+        "0.0887\\pm0.0052"
+      ],
+      "raw_val": {
+        "mean": 0.0887,
+        "std": 0.0052
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_oof_output_img_mlp_brier",
+      "expected_any": [
+        "0.1304\\pm0.0038"
+      ],
+      "raw_val": {
+        "mean": 0.1304,
+        "std": 0.0038
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_oof_anchor_set_row_rope_aupr",
+      "expected_any": [
+        "0.8923\\pm0.0111"
+      ],
+      "raw_val": {
+        "mean": 0.8923,
+        "std": 0.0111
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_oof_anchor_set_row_rope_auroc",
+      "expected_any": [
+        "0.8933\\pm0.0128"
+      ],
+      "raw_val": {
+        "mean": 0.8933,
+        "std": 0.0128
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_oof_anchor_set_row_rope_e_aurc",
+      "expected_any": [
+        "0.0717\\pm0.0098"
+      ],
+      "raw_val": {
+        "mean": 0.0717,
+        "std": 0.0098
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_oof_anchor_set_row_rope_self1_80",
+      "expected_any": [
+        "83.84\\pm0.17"
+      ],
+      "raw_val": {
+        "mean": 83.8428,
+        "std": 0.1701
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_oof_anchor_set_row_rope_ece",
+      "expected_any": [
+        "0.0841\\pm0.0123"
+      ],
+      "raw_val": {
+        "mean": 0.0841,
+        "std": 0.0123
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_oof_anchor_set_row_rope_brier",
+      "expected_any": [
+        "0.1268\\pm0.0059"
+      ],
+      "raw_val": {
+        "mean": 0.1268,
+        "std": 0.0059
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_deep_ens_aupr",
+      "expected_any": [
+        "0.8462\\pm0.0082"
+      ],
+      "raw_val": 0.8462,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_deep_ens_auroc",
+      "expected_any": [
+        "0.8782\\pm0.0055"
+      ],
+      "raw_val": 0.8782,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_in_deep_ens_eaurc",
+      "expected_any": [
+        "0.0579"
+      ],
+      "raw_val": 0.0579,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_vanilla_risk_aupr",
+      "expected_any": [
+        "0.8789\\pm0.0029"
+      ],
+      "raw_val": {
+        "mean": 0.8789,
+        "std": 0.0029
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_vanilla_risk_auroc",
+      "expected_any": [
+        "0.8959\\pm0.0020"
+      ],
+      "raw_val": {
+        "mean": 0.8959,
+        "std": 0.002
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_vanilla_risk_e_aurc",
+      "expected_any": [
+        "0.0588\\pm0.0012"
+      ],
+      "raw_val": {
+        "mean": 0.0588,
+        "std": 0.0012
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_vanilla_risk_self1_80",
+      "expected_any": [
+        "81.80\\pm0.10"
+      ],
+      "raw_val": {
+        "mean": 81.8047,
+        "std": 0.0973
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_vanilla_risk_ece",
+      "expected_any": [
+        "0.4023\\pm0.0024"
+      ],
+      "raw_val": {
+        "mean": 0.4023,
+        "std": 0.0024
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_vanilla_risk_brier",
+      "expected_any": [
+        "0.3426\\pm0.0015"
+      ],
+      "raw_val": {
+        "mean": 0.3426,
+        "std": 0.0015
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_temp_scaling_aupr",
+      "expected_any": [
+        "0.8789\\pm0.0029"
+      ],
+      "raw_val": {
+        "mean": 0.8789,
+        "std": 0.0029
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_temp_scaling_auroc",
+      "expected_any": [
+        "0.8959\\pm0.0020"
+      ],
+      "raw_val": {
+        "mean": 0.8959,
+        "std": 0.002
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_temp_scaling_e_aurc",
+      "expected_any": [
+        "0.0588\\pm0.0012"
+      ],
+      "raw_val": {
+        "mean": 0.0588,
+        "std": 0.0012
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_temp_scaling_self1_80",
+      "expected_any": [
+        "81.80\\pm0.10"
+      ],
+      "raw_val": {
+        "mean": 81.8047,
+        "std": 0.0973
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_temp_scaling_ece",
+      "expected_any": [
+        "0.0630\\pm0.0208"
+      ],
+      "raw_val": {
+        "mean": 0.063,
+        "std": 0.0208
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_temp_scaling_brier",
+      "expected_any": [
+        "0.1241\\pm0.0031"
+      ],
+      "raw_val": {
+        "mean": 0.1241,
+        "std": 0.0031
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_ego_energy_mean_aupr",
+      "expected_any": [
+        "0.8719\\pm0.0056"
+      ],
+      "raw_val": {
+        "mean": 0.8719,
+        "std": 0.0056
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_ego_energy_mean_auroc",
+      "expected_any": [
+        "0.8885\\pm0.0046"
+      ],
+      "raw_val": {
+        "mean": 0.8885,
+        "std": 0.0046
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_ego_energy_mean_e_aurc",
+      "expected_any": [
+        "0.0638\\pm0.0031"
+      ],
+      "raw_val": {
+        "mean": 0.0638,
+        "std": 0.0031
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_ego_energy_mean_self1_80",
+      "expected_any": [
+        "81.54\\pm0.13"
+      ],
+      "raw_val": {
+        "mean": 81.5376,
+        "std": 0.1346
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_ego_h_loc_mean_aupr",
+      "expected_any": [
+        "0.8972\\pm0.0037"
+      ],
+      "raw_val": {
+        "mean": 0.8972,
+        "std": 0.0037
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_ego_h_loc_mean_auroc",
+      "expected_any": [
+        "0.9136\\pm0.0029"
+      ],
+      "raw_val": {
+        "mean": 0.9136,
+        "std": 0.0029
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_ego_h_loc_mean_e_aurc",
+      "expected_any": [
+        "0.0471\\pm0.0016"
+      ],
+      "raw_val": {
+        "mean": 0.0471,
+        "std": 0.0016
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_ego_h_loc_mean_self1_80",
+      "expected_any": [
+        "81.80\\pm0.10"
+      ],
+      "raw_val": {
+        "mean": 81.7988,
+        "std": 0.0968
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_mahalanobis_ood_aupr",
+      "expected_any": [
+        "0.7611\\pm0.0066"
+      ],
+      "raw_val": {
+        "mean": 0.7611,
+        "std": 0.0066
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_mahalanobis_ood_auroc",
+      "expected_any": [
+        "0.7627\\pm0.0078"
+      ],
+      "raw_val": {
+        "mean": 0.7627,
+        "std": 0.0078
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_mahalanobis_ood_e_aurc",
+      "expected_any": [
+        "0.1582\\pm0.0055"
+      ],
+      "raw_val": {
+        "mean": 0.1582,
+        "std": 0.0055
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_mahalanobis_ood_self1_80",
+      "expected_any": [
+        "80.72\\pm0.20"
+      ],
+      "raw_val": {
+        "mean": 80.715,
+        "std": 0.1979
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_oof_logreg_aupr",
+      "expected_any": [
+        "0.9141\\pm0.0027"
+      ],
+      "raw_val": {
+        "mean": 0.9141,
+        "std": 0.0027
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_oof_logreg_auroc",
+      "expected_any": [
+        "0.9265\\pm0.0025"
+      ],
+      "raw_val": {
+        "mean": 0.9265,
+        "std": 0.0025
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_oof_logreg_e_aurc",
+      "expected_any": [
+        "0.0405\\pm0.0023"
+      ],
+      "raw_val": {
+        "mean": 0.0405,
+        "std": 0.0023
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_oof_logreg_self1_80",
+      "expected_any": [
+        "81.83\\pm0.09"
+      ],
+      "raw_val": {
+        "mean": 81.8327,
+        "std": 0.0933
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_oof_logreg_ece",
+      "expected_any": [
+        "0.0586\\pm0.0037"
+      ],
+      "raw_val": {
+        "mean": 0.0586,
+        "std": 0.0037
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_oof_logreg_brier",
+      "expected_any": [
+        "0.1068\\pm0.0021"
+      ],
+      "raw_val": {
+        "mean": 0.1068,
+        "std": 0.0021
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_oof_deepsets_aupr",
+      "expected_any": [
+        "0.9138\\pm0.0030"
+      ],
+      "raw_val": {
+        "mean": 0.9138,
+        "std": 0.003
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_oof_deepsets_auroc",
+      "expected_any": [
+        "0.9249\\pm0.0033"
+      ],
+      "raw_val": {
+        "mean": 0.9249,
+        "std": 0.0033
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_oof_deepsets_e_aurc",
+      "expected_any": [
+        "0.0421\\pm0.0035"
+      ],
+      "raw_val": {
+        "mean": 0.0421,
+        "std": 0.0035
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_oof_deepsets_self1_80",
+      "expected_any": [
+        "81.85\\pm0.10"
+      ],
+      "raw_val": {
+        "mean": 81.8478,
+        "std": 0.0981
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_oof_deepsets_ece",
+      "expected_any": [
+        "0.0632\\pm0.0008"
+      ],
+      "raw_val": {
+        "mean": 0.0632,
+        "std": 0.0008
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_oof_deepsets_brier",
+      "expected_any": [
+        "0.1069\\pm0.0018"
+      ],
+      "raw_val": {
+        "mean": 0.1069,
+        "std": 0.0018
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_oof_output_img_mlp_aupr",
+      "expected_any": [
+        "0.9027\\pm0.0046"
+      ],
+      "raw_val": {
+        "mean": 0.9027,
+        "std": 0.0046
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_oof_output_img_mlp_auroc",
+      "expected_any": [
+        "0.9116\\pm0.0055"
+      ],
+      "raw_val": {
+        "mean": 0.9116,
+        "std": 0.0055
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_oof_output_img_mlp_e_aurc",
+      "expected_any": [
+        "0.0506\\pm0.0047"
+      ],
+      "raw_val": {
+        "mean": 0.0506,
+        "std": 0.0047
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_oof_output_img_mlp_self1_80",
+      "expected_any": [
+        "81.90\\pm0.10"
+      ],
+      "raw_val": {
+        "mean": 81.898,
+        "std": 0.0962
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_oof_output_img_mlp_ece",
+      "expected_any": [
+        "0.0658\\pm0.0033"
+      ],
+      "raw_val": {
+        "mean": 0.0658,
+        "std": 0.0033
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_oof_output_img_mlp_brier",
+      "expected_any": [
+        "0.1146\\pm0.0024"
+      ],
+      "raw_val": {
+        "mean": 0.1146,
+        "std": 0.0024
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_oof_anchor_set_row_rope_aupr",
+      "expected_any": [
+        "0.9066\\pm0.0030"
+      ],
+      "raw_val": {
+        "mean": 0.9066,
+        "std": 0.003
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_oof_anchor_set_row_rope_auroc",
+      "expected_any": [
+        "0.9165\\pm0.0033"
+      ],
+      "raw_val": {
+        "mean": 0.9165,
+        "std": 0.0033
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_oof_anchor_set_row_rope_e_aurc",
+      "expected_any": [
+        "0.0503\\pm0.0026"
+      ],
+      "raw_val": {
+        "mean": 0.0503,
+        "std": 0.0026
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_oof_anchor_set_row_rope_self1_80",
+      "expected_any": [
+        "81.92\\pm0.06"
+      ],
+      "raw_val": {
+        "mean": 81.9207,
+        "std": 0.0559
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_oof_anchor_set_row_rope_ece",
+      "expected_any": [
+        "0.0470\\pm0.0162"
+      ],
+      "raw_val": {
+        "mean": 0.047,
+        "std": 0.0162
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_oof_anchor_set_row_rope_brier",
+      "expected_any": [
+        "0.1070\\pm0.0025"
+      ],
+      "raw_val": {
+        "mean": 0.107,
+        "std": 0.0025
+      },
+      "source": "stage2_logreg_ufldv2_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_deep_ens_aupr",
+      "expected_any": [
+        "0.8785\\pm0.0014"
+      ],
+      "raw_val": 0.8785,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_deep_ens_auroc",
+      "expected_any": [
+        "0.8972\\pm0.0014"
+      ],
+      "raw_val": 0.8972,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "ufldv2_test_deep_ens_eaurc",
+      "expected_any": [
+        "0.0577"
+      ],
+      "raw_val": 0.0577,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_vanilla_risk_aupr",
+      "expected_any": [
+        "0.7925\\pm0.0097"
+      ],
+      "raw_val": {
+        "mean": 0.7925,
+        "std": 0.0097
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_vanilla_risk_auroc",
+      "expected_any": [
+        "0.8154\\pm0.0120"
+      ],
+      "raw_val": {
+        "mean": 0.8154,
+        "std": 0.012
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_vanilla_risk_e_aurc",
+      "expected_any": [
+        "0.1138\\pm0.0109"
+      ],
+      "raw_val": {
+        "mean": 0.1138,
+        "std": 0.0109
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_vanilla_risk_self1_80",
+      "expected_any": [
+        "81.52\\pm0.69"
+      ],
+      "raw_val": {
+        "mean": 81.5177,
+        "std": 0.6855
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_vanilla_risk_ece",
+      "expected_any": [
+        "0.1440\\pm0.0142"
+      ],
+      "raw_val": {
+        "mean": 0.144,
+        "std": 0.0142
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_vanilla_risk_brier",
+      "expected_any": [
+        "0.2049\\pm0.0094"
+      ],
+      "raw_val": {
+        "mean": 0.2049,
+        "std": 0.0094
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_temp_scaling_aupr",
+      "expected_any": [
+        "0.7925\\pm0.0097"
+      ],
+      "raw_val": {
+        "mean": 0.7925,
+        "std": 0.0097
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_temp_scaling_auroc",
+      "expected_any": [
+        "0.8154\\pm0.0120"
+      ],
+      "raw_val": {
+        "mean": 0.8154,
+        "std": 0.012
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_temp_scaling_e_aurc",
+      "expected_any": [
+        "0.1138\\pm0.0109"
+      ],
+      "raw_val": {
+        "mean": 0.1138,
+        "std": 0.0109
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_temp_scaling_self1_80",
+      "expected_any": [
+        "81.52\\pm0.69"
+      ],
+      "raw_val": {
+        "mean": 81.5177,
+        "std": 0.6855
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_temp_scaling_ece",
+      "expected_any": [
+        "0.1146\\pm0.0101"
+      ],
+      "raw_val": {
+        "mean": 0.1146,
+        "std": 0.0101
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_temp_scaling_brier",
+      "expected_any": [
+        "0.1807\\pm0.0050"
+      ],
+      "raw_val": {
+        "mean": 0.1807,
+        "std": 0.005
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_ego_energy_mean_aupr",
+      "expected_any": [
+        "0.7575\\pm0.0066"
+      ],
+      "raw_val": {
+        "mean": 0.7575,
+        "std": 0.0066
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_ego_energy_mean_auroc",
+      "expected_any": [
+        "0.8161\\pm0.0056"
+      ],
+      "raw_val": {
+        "mean": 0.8161,
+        "std": 0.0056
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_ego_energy_mean_e_aurc",
+      "expected_any": [
+        "0.1031\\pm0.0169"
+      ],
+      "raw_val": {
+        "mean": 0.1031,
+        "std": 0.0169
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_ego_energy_mean_self1_80",
+      "expected_any": [
+        "78.99\\pm0.72"
+      ],
+      "raw_val": {
+        "mean": 78.9915,
+        "std": 0.7179
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_ego_h_loc_mean_aupr",
+      "expected_any": [
+        "0.8304\\pm0.0031"
+      ],
+      "raw_val": {
+        "mean": 0.8304,
+        "std": 0.0031
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_ego_h_loc_mean_auroc",
+      "expected_any": [
+        "0.8603\\pm0.0073"
+      ],
+      "raw_val": {
+        "mean": 0.8603,
+        "std": 0.0073
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_ego_h_loc_mean_e_aurc",
+      "expected_any": [
+        "0.0752\\pm0.0071"
+      ],
+      "raw_val": {
+        "mean": 0.0752,
+        "std": 0.0071
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_ego_h_loc_mean_self1_80",
+      "expected_any": [
+        "82.34\\pm0.80"
+      ],
+      "raw_val": {
+        "mean": 82.342,
+        "std": 0.7986
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_mahalanobis_ood_aupr",
+      "expected_any": [
+        "0.7623\\pm0.0040"
+      ],
+      "raw_val": {
+        "mean": 0.7623,
+        "std": 0.004
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_mahalanobis_ood_auroc",
+      "expected_any": [
+        "0.7871\\pm0.0098"
+      ],
+      "raw_val": {
+        "mean": 0.7871,
+        "std": 0.0098
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_mahalanobis_ood_e_aurc",
+      "expected_any": [
+        "0.1358\\pm0.0110"
+      ],
+      "raw_val": {
+        "mean": 0.1358,
+        "std": 0.011
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_mahalanobis_ood_self1_80",
+      "expected_any": [
+        "81.41\\pm1.07"
+      ],
+      "raw_val": {
+        "mean": 81.4055,
+        "std": 1.0671
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_oof_logreg_aupr",
+      "expected_any": [
+        "0.8945\\pm0.0073"
+      ],
+      "raw_val": {
+        "mean": 0.8945,
+        "std": 0.0073
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_oof_logreg_auroc",
+      "expected_any": [
+        "0.9062\\pm0.0068"
+      ],
+      "raw_val": {
+        "mean": 0.9062,
+        "std": 0.0068
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_oof_logreg_e_aurc",
+      "expected_any": [
+        "0.0486\\pm0.0052"
+      ],
+      "raw_val": {
+        "mean": 0.0486,
+        "std": 0.0052
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_oof_logreg_self1_80",
+      "expected_any": [
+        "84.23\\pm0.85"
+      ],
+      "raw_val": {
+        "mean": 84.2257,
+        "std": 0.8524
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_oof_logreg_ece",
+      "expected_any": [
+        "0.0348\\pm0.0146"
+      ],
+      "raw_val": {
+        "mean": 0.0348,
+        "std": 0.0146
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_oof_logreg_brier",
+      "expected_any": [
+        "0.1219\\pm0.0074"
+      ],
+      "raw_val": {
+        "mean": 0.1219,
+        "std": 0.0074
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_oof_deepsets_aupr",
+      "expected_any": [
+        "0.8935\\pm0.0060"
+      ],
+      "raw_val": {
+        "mean": 0.8935,
+        "std": 0.006
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_oof_deepsets_auroc",
+      "expected_any": [
+        "0.9068\\pm0.0061"
+      ],
+      "raw_val": {
+        "mean": 0.9068,
+        "std": 0.0061
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_oof_deepsets_e_aurc",
+      "expected_any": [
+        "0.0479\\pm0.0050"
+      ],
+      "raw_val": {
+        "mean": 0.0479,
+        "std": 0.005
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_oof_deepsets_self1_80",
+      "expected_any": [
+        "84.36\\pm0.80"
+      ],
+      "raw_val": {
+        "mean": 84.3581,
+        "std": 0.7974
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_oof_deepsets_ece",
+      "expected_any": [
+        "0.0719\\pm0.0249"
+      ],
+      "raw_val": {
+        "mean": 0.0719,
+        "std": 0.0249
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_oof_deepsets_brier",
+      "expected_any": [
+        "0.1283\\pm0.0092"
+      ],
+      "raw_val": {
+        "mean": 0.1283,
+        "std": 0.0092
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_oof_output_img_mlp_aupr",
+      "expected_any": [
+        "0.8904\\pm0.0064"
+      ],
+      "raw_val": {
+        "mean": 0.8904,
+        "std": 0.0064
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_oof_output_img_mlp_auroc",
+      "expected_any": [
+        "0.9011\\pm0.0089"
+      ],
+      "raw_val": {
+        "mean": 0.9011,
+        "std": 0.0089
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_oof_output_img_mlp_e_aurc",
+      "expected_any": [
+        "0.0538\\pm0.0083"
+      ],
+      "raw_val": {
+        "mean": 0.0538,
+        "std": 0.0083
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_oof_output_img_mlp_self1_80",
+      "expected_any": [
+        "84.30\\pm0.84"
+      ],
+      "raw_val": {
+        "mean": 84.302,
+        "std": 0.8447
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_oof_output_img_mlp_ece",
+      "expected_any": [
+        "0.0371\\pm0.0212"
+      ],
+      "raw_val": {
+        "mean": 0.0371,
+        "std": 0.0212
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_oof_output_img_mlp_brier",
+      "expected_any": [
+        "0.1243\\pm0.0077"
+      ],
+      "raw_val": {
+        "mean": 0.1243,
+        "std": 0.0077
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_oof_anchor_set_row_rope_aupr",
+      "expected_any": [
+        "0.8909\\pm0.0080"
+      ],
+      "raw_val": {
+        "mean": 0.8909,
+        "std": 0.008
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_oof_anchor_set_row_rope_auroc",
+      "expected_any": [
+        "0.9048\\pm0.0088"
+      ],
+      "raw_val": {
+        "mean": 0.9048,
+        "std": 0.0088
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_oof_anchor_set_row_rope_e_aurc",
+      "expected_any": [
+        "0.0496\\pm0.0074"
+      ],
+      "raw_val": {
+        "mean": 0.0496,
+        "std": 0.0074
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_oof_anchor_set_row_rope_self1_80",
+      "expected_any": [
+        "84.24\\pm0.75"
+      ],
+      "raw_val": {
+        "mean": 84.2442,
+        "std": 0.7485
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_oof_anchor_set_row_rope_ece",
+      "expected_any": [
+        "0.0287\\pm0.0069"
+      ],
+      "raw_val": {
+        "mean": 0.0287,
+        "std": 0.0069
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_oof_anchor_set_row_rope_brier",
+      "expected_any": [
+        "0.1228\\pm0.0059"
+      ],
+      "raw_val": {
+        "mean": 0.1228,
+        "std": 0.0059
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_deep_ens_aupr",
+      "expected_any": [
+        "0.7971\\pm0.0020"
+      ],
+      "raw_val": 0.7971,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_deep_ens_auroc",
+      "expected_any": [
+        "0.8236\\pm0.0019"
+      ],
+      "raw_val": 0.8236,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_in_deep_ens_eaurc",
+      "expected_any": [
+        "0.1061"
+      ],
+      "raw_val": 0.1061,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_vanilla_risk_aupr",
+      "expected_any": [
+        "0.7795\\pm0.0075"
+      ],
+      "raw_val": {
+        "mean": 0.7795,
+        "std": 0.0075
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_vanilla_risk_auroc",
+      "expected_any": [
+        "0.7927\\pm0.0072"
+      ],
+      "raw_val": {
+        "mean": 0.7927,
+        "std": 0.0072
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_vanilla_risk_e_aurc",
+      "expected_any": [
+        "0.1241\\pm0.0046"
+      ],
+      "raw_val": {
+        "mean": 0.1241,
+        "std": 0.0046
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_vanilla_risk_self1_80",
+      "expected_any": [
+        "81.96\\pm0.30"
+      ],
+      "raw_val": {
+        "mean": 81.9571,
+        "std": 0.3034
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_vanilla_risk_ece",
+      "expected_any": [
+        "0.1259\\pm0.0086"
+      ],
+      "raw_val": {
+        "mean": 0.1259,
+        "std": 0.0086
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_vanilla_risk_brier",
+      "expected_any": [
+        "0.1982\\pm0.0050"
+      ],
+      "raw_val": {
+        "mean": 0.1982,
+        "std": 0.005
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_temp_scaling_aupr",
+      "expected_any": [
+        "0.7795\\pm0.0075"
+      ],
+      "raw_val": {
+        "mean": 0.7795,
+        "std": 0.0075
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_temp_scaling_auroc",
+      "expected_any": [
+        "0.7927\\pm0.0072"
+      ],
+      "raw_val": {
+        "mean": 0.7927,
+        "std": 0.0072
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_temp_scaling_e_aurc",
+      "expected_any": [
+        "0.1241\\pm0.0046"
+      ],
+      "raw_val": {
+        "mean": 0.1241,
+        "std": 0.0046
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_temp_scaling_self1_80",
+      "expected_any": [
+        "81.96\\pm0.30"
+      ],
+      "raw_val": {
+        "mean": 81.9571,
+        "std": 0.3034
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_temp_scaling_ece",
+      "expected_any": [
+        "0.1106\\pm0.0159"
+      ],
+      "raw_val": {
+        "mean": 0.1106,
+        "std": 0.0159
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_temp_scaling_brier",
+      "expected_any": [
+        "0.1759\\pm0.0088"
+      ],
+      "raw_val": {
+        "mean": 0.1759,
+        "std": 0.0088
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_ego_energy_mean_aupr",
+      "expected_any": [
+        "0.7576\\pm0.0116"
+      ],
+      "raw_val": {
+        "mean": 0.7576,
+        "std": 0.0116
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_ego_energy_mean_auroc",
+      "expected_any": [
+        "0.7977\\pm0.0092"
+      ],
+      "raw_val": {
+        "mean": 0.7977,
+        "std": 0.0092
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_ego_energy_mean_e_aurc",
+      "expected_any": [
+        "0.1112\\pm0.0054"
+      ],
+      "raw_val": {
+        "mean": 0.1112,
+        "std": 0.0054
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_ego_energy_mean_self1_80",
+      "expected_any": [
+        "81.25\\pm0.28"
+      ],
+      "raw_val": {
+        "mean": 81.2463,
+        "std": 0.2786
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_ego_h_loc_mean_aupr",
+      "expected_any": [
+        "0.8597\\pm0.0020"
+      ],
+      "raw_val": {
+        "mean": 0.8597,
+        "std": 0.002
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_ego_h_loc_mean_auroc",
+      "expected_any": [
+        "0.8782\\pm0.0045"
+      ],
+      "raw_val": {
+        "mean": 0.8782,
+        "std": 0.0045
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_ego_h_loc_mean_e_aurc",
+      "expected_any": [
+        "0.0669\\pm0.0039"
+      ],
+      "raw_val": {
+        "mean": 0.0669,
+        "std": 0.0039
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_ego_h_loc_mean_self1_80",
+      "expected_any": [
+        "82.61\\pm0.24"
+      ],
+      "raw_val": {
+        "mean": 82.6092,
+        "std": 0.2384
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_mahalanobis_ood_aupr",
+      "expected_any": [
+        "0.7561\\pm0.0090"
+      ],
+      "raw_val": {
+        "mean": 0.7561,
+        "std": 0.009
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_mahalanobis_ood_auroc",
+      "expected_any": [
+        "0.7868\\pm0.0078"
+      ],
+      "raw_val": {
+        "mean": 0.7868,
+        "std": 0.0078
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_mahalanobis_ood_e_aurc",
+      "expected_any": [
+        "0.1264\\pm0.0074"
+      ],
+      "raw_val": {
+        "mean": 0.1264,
+        "std": 0.0074
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_mahalanobis_ood_self1_80",
+      "expected_any": [
+        "81.13\\pm0.47"
+      ],
+      "raw_val": {
+        "mean": 81.1329,
+        "std": 0.4715
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_oof_logreg_aupr",
+      "expected_any": [
+        "0.8996\\pm0.0014"
+      ],
+      "raw_val": {
+        "mean": 0.8996,
+        "std": 0.0014
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_oof_logreg_auroc",
+      "expected_any": [
+        "0.9201\\pm0.0015"
+      ],
+      "raw_val": {
+        "mean": 0.9201,
+        "std": 0.0015
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_oof_logreg_e_aurc",
+      "expected_any": [
+        "0.0398\\pm0.0019"
+      ],
+      "raw_val": {
+        "mean": 0.0398,
+        "std": 0.0019
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_oof_logreg_self1_80",
+      "expected_any": [
+        "82.71\\pm0.31"
+      ],
+      "raw_val": {
+        "mean": 82.7081,
+        "std": 0.3055
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_oof_logreg_ece",
+      "expected_any": [
+        "0.0314\\pm0.0024"
+      ],
+      "raw_val": {
+        "mean": 0.0314,
+        "std": 0.0024
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_oof_logreg_brier",
+      "expected_any": [
+        "0.1053\\pm0.0014"
+      ],
+      "raw_val": {
+        "mean": 0.1053,
+        "std": 0.0014
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_oof_deepsets_aupr",
+      "expected_any": [
+        "0.9016\\pm0.0009"
+      ],
+      "raw_val": {
+        "mean": 0.9016,
+        "std": 0.0009
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_oof_deepsets_auroc",
+      "expected_any": [
+        "0.9212\\pm0.0027"
+      ],
+      "raw_val": {
+        "mean": 0.9212,
+        "std": 0.0027
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_oof_deepsets_e_aurc",
+      "expected_any": [
+        "0.0398\\pm0.0029"
+      ],
+      "raw_val": {
+        "mean": 0.0398,
+        "std": 0.0029
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_oof_deepsets_self1_80",
+      "expected_any": [
+        "82.75\\pm0.26"
+      ],
+      "raw_val": {
+        "mean": 82.7496,
+        "std": 0.2588
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_oof_deepsets_ece",
+      "expected_any": [
+        "0.0392\\pm0.0152"
+      ],
+      "raw_val": {
+        "mean": 0.0392,
+        "std": 0.0152
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_oof_deepsets_brier",
+      "expected_any": [
+        "0.1061\\pm0.0030"
+      ],
+      "raw_val": {
+        "mean": 0.1061,
+        "std": 0.003
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_oof_output_img_mlp_aupr",
+      "expected_any": [
+        "0.8988\\pm0.0016"
+      ],
+      "raw_val": {
+        "mean": 0.8988,
+        "std": 0.0016
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_oof_output_img_mlp_auroc",
+      "expected_any": [
+        "0.9182\\pm0.0049"
+      ],
+      "raw_val": {
+        "mean": 0.9182,
+        "std": 0.0049
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_oof_output_img_mlp_e_aurc",
+      "expected_any": [
+        "0.0412\\pm0.0048"
+      ],
+      "raw_val": {
+        "mean": 0.0412,
+        "std": 0.0048
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_oof_output_img_mlp_self1_80",
+      "expected_any": [
+        "82.72\\pm0.28"
+      ],
+      "raw_val": {
+        "mean": 82.7242,
+        "std": 0.28
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_oof_output_img_mlp_ece",
+      "expected_any": [
+        "0.0312\\pm0.0075"
+      ],
+      "raw_val": {
+        "mean": 0.0312,
+        "std": 0.0075
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_oof_output_img_mlp_brier",
+      "expected_any": [
+        "0.1059\\pm0.0020"
+      ],
+      "raw_val": {
+        "mean": 0.1059,
+        "std": 0.002
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_oof_anchor_set_row_rope_aupr",
+      "expected_any": [
+        "0.8978\\pm0.0034"
+      ],
+      "raw_val": {
+        "mean": 0.8978,
+        "std": 0.0034
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_oof_anchor_set_row_rope_auroc",
+      "expected_any": [
+        "0.9174\\pm0.0019"
+      ],
+      "raw_val": {
+        "mean": 0.9174,
+        "std": 0.0019
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_oof_anchor_set_row_rope_e_aurc",
+      "expected_any": [
+        "0.0420\\pm0.0029"
+      ],
+      "raw_val": {
+        "mean": 0.042,
+        "std": 0.0029
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_oof_anchor_set_row_rope_self1_80",
+      "expected_any": [
+        "82.66\\pm0.22"
+      ],
+      "raw_val": {
+        "mean": 82.657,
+        "std": 0.2184
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_oof_anchor_set_row_rope_ece",
+      "expected_any": [
+        "0.0206\\pm0.0078"
+      ],
+      "raw_val": {
+        "mean": 0.0206,
+        "std": 0.0078
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_oof_anchor_set_row_rope_brier",
+      "expected_any": [
+        "0.1053\\pm0.0011"
+      ],
+      "raw_val": {
+        "mean": 0.1053,
+        "std": 0.0011
+      },
+      "source": "stage2_logreg_seglane_table2.csv",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_deep_ens_aupr",
+      "expected_any": [
+        "0.7888\\pm0.0042"
+      ],
+      "raw_val": 0.7888,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_deep_ens_auroc",
+      "expected_any": [
+        "0.8047\\pm0.0034"
+      ],
+      "raw_val": 0.8047,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table2",
+      "name": "seglane_test_deep_ens_eaurc",
+      "expected_any": [
+        "0.1166"
+      ],
+      "raw_val": 0.1166,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_vanilla_risk_alpha_0.05_clip",
+      "expected_any": [
+        "0.043",
+        ".043"
+      ],
+      "raw_val": 0.0429,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_vanilla_risk_alpha_0.05_frame",
+      "expected_any": [
+        "0.061",
+        ".061"
+      ],
+      "raw_val": 0.0608,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_vanilla_risk_alpha_0.05_exp",
+      "expected_any": [
+        "0.043",
+        ".043"
+      ],
+      "raw_val": 0.0431,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_vanilla_risk_alpha_0.05_cond",
+      "expected_any": [
+        "0.122",
+        ".122"
+      ],
+      "raw_val": 0.122,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_vanilla_risk_alpha_0.05_splits",
+      "expected_any": [
+        "76"
+      ],
+      "raw_val": 76,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_vanilla_risk_alpha_0.10_clip",
+      "expected_any": [
+        "0.092",
+        ".092"
+      ],
+      "raw_val": 0.0918,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_vanilla_risk_alpha_0.10_frame",
+      "expected_any": [
+        "0.121",
+        ".121"
+      ],
+      "raw_val": 0.121,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_vanilla_risk_alpha_0.10_exp",
+      "expected_any": [
+        "0.092",
+        ".092"
+      ],
+      "raw_val": 0.0922,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_vanilla_risk_alpha_0.10_cond",
+      "expected_any": [
+        "0.194",
+        ".194"
+      ],
+      "raw_val": 0.1943,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_vanilla_risk_alpha_0.10_splits",
+      "expected_any": [
+        "70"
+      ],
+      "raw_val": 70,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_vanilla_risk_alpha_0.15_clip",
+      "expected_any": [
+        "0.142",
+        ".142"
+      ],
+      "raw_val": 0.1418,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_vanilla_risk_alpha_0.15_frame",
+      "expected_any": [
+        "0.168",
+        ".168"
+      ],
+      "raw_val": 0.168,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_vanilla_risk_alpha_0.15_exp",
+      "expected_any": [
+        "0.142",
+        ".142"
+      ],
+      "raw_val": 0.1418,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_vanilla_risk_alpha_0.15_cond",
+      "expected_any": [
+        "0.232",
+        ".232"
+      ],
+      "raw_val": 0.2317,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_vanilla_risk_alpha_0.15_splits",
+      "expected_any": [
+        "67"
+      ],
+      "raw_val": 67,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_logreg_alpha_0.05_clip",
+      "expected_any": [
+        "0.041",
+        ".041"
+      ],
+      "raw_val": 0.0408,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_logreg_alpha_0.05_frame",
+      "expected_any": [
+        "0.024",
+        ".024"
+      ],
+      "raw_val": 0.0244,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_logreg_alpha_0.05_exp",
+      "expected_any": [
+        "0.041",
+        ".041"
+      ],
+      "raw_val": 0.041,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_logreg_alpha_0.05_cond",
+      "expected_any": [
+        "0.085",
+        ".085"
+      ],
+      "raw_val": 0.0848,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_logreg_alpha_0.05_splits",
+      "expected_any": [
+        "84"
+      ],
+      "raw_val": 84,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_logreg_alpha_0.10_clip",
+      "expected_any": [
+        "0.090",
+        ".090"
+      ],
+      "raw_val": 0.09,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_logreg_alpha_0.10_frame",
+      "expected_any": [
+        "0.071",
+        ".071"
+      ],
+      "raw_val": 0.0714,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_logreg_alpha_0.10_exp",
+      "expected_any": [
+        "0.090",
+        ".090"
+      ],
+      "raw_val": 0.0904,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_logreg_alpha_0.10_cond",
+      "expected_any": [
+        "0.119",
+        ".119"
+      ],
+      "raw_val": 0.1191,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_logreg_alpha_0.10_splits",
+      "expected_any": [
+        "78"
+      ],
+      "raw_val": 78,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_logreg_alpha_0.15_clip",
+      "expected_any": [
+        "0.141",
+        ".141"
+      ],
+      "raw_val": 0.1408,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_logreg_alpha_0.15_frame",
+      "expected_any": [
+        "0.124",
+        ".124"
+      ],
+      "raw_val": 0.1244,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_logreg_alpha_0.15_exp",
+      "expected_any": [
+        "0.141",
+        ".141"
+      ],
+      "raw_val": 0.1411,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_logreg_alpha_0.15_cond",
+      "expected_any": [
+        "0.178",
+        ".178"
+      ],
+      "raw_val": 0.178,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_logreg_alpha_0.15_splits",
+      "expected_any": [
+        "71"
+      ],
+      "raw_val": 71,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_output_img_mlp_alpha_0.05_clip",
+      "expected_any": [
+        "0.041",
+        ".041"
+      ],
+      "raw_val": 0.0407,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_output_img_mlp_alpha_0.05_frame",
+      "expected_any": [
+        "0.026",
+        ".026"
+      ],
+      "raw_val": 0.0258,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_output_img_mlp_alpha_0.05_exp",
+      "expected_any": [
+        "0.041",
+        ".041"
+      ],
+      "raw_val": 0.0411,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_output_img_mlp_alpha_0.05_cond",
+      "expected_any": [
+        "0.125",
+        ".125",
+        "0.124",
+        ".124"
+      ],
+      "raw_val": 0.1245,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_output_img_mlp_alpha_0.05_splits",
+      "expected_any": [
+        "86"
+      ],
+      "raw_val": 86,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_output_img_mlp_alpha_0.10_clip",
+      "expected_any": [
+        "0.090",
+        ".090"
+      ],
+      "raw_val": 0.0898,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_output_img_mlp_alpha_0.10_frame",
+      "expected_any": [
+        "0.071",
+        ".071"
+      ],
+      "raw_val": 0.0712,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_output_img_mlp_alpha_0.10_exp",
+      "expected_any": [
+        "0.090",
+        ".090"
+      ],
+      "raw_val": 0.0899,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_output_img_mlp_alpha_0.10_cond",
+      "expected_any": [
+        "0.128",
+        ".128"
+      ],
+      "raw_val": 0.128,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_output_img_mlp_alpha_0.10_splits",
+      "expected_any": [
+        "80"
+      ],
+      "raw_val": 80,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_output_img_mlp_alpha_0.15_clip",
+      "expected_any": [
+        "0.140",
+        ".140"
+      ],
+      "raw_val": 0.1401,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_output_img_mlp_alpha_0.15_frame",
+      "expected_any": [
+        "0.124",
+        ".124"
+      ],
+      "raw_val": 0.1238,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_output_img_mlp_alpha_0.15_exp",
+      "expected_any": [
+        "0.140",
+        ".140"
+      ],
+      "raw_val": 0.1404,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_output_img_mlp_alpha_0.15_cond",
+      "expected_any": [
+        "0.178",
+        ".178"
+      ],
+      "raw_val": 0.1776,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_output_img_mlp_alpha_0.15_splits",
+      "expected_any": [
+        "75"
+      ],
+      "raw_val": 75,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_deepsets_alpha_0.05_clip",
+      "expected_any": [
+        "0.041",
+        ".041"
+      ],
+      "raw_val": 0.0407,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_deepsets_alpha_0.05_frame",
+      "expected_any": [
+        "0.031",
+        ".031"
+      ],
+      "raw_val": 0.0307,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_deepsets_alpha_0.05_exp",
+      "expected_any": [
+        "0.041",
+        ".041"
+      ],
+      "raw_val": 0.0407,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_deepsets_alpha_0.05_cond",
+      "expected_any": [
+        "0.076",
+        ".076"
+      ],
+      "raw_val": 0.076,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_deepsets_alpha_0.05_splits",
+      "expected_any": [
+        "90"
+      ],
+      "raw_val": 90,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_deepsets_alpha_0.10_clip",
+      "expected_any": [
+        "0.090",
+        ".090"
+      ],
+      "raw_val": 0.0897,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_deepsets_alpha_0.10_frame",
+      "expected_any": [
+        "0.073",
+        ".073"
+      ],
+      "raw_val": 0.0734,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_deepsets_alpha_0.10_exp",
+      "expected_any": [
+        "0.090",
+        ".090",
+        "0.089",
+        ".089"
+      ],
+      "raw_val": 0.0895,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_deepsets_alpha_0.10_cond",
+      "expected_any": [
+        "0.122",
+        ".122"
+      ],
+      "raw_val": 0.1216,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_deepsets_alpha_0.10_splits",
+      "expected_any": [
+        "78"
+      ],
+      "raw_val": 78,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_deepsets_alpha_0.15_clip",
+      "expected_any": [
+        "0.141",
+        ".141"
+      ],
+      "raw_val": 0.1411,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_deepsets_alpha_0.15_frame",
+      "expected_any": [
+        "0.125",
+        ".125",
+        "0.124",
+        ".124"
+      ],
+      "raw_val": 0.1245,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_deepsets_alpha_0.15_exp",
+      "expected_any": [
+        "0.141",
+        ".141"
+      ],
+      "raw_val": 0.1407,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_deepsets_alpha_0.15_cond",
+      "expected_any": [
+        "0.178",
+        ".178"
+      ],
+      "raw_val": 0.1784,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_deepsets_alpha_0.15_splits",
+      "expected_any": [
+        "70"
+      ],
+      "raw_val": 70,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_anchor_set_row_rope_alpha_0.05_clip",
+      "expected_any": [
+        "0.041",
+        ".041"
+      ],
+      "raw_val": 0.0412,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_anchor_set_row_rope_alpha_0.05_frame",
+      "expected_any": [
+        "0.035",
+        ".035"
+      ],
+      "raw_val": 0.035,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_anchor_set_row_rope_alpha_0.05_exp",
+      "expected_any": [
+        "0.042",
+        ".042"
+      ],
+      "raw_val": 0.0418,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_anchor_set_row_rope_alpha_0.05_cond",
+      "expected_any": [
+        "0.091",
+        ".091"
+      ],
+      "raw_val": 0.0907,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_anchor_set_row_rope_alpha_0.05_splits",
+      "expected_any": [
+        "88"
+      ],
+      "raw_val": 88,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_anchor_set_row_rope_alpha_0.10_clip",
+      "expected_any": [
+        "0.090",
+        ".090"
+      ],
+      "raw_val": 0.0904,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_anchor_set_row_rope_alpha_0.10_frame",
+      "expected_any": [
+        "0.078",
+        ".078"
+      ],
+      "raw_val": 0.0779,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_anchor_set_row_rope_alpha_0.10_exp",
+      "expected_any": [
+        "0.091",
+        ".091"
+      ],
+      "raw_val": 0.0907,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_anchor_set_row_rope_alpha_0.10_cond",
+      "expected_any": [
+        "0.130",
+        ".130"
+      ],
+      "raw_val": 0.1298,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_anchor_set_row_rope_alpha_0.10_splits",
+      "expected_any": [
+        "81"
+      ],
+      "raw_val": 81,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_anchor_set_row_rope_alpha_0.15_clip",
+      "expected_any": [
+        "0.141",
+        ".141"
+      ],
+      "raw_val": 0.1412,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_anchor_set_row_rope_alpha_0.15_frame",
+      "expected_any": [
+        "0.126",
+        ".126"
+      ],
+      "raw_val": 0.1264,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_anchor_set_row_rope_alpha_0.15_exp",
+      "expected_any": [
+        "0.141",
+        ".141"
+      ],
+      "raw_val": 0.1414,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_anchor_set_row_rope_alpha_0.15_cond",
+      "expected_any": [
+        "0.181",
+        ".181"
+      ],
+      "raw_val": 0.181,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "ufldv2_oof_anchor_set_row_rope_alpha_0.15_splits",
+      "expected_any": [
+        "70"
+      ],
+      "raw_val": 70,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3B",
+      "name": "ufldv2_cp_alpha_0.05_q_crc",
+      "expected_any": [
+        "0.452",
+        ".452"
+      ],
+      "raw_val": 0.4522,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3B",
+      "name": "ufldv2_cp_alpha_0.05_q_unc",
+      "expected_any": [
+        "0.772",
+        ".772"
+      ],
+      "raw_val": 0.7718,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3B",
+      "name": "ufldv2_cp_alpha_0.05_joint",
+      "expected_any": [
+        "97.7"
+      ],
+      "raw_val": 0.9767,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3B",
+      "name": "ufldv2_cp_alpha_0.05_worst",
+      "expected_any": [
+        "96.3"
+      ],
+      "raw_val": 0.9633,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3B",
+      "name": "ufldv2_cp_alpha_0.10_q_crc",
+      "expected_any": [
+        "0.347",
+        ".347"
+      ],
+      "raw_val": 0.3473,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3B",
+      "name": "ufldv2_cp_alpha_0.10_q_unc",
+      "expected_any": [
+        "0.621",
+        ".621"
+      ],
+      "raw_val": 0.6214,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3B",
+      "name": "ufldv2_cp_alpha_0.10_joint",
+      "expected_any": [
+        "94.6"
+      ],
+      "raw_val": 0.946,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3B",
+      "name": "ufldv2_cp_alpha_0.10_worst",
+      "expected_any": [
+        "91.6"
+      ],
+      "raw_val": 0.9157,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3B",
+      "name": "ufldv2_cp_alpha_0.15_q_crc",
+      "expected_any": [
+        "0.284",
+        ".284"
+      ],
+      "raw_val": 0.2837,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3B",
+      "name": "ufldv2_cp_alpha_0.15_q_unc",
+      "expected_any": [
+        "0.562",
+        ".562"
+      ],
+      "raw_val": 0.5622,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3B",
+      "name": "ufldv2_cp_alpha_0.15_joint",
+      "expected_any": [
+        "90.0"
+      ],
+      "raw_val": 0.8995,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3B",
+      "name": "ufldv2_cp_alpha_0.15_worst",
+      "expected_any": [
+        "84.3"
+      ],
+      "raw_val": 0.8425,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3B",
+      "name": "ufldv2_corridor_shrink_95",
+      "expected_any": [
+        "41.4\\%"
+      ],
+      "raw_val": 41.4,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_vanilla_risk_alpha_0.05_clip",
+      "expected_any": [
+        "0.043",
+        ".043"
+      ],
+      "raw_val": 0.0427,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_vanilla_risk_alpha_0.05_frame",
+      "expected_any": [
+        "0.060",
+        ".060"
+      ],
+      "raw_val": 0.0602,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_vanilla_risk_alpha_0.05_exp",
+      "expected_any": [
+        "0.043",
+        ".043"
+      ],
+      "raw_val": 0.0427,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_vanilla_risk_alpha_0.05_cond",
+      "expected_any": [
+        "0.143",
+        ".143"
+      ],
+      "raw_val": 0.1432,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_vanilla_risk_alpha_0.05_splits",
+      "expected_any": [
+        "73"
+      ],
+      "raw_val": 73,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_vanilla_risk_alpha_0.10_clip",
+      "expected_any": [
+        "0.093",
+        ".093"
+      ],
+      "raw_val": 0.093,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_vanilla_risk_alpha_0.10_frame",
+      "expected_any": [
+        "0.132",
+        ".132"
+      ],
+      "raw_val": 0.1323,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_vanilla_risk_alpha_0.10_exp",
+      "expected_any": [
+        "0.094",
+        ".094"
+      ],
+      "raw_val": 0.0937,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_vanilla_risk_alpha_0.10_cond",
+      "expected_any": [
+        "0.211",
+        ".211"
+      ],
+      "raw_val": 0.2111,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_vanilla_risk_alpha_0.10_splits",
+      "expected_any": [
+        "64"
+      ],
+      "raw_val": 64,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_vanilla_risk_alpha_0.15_clip",
+      "expected_any": [
+        "0.143",
+        ".143"
+      ],
+      "raw_val": 0.1426,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_vanilla_risk_alpha_0.15_frame",
+      "expected_any": [
+        "0.200",
+        ".200"
+      ],
+      "raw_val": 0.1997,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_vanilla_risk_alpha_0.15_exp",
+      "expected_any": [
+        "0.144",
+        ".144"
+      ],
+      "raw_val": 0.1437,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_vanilla_risk_alpha_0.15_cond",
+      "expected_any": [
+        "0.280",
+        ".280"
+      ],
+      "raw_val": 0.2796,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_vanilla_risk_alpha_0.15_splits",
+      "expected_any": [
+        "60"
+      ],
+      "raw_val": 60,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_logreg_alpha_0.05_clip",
+      "expected_any": [
+        "0.042",
+        ".042"
+      ],
+      "raw_val": 0.0418,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_logreg_alpha_0.05_frame",
+      "expected_any": [
+        "0.047",
+        ".047"
+      ],
+      "raw_val": 0.0468,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_logreg_alpha_0.05_exp",
+      "expected_any": [
+        "0.042",
+        ".042"
+      ],
+      "raw_val": 0.042,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_logreg_alpha_0.05_cond",
+      "expected_any": [
+        "0.098",
+        ".098"
+      ],
+      "raw_val": 0.0978,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_logreg_alpha_0.05_splits",
+      "expected_any": [
+        "87"
+      ],
+      "raw_val": 87,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_logreg_alpha_0.10_clip",
+      "expected_any": [
+        "0.092",
+        ".092"
+      ],
+      "raw_val": 0.0921,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_logreg_alpha_0.10_frame",
+      "expected_any": [
+        "0.087",
+        ".087"
+      ],
+      "raw_val": 0.0867,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_logreg_alpha_0.10_exp",
+      "expected_any": [
+        "0.093",
+        ".093"
+      ],
+      "raw_val": 0.0927,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_logreg_alpha_0.10_cond",
+      "expected_any": [
+        "0.146",
+        ".146"
+      ],
+      "raw_val": 0.1462,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_logreg_alpha_0.10_splits",
+      "expected_any": [
+        "76"
+      ],
+      "raw_val": 76,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_logreg_alpha_0.15_clip",
+      "expected_any": [
+        "0.142",
+        ".142"
+      ],
+      "raw_val": 0.1421,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_logreg_alpha_0.15_frame",
+      "expected_any": [
+        "0.126",
+        ".126"
+      ],
+      "raw_val": 0.1256,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_logreg_alpha_0.15_exp",
+      "expected_any": [
+        "0.143",
+        ".143",
+        "0.142",
+        ".142"
+      ],
+      "raw_val": 0.1425,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_logreg_alpha_0.15_cond",
+      "expected_any": [
+        "0.186",
+        ".186"
+      ],
+      "raw_val": 0.1864,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_logreg_alpha_0.15_splits",
+      "expected_any": [
+        "72"
+      ],
+      "raw_val": 72,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_output_img_mlp_alpha_0.05_clip",
+      "expected_any": [
+        "0.042",
+        ".042"
+      ],
+      "raw_val": 0.0419,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_output_img_mlp_alpha_0.05_frame",
+      "expected_any": [
+        "0.050",
+        ".050"
+      ],
+      "raw_val": 0.0503,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_output_img_mlp_alpha_0.05_exp",
+      "expected_any": [
+        "0.042",
+        ".042"
+      ],
+      "raw_val": 0.042,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_output_img_mlp_alpha_0.05_cond",
+      "expected_any": [
+        "0.102",
+        ".102"
+      ],
+      "raw_val": 0.1023,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_output_img_mlp_alpha_0.05_splits",
+      "expected_any": [
+        "87"
+      ],
+      "raw_val": 87,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_output_img_mlp_alpha_0.10_clip",
+      "expected_any": [
+        "0.091",
+        ".091"
+      ],
+      "raw_val": 0.0913,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_output_img_mlp_alpha_0.10_frame",
+      "expected_any": [
+        "0.085",
+        ".085"
+      ],
+      "raw_val": 0.0847,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_output_img_mlp_alpha_0.10_exp",
+      "expected_any": [
+        "0.092",
+        ".092"
+      ],
+      "raw_val": 0.0921,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_output_img_mlp_alpha_0.10_cond",
+      "expected_any": [
+        "0.144",
+        ".144"
+      ],
+      "raw_val": 0.1439,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_output_img_mlp_alpha_0.10_splits",
+      "expected_any": [
+        "84"
+      ],
+      "raw_val": 84,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_output_img_mlp_alpha_0.15_clip",
+      "expected_any": [
+        "0.143",
+        ".143"
+      ],
+      "raw_val": 0.1428,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_output_img_mlp_alpha_0.15_frame",
+      "expected_any": [
+        "0.120",
+        ".120"
+      ],
+      "raw_val": 0.1197,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_output_img_mlp_alpha_0.15_exp",
+      "expected_any": [
+        "0.143",
+        ".143"
+      ],
+      "raw_val": 0.1431,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_output_img_mlp_alpha_0.15_cond",
+      "expected_any": [
+        "0.181",
+        ".181"
+      ],
+      "raw_val": 0.1808,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_output_img_mlp_alpha_0.15_splits",
+      "expected_any": [
+        "73"
+      ],
+      "raw_val": 73,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_deepsets_alpha_0.05_clip",
+      "expected_any": [
+        "0.042",
+        ".042"
+      ],
+      "raw_val": 0.0417,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_deepsets_alpha_0.05_frame",
+      "expected_any": [
+        "0.048",
+        ".048"
+      ],
+      "raw_val": 0.048,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_deepsets_alpha_0.05_exp",
+      "expected_any": [
+        "0.042",
+        ".042"
+      ],
+      "raw_val": 0.0417,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_deepsets_alpha_0.05_cond",
+      "expected_any": [
+        "0.098",
+        ".098"
+      ],
+      "raw_val": 0.0981,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_deepsets_alpha_0.05_splits",
+      "expected_any": [
+        "85"
+      ],
+      "raw_val": 85,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_deepsets_alpha_0.10_clip",
+      "expected_any": [
+        "0.092",
+        ".092"
+      ],
+      "raw_val": 0.0919,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_deepsets_alpha_0.10_frame",
+      "expected_any": [
+        "0.083",
+        ".083"
+      ],
+      "raw_val": 0.0833,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_deepsets_alpha_0.10_exp",
+      "expected_any": [
+        "0.092",
+        ".092"
+      ],
+      "raw_val": 0.0924,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_deepsets_alpha_0.10_cond",
+      "expected_any": [
+        "0.142",
+        ".142"
+      ],
+      "raw_val": 0.1417,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_deepsets_alpha_0.10_splits",
+      "expected_any": [
+        "77"
+      ],
+      "raw_val": 77,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_deepsets_alpha_0.15_clip",
+      "expected_any": [
+        "0.144",
+        ".144"
+      ],
+      "raw_val": 0.144,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_deepsets_alpha_0.15_frame",
+      "expected_any": [
+        "0.118",
+        ".118"
+      ],
+      "raw_val": 0.1184,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_deepsets_alpha_0.15_exp",
+      "expected_any": [
+        "0.144",
+        ".144"
+      ],
+      "raw_val": 0.1441,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_deepsets_alpha_0.15_cond",
+      "expected_any": [
+        "0.180",
+        ".180"
+      ],
+      "raw_val": 0.1799,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_deepsets_alpha_0.15_splits",
+      "expected_any": [
+        "68"
+      ],
+      "raw_val": 68,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_anchor_set_row_rope_alpha_0.05_clip",
+      "expected_any": [
+        "0.042",
+        ".042"
+      ],
+      "raw_val": 0.0416,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_anchor_set_row_rope_alpha_0.05_frame",
+      "expected_any": [
+        "0.041",
+        ".041"
+      ],
+      "raw_val": 0.0414,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_anchor_set_row_rope_alpha_0.05_exp",
+      "expected_any": [
+        "0.041",
+        ".041"
+      ],
+      "raw_val": 0.0414,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_anchor_set_row_rope_alpha_0.05_cond",
+      "expected_any": [
+        "0.088",
+        ".088"
+      ],
+      "raw_val": 0.0884,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_anchor_set_row_rope_alpha_0.05_splits",
+      "expected_any": [
+        "88"
+      ],
+      "raw_val": 88,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_anchor_set_row_rope_alpha_0.10_clip",
+      "expected_any": [
+        "0.093",
+        ".093"
+      ],
+      "raw_val": 0.0928,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_anchor_set_row_rope_alpha_0.10_frame",
+      "expected_any": [
+        "0.078",
+        ".078"
+      ],
+      "raw_val": 0.0779,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_anchor_set_row_rope_alpha_0.10_exp",
+      "expected_any": [
+        "0.092",
+        ".092"
+      ],
+      "raw_val": 0.0921,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_anchor_set_row_rope_alpha_0.10_cond",
+      "expected_any": [
+        "0.137",
+        ".137"
+      ],
+      "raw_val": 0.1366,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_anchor_set_row_rope_alpha_0.10_splits",
+      "expected_any": [
+        "77"
+      ],
+      "raw_val": 77,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_anchor_set_row_rope_alpha_0.15_clip",
+      "expected_any": [
+        "0.143",
+        ".143"
+      ],
+      "raw_val": 0.1427,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_anchor_set_row_rope_alpha_0.15_frame",
+      "expected_any": [
+        "0.116",
+        ".116"
+      ],
+      "raw_val": 0.1164,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_anchor_set_row_rope_alpha_0.15_exp",
+      "expected_any": [
+        "0.143",
+        ".143",
+        "0.142",
+        ".142"
+      ],
+      "raw_val": 0.1425,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_anchor_set_row_rope_alpha_0.15_cond",
+      "expected_any": [
+        "0.179",
+        ".179"
+      ],
+      "raw_val": 0.1787,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3A",
+      "name": "seglane_oof_anchor_set_row_rope_alpha_0.15_splits",
+      "expected_any": [
+        "71"
+      ],
+      "raw_val": 71,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3B",
+      "name": "seglane_cp_alpha_0.05_q_crc",
+      "expected_any": [
+        "0.286",
+        ".286"
+      ],
+      "raw_val": 0.2859,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3B",
+      "name": "seglane_cp_alpha_0.05_q_unc",
+      "expected_any": [
+        "0.737",
+        ".737"
+      ],
+      "raw_val": 0.7367,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3B",
+      "name": "seglane_cp_alpha_0.05_joint",
+      "expected_any": [
+        "99.7"
+      ],
+      "raw_val": 0.9965,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3B",
+      "name": "seglane_cp_alpha_0.05_worst",
+      "expected_any": [
+        "99.4"
+      ],
+      "raw_val": 0.9943,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3B",
+      "name": "seglane_cp_alpha_0.10_q_crc",
+      "expected_any": [
+        "0.216",
+        ".216"
+      ],
+      "raw_val": 0.2158,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3B",
+      "name": "seglane_cp_alpha_0.10_q_unc",
+      "expected_any": [
+        "0.557",
+        ".557"
+      ],
+      "raw_val": 0.557,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3B",
+      "name": "seglane_cp_alpha_0.10_joint",
+      "expected_any": [
+        "92.0"
+      ],
+      "raw_val": 0.92,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3B",
+      "name": "seglane_cp_alpha_0.10_worst",
+      "expected_any": [
+        "86.8"
+      ],
+      "raw_val": 0.8682,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3B",
+      "name": "seglane_cp_alpha_0.15_q_crc",
+      "expected_any": [
+        "0.181",
+        ".181"
+      ],
+      "raw_val": 0.1808,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3B",
+      "name": "seglane_cp_alpha_0.15_q_unc",
+      "expected_any": [
+        "0.474",
+        ".474"
+      ],
+      "raw_val": 0.474,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3B",
+      "name": "seglane_cp_alpha_0.15_joint",
+      "expected_any": [
+        "86.9"
+      ],
+      "raw_val": 0.8694,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3B",
+      "name": "seglane_cp_alpha_0.15_worst",
+      "expected_any": [
+        "78.4"
+      ],
+      "raw_val": 0.7836,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table3B",
+      "name": "seglane_corridor_shrink_95",
+      "expected_any": [
+        "61.2\\%"
+      ],
+      "raw_val": 61.2,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table4a",
+      "name": "ufldv2_matched_oof_aupr",
+      "expected_any": [
+        "0.9033",
+        ".9033"
+      ],
+      "raw_val": 0.9033,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table4a",
+      "name": "ufldv2_matched_ins_aupr",
+      "expected_any": [
+        "0.8870",
+        ".8870"
+      ],
+      "raw_val": 0.887,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table4a",
+      "name": "ufldv2_matched_oof_ece",
+      "expected_any": [
+        "0.0954",
+        ".0954"
+      ],
+      "raw_val": 0.0954,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table4a",
+      "name": "ufldv2_matched_ins_ece",
+      "expected_any": [
+        "0.1565",
+        ".1565"
+      ],
+      "raw_val": 0.1565,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table4a",
+      "name": "ufldv2_matched_oof_raw_brier",
+      "expected_any": [
+        "0.1272",
+        ".1272"
+      ],
+      "raw_val": 0.1272,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table4a",
+      "name": "ufldv2_matched_oof_platt_brier",
+      "expected_any": [
+        "0.1096",
+        ".1096"
+      ],
+      "raw_val": 0.1096,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table4a",
+      "name": "seglane_matched_oof_aupr",
+      "expected_any": [
+        "0.8924",
+        ".8924"
+      ],
+      "raw_val": 0.8924,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table4a",
+      "name": "seglane_matched_ins_aupr",
+      "expected_any": [
+        "0.8782",
+        ".8782"
+      ],
+      "raw_val": 0.8782,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table4a",
+      "name": "seglane_matched_oof_ece",
+      "expected_any": [
+        "0.0268",
+        ".0268"
+      ],
+      "raw_val": 0.0268,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table4a",
+      "name": "seglane_matched_ins_ece",
+      "expected_any": [
+        "0.1097",
+        ".1097"
+      ],
+      "raw_val": 0.1097,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table4a",
+      "name": "seglane_matched_oof_raw_brier",
+      "expected_any": [
+        "0.1177",
+        ".1177"
+      ],
+      "raw_val": 0.1177,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table4a",
+      "name": "seglane_matched_oof_platt_brier",
+      "expected_any": [
+        "0.1189",
+        ".1189"
+      ],
+      "raw_val": 0.1189,
+      "source": "stage2_logreg_seglane_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table4c",
+      "name": "miou_iou_0.3_lr_aupr",
+      "expected_any": [
+        "0.879",
+        ".879"
+      ],
+      "raw_val": 0.8789,
+      "source": "stage2_logreg_mask_iou_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table4c",
+      "name": "miou_iou_0.3_silent_lr",
+      "expected_any": [
+        "0.369",
+        ".369"
+      ],
+      "raw_val": 0.3689,
+      "source": "stage2_logreg_mask_iou_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table4c",
+      "name": "miou_iou_0.3_silent_van",
+      "expected_any": [
+        "0.580",
+        ".580"
+      ],
+      "raw_val": 0.5795,
+      "source": "stage2_logreg_mask_iou_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table4c",
+      "name": "miou_iou_0.5_lr_aupr",
+      "expected_any": [
+        "0.903",
+        ".903"
+      ],
+      "raw_val": 0.9029,
+      "source": "stage2_logreg_mask_iou_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table4c",
+      "name": "miou_iou_0.5_silent_lr",
+      "expected_any": [
+        "0.254",
+        ".254"
+      ],
+      "raw_val": 0.2535,
+      "source": "stage2_logreg_mask_iou_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table4c",
+      "name": "miou_iou_0.5_silent_van",
+      "expected_any": [
+        "0.541",
+        ".541"
+      ],
+      "raw_val": 0.5408,
+      "source": "stage2_logreg_mask_iou_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table4c",
+      "name": "miou_iou_0.7_lr_aupr",
+      "expected_any": [
+        "0.922",
+        ".922"
+      ],
+      "raw_val": 0.9224,
+      "source": "stage2_logreg_mask_iou_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table4c",
+      "name": "miou_iou_0.7_silent_lr",
+      "expected_any": [
+        "0.044",
+        ".044",
+        "0.043",
+        ".043"
+      ],
+      "raw_val": 0.0435,
+      "source": "stage2_logreg_mask_iou_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table4c",
+      "name": "miou_iou_0.7_silent_van",
+      "expected_any": [
+        "0.260",
+        ".260"
+      ],
+      "raw_val": 0.2598,
+      "source": "stage2_logreg_mask_iou_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table4d",
+      "name": "ema_beta_1.0_clip_mass",
+      "expected_any": [
+        "0.0320",
+        ".0320"
+      ],
+      "raw_val": 0.032,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table4d",
+      "name": "ema_beta_1.0_flip_all",
+      "expected_any": [
+        "15.1"
+      ],
+      "raw_val": 0.1511,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table4d",
+      "name": "ema_beta_1.0_fr_acc",
+      "expected_any": [
+        "22.5\\%"
+      ],
+      "raw_val": 0.2252,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table4d",
+      "name": "ema_beta_0.5_clip_mass",
+      "expected_any": [
+        "0.0312",
+        ".0312"
+      ],
+      "raw_val": 0.0312,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table4d",
+      "name": "ema_beta_0.5_flip_all",
+      "expected_any": [
+        "6.7"
+      ],
+      "raw_val": 0.067,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table4d",
+      "name": "ema_beta_0.5_fr_acc",
+      "expected_any": [
+        "31.6\\%"
+      ],
+      "raw_val": 0.3161,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table4d",
+      "name": "ema_beta_0.3_clip_mass",
+      "expected_any": [
+        "0.0338",
+        ".0338"
+      ],
+      "raw_val": 0.0338,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table4d",
+      "name": "ema_beta_0.3_flip_all",
+      "expected_any": [
+        "4.7"
+      ],
+      "raw_val": 0.0465,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table4d",
+      "name": "ema_beta_0.3_fr_acc",
+      "expected_any": [
+        "34.5\\%"
+      ],
+      "raw_val": 0.3447,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table4d",
+      "name": "ema_beta_0.2_clip_mass",
+      "expected_any": [
+        "0.0348",
+        ".0348"
+      ],
+      "raw_val": 0.0348,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table4d",
+      "name": "ema_beta_0.2_flip_all",
+      "expected_any": [
+        "3.1"
+      ],
+      "raw_val": 0.0309,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table4d",
+      "name": "ema_beta_0.2_fr_acc",
+      "expected_any": [
+        "36.0\\%"
+      ],
+      "raw_val": 0.3595,
+      "source": "stage2_logreg_ufldv2_benchmark.json",
+      "ok": true
+    },
+    {
+      "group": "Table5_B5",
+      "name": "ufldv2_base_fp16_gpu_only_mean",
+      "expected_any": [
+        "10.37"
+      ],
+      "raw_val": 10.3694,
+      "source": "stage2_latency_and_parity.json",
+      "ok": true
+    },
+    {
+      "group": "Table5_B5",
+      "name": "ufldv2_base_fp16_gpu_only_p95",
+      "expected_any": [
+        "10.72"
+      ],
+      "raw_val": 10.7221,
+      "source": "stage2_latency_and_parity.json",
+      "ok": true
+    },
+    {
+      "group": "Table5_B5",
+      "name": "ufldv2_base_fp16_gpu_only_p99",
+      "expected_any": [
+        "10.87"
+      ],
+      "raw_val": 10.8732,
+      "source": "stage2_latency_and_parity.json",
+      "ok": true
+    },
+    {
+      "group": "Table5_B5",
+      "name": "ufldv2_base_fp16_gpu_only_fps",
+      "expected_any": [
+        "96.4"
+      ],
+      "raw_val": 96.44,
+      "source": "stage2_latency_and_parity.json",
+      "ok": true
+    },
+    {
+      "group": "Table5_B5",
+      "name": "ufldv2_e2e_gpu_resident_logreg_mean",
+      "expected_any": [
+        "11.80"
+      ],
+      "raw_val": 11.8027,
+      "source": "stage2_latency_and_parity.json",
+      "ok": true
+    },
+    {
+      "group": "Table5_B5",
+      "name": "ufldv2_e2e_gpu_resident_logreg_p95",
+      "expected_any": [
+        "12.68"
+      ],
+      "raw_val": 12.6776,
+      "source": "stage2_latency_and_parity.json",
+      "ok": true
+    },
+    {
+      "group": "Table5_B5",
+      "name": "ufldv2_e2e_gpu_resident_logreg_p99",
+      "expected_any": [
+        "12.97"
+      ],
+      "raw_val": 12.9695,
+      "source": "stage2_latency_and_parity.json",
+      "ok": true
+    },
+    {
+      "group": "Table5_B5",
+      "name": "ufldv2_e2e_gpu_resident_logreg_fps",
+      "expected_any": [
+        "84.7"
+      ],
+      "raw_val": 84.73,
+      "source": "stage2_latency_and_parity.json",
+      "ok": true
+    },
+    {
+      "group": "Table5_B5",
+      "name": "ufldv2_e2e_sensor_h2d_to_polyline_plus_crc_logreg_mean",
+      "expected_any": [
+        "13.76"
+      ],
+      "raw_val": 13.7581,
+      "source": "stage2_latency_and_parity.json",
+      "ok": true
+    },
+    {
+      "group": "Table5_B5",
+      "name": "ufldv2_e2e_sensor_h2d_to_polyline_plus_crc_logreg_p95",
+      "expected_any": [
+        "14.53"
+      ],
+      "raw_val": 14.5287,
+      "source": "stage2_latency_and_parity.json",
+      "ok": true
+    },
+    {
+      "group": "Table5_B5",
+      "name": "ufldv2_e2e_sensor_h2d_to_polyline_plus_crc_logreg_p99",
+      "expected_any": [
+        "15.18"
+      ],
+      "raw_val": 15.1795,
+      "source": "stage2_latency_and_parity.json",
+      "ok": true
+    },
+    {
+      "group": "Table5_B5",
+      "name": "ufldv2_e2e_sensor_h2d_to_polyline_plus_crc_logreg_fps",
+      "expected_any": [
+        "72.7"
+      ],
+      "raw_val": 72.68,
+      "source": "stage2_latency_and_parity.json",
+      "ok": true
+    },
+    {
+      "group": "Table5_B5",
+      "name": "ufldv2_e2e_sensor_h2d_to_polyline_plus_crc_mlp_mean",
+      "expected_any": [
+        "13.98"
+      ],
+      "raw_val": 13.984,
+      "source": "stage2_latency_and_parity.json",
+      "ok": true
+    },
+    {
+      "group": "Table5_B5",
+      "name": "ufldv2_e2e_sensor_h2d_to_polyline_plus_crc_mlp_p95",
+      "expected_any": [
+        "14.96"
+      ],
+      "raw_val": 14.9627,
+      "source": "stage2_latency_and_parity.json",
+      "ok": true
+    },
+    {
+      "group": "Table5_B5",
+      "name": "ufldv2_e2e_sensor_h2d_to_polyline_plus_crc_mlp_p99",
+      "expected_any": [
+        "15.74"
+      ],
+      "raw_val": 15.7428,
+      "source": "stage2_latency_and_parity.json",
+      "ok": true
+    },
+    {
+      "group": "Table5_B5",
+      "name": "ufldv2_e2e_sensor_h2d_to_polyline_plus_crc_mlp_fps",
+      "expected_any": [
+        "71.5"
+      ],
+      "raw_val": 71.51,
+      "source": "stage2_latency_and_parity.json",
+      "ok": true
+    },
+    {
+      "group": "Table5_B5",
+      "name": "ufldv2_e2e_hybrid_cpu_410x148_polyline_plus_crc_logreg_mean",
+      "expected_any": [
+        "15.98"
+      ],
+      "raw_val": 15.977,
+      "source": "stage2_latency_and_parity.json",
+      "ok": true
+    },
+    {
+      "group": "Table5_B5",
+      "name": "ufldv2_e2e_hybrid_cpu_410x148_polyline_plus_crc_logreg_p95",
+      "expected_any": [
+        "17.03"
+      ],
+      "raw_val": 17.0258,
+      "source": "stage2_latency_and_parity.json",
+      "ok": true
+    },
+    {
+      "group": "Table5_B5",
+      "name": "ufldv2_e2e_hybrid_cpu_410x148_polyline_plus_crc_logreg_p99",
+      "expected_any": [
+        "18.57"
+      ],
+      "raw_val": 18.5739,
+      "source": "stage2_latency_and_parity.json",
+      "ok": true
+    },
+    {
+      "group": "Table5_B5",
+      "name": "ufldv2_e2e_hybrid_cpu_410x148_polyline_plus_crc_logreg_fps",
+      "expected_any": [
+        "62.6"
+      ],
+      "raw_val": 62.59,
+      "source": "stage2_latency_and_parity.json",
+      "ok": true
+    },
+    {
+      "group": "Table5_B5",
+      "name": "seglane_base_fp16_gpu_only_mean",
+      "expected_any": [
+        "5.20"
+      ],
+      "raw_val": 5.197,
+      "source": "stage2_latency_and_parity.json",
+      "ok": true
+    },
+    {
+      "group": "Table5_B5",
+      "name": "seglane_base_fp16_gpu_only_p95",
+      "expected_any": [
+        "5.91"
+      ],
+      "raw_val": 5.9114,
+      "source": "stage2_latency_and_parity.json",
+      "ok": true
+    },
+    {
+      "group": "Table5_B5",
+      "name": "seglane_base_fp16_gpu_only_p99",
+      "expected_any": [
+        "6.23"
+      ],
+      "raw_val": 6.2331,
+      "source": "stage2_latency_and_parity.json",
+      "ok": true
+    },
+    {
+      "group": "Table5_B5",
+      "name": "seglane_base_fp16_gpu_only_fps",
+      "expected_any": [
+        "192.4"
+      ],
+      "raw_val": 192.42,
+      "source": "stage2_latency_and_parity.json",
+      "ok": true
+    },
+    {
+      "group": "Table5_B5",
+      "name": "seglane_e2e_gpu_resident_logreg_mean",
+      "expected_any": [
+        "6.86"
+      ],
+      "raw_val": 6.8638,
+      "source": "stage2_latency_and_parity.json",
+      "ok": true
+    },
+    {
+      "group": "Table5_B5",
+      "name": "seglane_e2e_gpu_resident_logreg_p95",
+      "expected_any": [
+        "7.72"
+      ],
+      "raw_val": 7.7223,
+      "source": "stage2_latency_and_parity.json",
+      "ok": true
+    },
+    {
+      "group": "Table5_B5",
+      "name": "seglane_e2e_gpu_resident_logreg_p99",
+      "expected_any": [
+        "9.18"
+      ],
+      "raw_val": 9.1816,
+      "source": "stage2_latency_and_parity.json",
+      "ok": true
+    },
+    {
+      "group": "Table5_B5",
+      "name": "seglane_e2e_gpu_resident_logreg_fps",
+      "expected_any": [
+        "145.7"
+      ],
+      "raw_val": 145.69,
+      "source": "stage2_latency_and_parity.json",
+      "ok": true
+    },
+    {
+      "group": "Table5_B5",
+      "name": "seglane_e2e_sensor_h2d_to_polyline_plus_crc_logreg_mean",
+      "expected_any": [
+        "7.71"
+      ],
+      "raw_val": 7.7097,
+      "source": "stage2_latency_and_parity.json",
+      "ok": true
+    },
+    {
+      "group": "Table5_B5",
+      "name": "seglane_e2e_sensor_h2d_to_polyline_plus_crc_logreg_p95",
+      "expected_any": [
+        "9.13"
+      ],
+      "raw_val": 9.1307,
+      "source": "stage2_latency_and_parity.json",
+      "ok": true
+    },
+    {
+      "group": "Table5_B5",
+      "name": "seglane_e2e_sensor_h2d_to_polyline_plus_crc_logreg_p99",
+      "expected_any": [
+        "9.57"
+      ],
+      "raw_val": 9.5658,
+      "source": "stage2_latency_and_parity.json",
+      "ok": true
+    },
+    {
+      "group": "Table5_B5",
+      "name": "seglane_e2e_sensor_h2d_to_polyline_plus_crc_logreg_fps",
+      "expected_any": [
+        "129.7"
+      ],
+      "raw_val": 129.71,
+      "source": "stage2_latency_and_parity.json",
+      "ok": true
+    },
+    {
+      "group": "Table5_B5",
+      "name": "seglane_e2e_sensor_h2d_to_polyline_plus_crc_mlp_mean",
+      "expected_any": [
+        "7.84"
+      ],
+      "raw_val": 7.8363,
+      "source": "stage2_latency_and_parity.json",
+      "ok": true
+    },
+    {
+      "group": "Table5_B5",
+      "name": "seglane_e2e_sensor_h2d_to_polyline_plus_crc_mlp_p95",
+      "expected_any": [
+        "8.81"
+      ],
+      "raw_val": 8.8091,
+      "source": "stage2_latency_and_parity.json",
+      "ok": true
+    },
+    {
+      "group": "Table5_B5",
+      "name": "seglane_e2e_sensor_h2d_to_polyline_plus_crc_mlp_p99",
+      "expected_any": [
+        "9.68"
+      ],
+      "raw_val": 9.6781,
+      "source": "stage2_latency_and_parity.json",
+      "ok": true
+    },
+    {
+      "group": "Table5_B5",
+      "name": "seglane_e2e_sensor_h2d_to_polyline_plus_crc_mlp_fps",
+      "expected_any": [
+        "127.6"
+      ],
+      "raw_val": 127.61,
+      "source": "stage2_latency_and_parity.json",
+      "ok": true
+    },
+    {
+      "group": "Table5_B5",
+      "name": "seglane_e2e_hybrid_cpu_410x148_polyline_plus_crc_logreg_mean",
+      "expected_any": [
+        "10.03"
+      ],
+      "raw_val": 10.0321,
+      "source": "stage2_latency_and_parity.json",
+      "ok": true
+    },
+    {
+      "group": "Table5_B5",
+      "name": "seglane_e2e_hybrid_cpu_410x148_polyline_plus_crc_logreg_p95",
+      "expected_any": [
+        "11.14"
+      ],
+      "raw_val": 11.1409,
+      "source": "stage2_latency_and_parity.json",
+      "ok": true
+    },
+    {
+      "group": "Table5_B5",
+      "name": "seglane_e2e_hybrid_cpu_410x148_polyline_plus_crc_logreg_p99",
+      "expected_any": [
+        "11.65"
+      ],
+      "raw_val": 11.6492,
+      "source": "stage2_latency_and_parity.json",
+      "ok": true
+    },
+    {
+      "group": "Table5_B5",
+      "name": "seglane_e2e_hybrid_cpu_410x148_polyline_plus_crc_logreg_fps",
+      "expected_any": [
+        "99.7"
+      ],
+      "raw_val": 99.68,
+      "source": "stage2_latency_and_parity.json",
+      "ok": true
+    },
+    {
+      "group": "Table5_B5",
+      "name": "ufldv2_vram",
+      "expected_any": [
+        "1{,}211.4"
+      ],
+      "raw_val": 1211.38,
+      "source": "stage2_latency_and_parity.json",
+      "ok": true
+    },
+    {
+      "group": "Table5_B5",
+      "name": "seglane_vram",
+      "expected_any": [
+        "180.7"
+      ],
+      "raw_val": 180.68,
+      "source": "stage2_latency_and_parity.json",
+      "ok": true
+    },
+    {
+      "group": "Table5_B5",
+      "name": "logreg_head_fwd",
+      "expected_any": [
+        "0.042"
+      ],
+      "raw_val": 0.0418,
+      "source": "stage2_latency_and_parity.json",
+      "ok": true
+    },
+    {
+      "group": "Table6a",
+      "name": "cat_normal_n_ego",
+      "expected_any": [
+        "9620/315"
+      ],
+      "raw_val": [
+        9620,
+        315
+      ],
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table6a",
+      "name": "cat_normal_yfail",
+      "expected_any": [
+        "17.3\\%"
+      ],
+      "raw_val": 0.1734,
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table6a",
+      "name": "cat_normal_auroc",
+      "expected_any": [
+        "0.857",
+        ".857"
+      ],
+      "raw_val": 0.8567,
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table6a",
+      "name": "cat_normal_aupr",
+      "expected_any": [
+        "0.699",
+        ".699"
+      ],
+      "raw_val": 0.6988,
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table6a",
+      "name": "cat_normal_clip_mass",
+      "expected_any": [
+        "0.007",
+        ".007"
+      ],
+      "raw_val": 0.0074,
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table6a",
+      "name": "cat_arrow_n_ego",
+      "expected_any": [
+        "890/225"
+      ],
+      "raw_val": [
+        890,
+        225
+      ],
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table6a",
+      "name": "cat_arrow_yfail",
+      "expected_any": [
+        "23.7\\%"
+      ],
+      "raw_val": 0.2371,
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table6a",
+      "name": "cat_arrow_auroc",
+      "expected_any": [
+        "0.908",
+        ".908"
+      ],
+      "raw_val": 0.9078,
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table6a",
+      "name": "cat_arrow_aupr",
+      "expected_any": [
+        "0.807",
+        ".807"
+      ],
+      "raw_val": 0.8069,
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table6a",
+      "name": "cat_arrow_clip_mass",
+      "expected_any": [
+        "0.005",
+        ".005"
+      ],
+      "raw_val": 0.0053,
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table6a",
+      "name": "cat_crowd_n_ego",
+      "expected_any": [
+        "8109/326"
+      ],
+      "raw_val": [
+        8109,
+        326
+      ],
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table6a",
+      "name": "cat_crowd_yfail",
+      "expected_any": [
+        "36.1\\%"
+      ],
+      "raw_val": 0.3607,
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table6a",
+      "name": "cat_crowd_auroc",
+      "expected_any": [
+        "0.912",
+        ".912"
+      ],
+      "raw_val": 0.9116,
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table6a",
+      "name": "cat_crowd_aupr",
+      "expected_any": [
+        "0.882",
+        ".882"
+      ],
+      "raw_val": 0.882,
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table6a",
+      "name": "cat_crowd_clip_mass",
+      "expected_any": [
+        "0.008",
+        ".008"
+      ],
+      "raw_val": 0.0076,
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table6a",
+      "name": "cat_night_n_ego",
+      "expected_any": [
+        "6266/59"
+      ],
+      "raw_val": [
+        6266,
+        59
+      ],
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table6a",
+      "name": "cat_night_yfail",
+      "expected_any": [
+        "43.2\\%"
+      ],
+      "raw_val": 0.4322,
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table6a",
+      "name": "cat_night_auroc",
+      "expected_any": [
+        "0.916",
+        ".916"
+      ],
+      "raw_val": 0.9161,
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table6a",
+      "name": "cat_night_aupr",
+      "expected_any": [
+        "0.915",
+        ".915"
+      ],
+      "raw_val": 0.9149,
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table6a",
+      "name": "cat_night_clip_mass",
+      "expected_any": [
+        "0.003",
+        ".003"
+      ],
+      "raw_val": 0.0034,
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table6a",
+      "name": "cat_curve_n_ego",
+      "expected_any": [
+        "422/70"
+      ],
+      "raw_val": [
+        422,
+        70
+      ],
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table6a",
+      "name": "cat_curve_yfail",
+      "expected_any": [
+        "60.2\\%"
+      ],
+      "raw_val": 0.6019,
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table6a",
+      "name": "cat_curve_auroc",
+      "expected_any": [
+        "0.905",
+        ".905"
+      ],
+      "raw_val": 0.9048,
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table6a",
+      "name": "cat_curve_aupr",
+      "expected_any": [
+        "0.944",
+        ".944"
+      ],
+      "raw_val": 0.9438,
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table6a",
+      "name": "cat_curve_clip_mass",
+      "expected_any": [
+        "0.007",
+        ".007"
+      ],
+      "raw_val": 0.0071,
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table6a",
+      "name": "cat_shadow_n_ego",
+      "expected_any": [
+        "901/95"
+      ],
+      "raw_val": [
+        901,
+        95
+      ],
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table6a",
+      "name": "cat_shadow_yfail",
+      "expected_any": [
+        "60.3\\%"
+      ],
+      "raw_val": 0.6027,
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table6a",
+      "name": "cat_shadow_auroc",
+      "expected_any": [
+        "0.917",
+        ".917"
+      ],
+      "raw_val": 0.9171,
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table6a",
+      "name": "cat_shadow_aupr",
+      "expected_any": [
+        "0.938",
+        ".938"
+      ],
+      "raw_val": 0.9377,
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table6a",
+      "name": "cat_shadow_clip_mass",
+      "expected_any": [
+        "0.000",
+        ".000"
+      ],
+      "raw_val": 0.0003,
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table6a",
+      "name": "cat_hlight_n_ego",
+      "expected_any": [
+        "480/48"
+      ],
+      "raw_val": [
+        480,
+        48
+      ],
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table6a",
+      "name": "cat_hlight_yfail",
+      "expected_any": [
+        "64.4\\%"
+      ],
+      "raw_val": 0.6438,
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table6a",
+      "name": "cat_hlight_auroc",
+      "expected_any": [
+        "0.910",
+        ".910"
+      ],
+      "raw_val": 0.9096,
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table6a",
+      "name": "cat_hlight_aupr",
+      "expected_any": [
+        "0.953",
+        ".953"
+      ],
+      "raw_val": 0.9531,
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table6a",
+      "name": "cat_hlight_clip_mass",
+      "expected_any": [
+        "0.001",
+        ".001"
+      ],
+      "raw_val": 0.0012,
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table6a",
+      "name": "cat_noline_n_ego",
+      "expected_any": [
+        "4058/276"
+      ],
+      "raw_val": [
+        4058,
+        276
+      ],
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table6a",
+      "name": "cat_noline_yfail",
+      "expected_any": [
+        "84.1\\%"
+      ],
+      "raw_val": 0.8413,
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table6a",
+      "name": "cat_noline_auroc",
+      "expected_any": [
+        "0.923",
+        ".923"
+      ],
+      "raw_val": 0.9231,
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table6a",
+      "name": "cat_noline_aupr",
+      "expected_any": [
+        "0.985",
+        ".985"
+      ],
+      "raw_val": 0.9845,
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table6a",
+      "name": "cat_noline_clip_mass",
+      "expected_any": [
+        "0.006",
+        ".006"
+      ],
+      "raw_val": 0.0062,
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table6b",
+      "name": "culane_c_max_mean_frame",
+      "expected_any": [
+        "0.0069"
+      ],
+      "raw_val": 0.0069,
+      "source": "stage2_logreg_external_stress.json",
+      "ok": true
+    },
+    {
+      "group": "Table6b",
+      "name": "culane_c_max_mean_clip",
+      "expected_any": [
+        "0.0092"
+      ],
+      "raw_val": 0.0092,
+      "source": "stage2_logreg_external_stress.json",
+      "ok": true
+    },
+    {
+      "group": "Table6b",
+      "name": "culane_c_max_seed_frame",
+      "expected_any": [
+        "0.0090"
+      ],
+      "raw_val": 0.009,
+      "source": "stage2_logreg_external_stress.json",
+      "ok": true
+    },
+    {
+      "group": "Table6b",
+      "name": "culane_c_max_seed_clip",
+      "expected_any": [
+        "0.0118"
+      ],
+      "raw_val": 0.0118,
+      "source": "stage2_logreg_external_stress.json",
+      "ok": true
+    },
+    {
+      "group": "Table6b",
+      "name": "culane_c_max_upper_ci",
+      "expected_any": [
+        "0.0185"
+      ],
+      "raw_val": 0.0185,
+      "source": "stage2_logreg_external_stress.json",
+      "ok": true
+    },
+    {
+      "group": "Table6b",
+      "name": "vil_anisotropic_direct_resize_auroc",
+      "expected_any": [
+        "0.934",
+        ".934"
+      ],
+      "raw_val": 0.9342,
+      "source": "stage2_logreg_external_stress.json",
+      "ok": true
+    },
+    {
+      "group": "Table6b",
+      "name": "vil_anisotropic_direct_resize_f1",
+      "expected_any": [
+        "15.7"
+      ],
+      "raw_val": 15.67,
+      "source": "stage2_logreg_external_stress.json",
+      "ok": true
+    },
+    {
+      "group": "Table6b",
+      "name": "vil_anisotropic_direct_resize_yfail",
+      "expected_any": [
+        "93.6\\%"
+      ],
+      "raw_val": 0.9357,
+      "source": "stage2_logreg_external_stress.json",
+      "ok": true
+    },
+    {
+      "group": "Table6b",
+      "name": "vil_aspect_preserving_bottom_crop_auroc",
+      "expected_any": [
+        "0.996",
+        ".996"
+      ],
+      "raw_val": 0.9958,
+      "source": "stage2_logreg_external_stress.json",
+      "ok": true
+    },
+    {
+      "group": "Table6b",
+      "name": "vil_aspect_preserving_bottom_crop_f1",
+      "expected_any": [
+        "28.6"
+      ],
+      "raw_val": 28.58,
+      "source": "stage2_logreg_external_stress.json",
+      "ok": true
+    },
+    {
+      "group": "Table6b",
+      "name": "vil_aspect_preserving_bottom_crop_yfail",
+      "expected_any": [
+        "71.3\\%"
+      ],
+      "raw_val": 0.7128,
+      "source": "stage2_logreg_external_stress.json",
+      "ok": true
+    },
+    {
+      "group": "Table6b",
+      "name": "vil_aspect_preserving_letterbox_auroc",
+      "expected_any": [
+        "0.898",
+        ".898"
+      ],
+      "raw_val": 0.898,
+      "source": "stage2_logreg_external_stress.json",
+      "ok": true
+    },
+    {
+      "group": "Table6b",
+      "name": "vil_aspect_preserving_letterbox_f1",
+      "expected_any": [
+        "19.1"
+      ],
+      "raw_val": 19.0567,
+      "source": "stage2_logreg_external_stress.json",
+      "ok": true
+    },
+    {
+      "group": "Table6b",
+      "name": "vil_aspect_preserving_letterbox_yfail",
+      "expected_any": [
+        "81.5\\%"
+      ],
+      "raw_val": 0.8151,
+      "source": "stage2_logreg_external_stress.json",
+      "ok": true
+    },
+    {
+      "group": "Table7_3State",
+      "name": "table7_blocks_parsed",
+      "ok": true,
+      "detail": "regex split",
+      "source": "paper/main.tex"
+    },
+    {
+      "group": "Table7_3State",
+      "name": "ufldv2_r18_lam_hat_alpha05",
+      "expected_any": [
+        "-0.058",
+        "-.058"
+      ],
+      "raw_val": -0.05788229369823839,
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table7_3State",
+      "name": "ufldv2_r18_testin_s1_row",
+      "expected_any": [
+        "$8{,}243$ & $2{,}857$ & $5{,}386$ & $34.7\\%$"
+      ],
+      "raw_val": 2857,
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table7_3State",
+      "name": "ufldv2_r18_testin_s2_row",
+      "expected_any": [
+        "$5{,}605$ & $261$ & $5{,}344$ & $95.3\\%$"
+      ],
+      "raw_val": 5344,
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table7_3State",
+      "name": "ufldv2_r18_testin_s3_row",
+      "expected_any": [
+        "$1{,}318$ & $5$ & $1{,}313$ & $99.6\\%$ abst. & $243$ & $5$ ($-97.2\\%$)"
+      ],
+      "raw_val": {
+        "n_frames": 1318,
+        "accepted": 5,
+        "abstained": 1313,
+        "abstain_rate": 0.9962,
+        "raw_fp_frames": 243,
+        "accepted_fp_frames": 5,
+        "raw_fp_lanes": 651,
+        "accepted_fp_lanes": 18,
+        "cond_fp_among_accepted": 1.0
+      },
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table7_3State",
+      "name": "ufldv2_r18_test_s12_exact_row",
+      "expected_any": [
+        "$18{,}714/12{,}032$ & $4{,}121/156$ & $14{,}593/11{,}876$ & $22.0/98.7\\%$"
+      ],
+      "raw_val": {
+        "usable": [
+          18714,
+          4121,
+          14593,
+          0.2202
+        ],
+        "hazard": [
+          12032,
+          156,
+          11876,
+          0.987
+        ]
+      },
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table7_3State",
+      "name": "ufldv2_r18_test_s3_exact_row",
+      "expected_any": [
+        "$3{,}122/812$ & $23/1$ & $3{,}099/811$ & $\\mathbf{99.3}/\\mathbf{99.9\\%}$ & $712/240$ & $23$ ($-95.2\\%$)/$1$ ($-99.2\\%$)"
+      ],
+      "raw_val": {
+        "crossroad": {
+          "n_frames": 3122,
+          "accepted": 23,
+          "abstained": 3099,
+          "abstain_rate": 0.9926,
+          "raw_fp_frames": 712,
+          "raw_fp_frame_rate": 0.2281,
+          "accepted_fp_frames": 23,
+          "accepted_fp_frame_rate": 0.0074,
+          "raw_fp_lanes": 1916,
+          "accepted_fp_lanes": 92,
+          "frame_fp_reduction_pct": 96.77,
+          "lane_fp_reduction_pct": 95.2,
+          "cond_fp_among_accepted": 1.0
+        },
+        "non_cross": {
+          "n_frames": 812,
+          "accepted": 1,
+          "abstained": 811,
+          "abstain_rate": 0.9988,
+          "raw_fp_frames": 240,
+          "raw_fp_frame_rate": 0.2956,
+          "accepted_fp_frames": 1,
+          "accepted_fp_frame_rate": 0.0012,
+          "raw_fp_lanes": 524,
+          "accepted_fp_lanes": 4,
+          "frame_fp_reduction_pct": 99.58,
+          "lane_fp_reduction_pct": 99.24,
+          "cond_fp_among_accepted": 1.0
+        }
+      },
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table7_3State",
+      "name": "ufldv2_r18_fn_testin_allfr",
+      "expected_any": [
+        "$3{,}123/15{,}166$ ($20.6\\%$)"
+      ],
+      "raw_val": 3123,
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table7_3State",
+      "name": "ufldv2_r18_fn_test_allfr",
+      "expected_any": [
+        "$4{,}301/34{,}680$ ($12.4\\%$)"
+      ],
+      "raw_val": 4301,
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table7_3State",
+      "name": "seglane_r34_lam_hat_alpha05",
+      "expected_any": [
+        "-0.248",
+        "-.248"
+      ],
+      "raw_val": -0.2475452748055017,
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table7_3State",
+      "name": "seglane_r34_testin_s1_row",
+      "expected_any": [
+        "$8{,}110$ & $5{,}732$ & $2{,}378$ & $70.7\\%$"
+      ],
+      "raw_val": 5732,
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table7_3State",
+      "name": "seglane_r34_testin_s2_row",
+      "expected_any": [
+        "$5{,}738$ & $576$ & $5{,}162$ & $90.0\\%$"
+      ],
+      "raw_val": 5162,
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table7_3State",
+      "name": "seglane_r34_testin_s3_row",
+      "expected_any": [
+        "$1{,}318$ & $7$ & $1{,}311$ & $99.5\\%$ abst. & $208$ & $7$ ($-95.8\\%$)"
+      ],
+      "raw_val": {
+        "n_frames": 1318,
+        "accepted": 7,
+        "abstained": 1311,
+        "abstain_rate": 0.9947,
+        "raw_fp_frames": 208,
+        "accepted_fp_frames": 7,
+        "raw_fp_lanes": 626,
+        "accepted_fp_lanes": 26,
+        "cond_fp_among_accepted": 1.0
+      },
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table7_3State",
+      "name": "seglane_r34_test_s12_exact_row",
+      "expected_any": [
+        "$19{,}203/11{,}543$ & $14{,}515/1{,}176$ & $4{,}688/10{,}367$ & $75.6/89.8\\%$"
+      ],
+      "raw_val": {
+        "usable": [
+          19203,
+          14515,
+          4688,
+          0.7559
+        ],
+        "hazard": [
+          11543,
+          1176,
+          10367,
+          0.8981
+        ]
+      },
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table7_3State",
+      "name": "seglane_r34_test_s3_exact_row",
+      "expected_any": [
+        "$3{,}122/812$ & $15/7$ & $3{,}107/805$ & $\\mathbf{99.5}/\\mathbf{99.1\\%}$ & $823/229$ & $15$ ($-97.7\\%$)/$7$ ($-96.6\\%$)"
+      ],
+      "raw_val": {
+        "crossroad": {
+          "n_frames": 3122,
+          "accepted": 15,
+          "abstained": 3107,
+          "abstain_rate": 0.9952,
+          "raw_fp_frames": 823,
+          "raw_fp_frame_rate": 0.2636,
+          "accepted_fp_frames": 15,
+          "accepted_fp_frame_rate": 0.0048,
+          "raw_fp_lanes": 2167,
+          "accepted_fp_lanes": 51,
+          "frame_fp_reduction_pct": 98.18,
+          "lane_fp_reduction_pct": 97.65,
+          "cond_fp_among_accepted": 1.0
+        },
+        "non_cross": {
+          "n_frames": 812,
+          "accepted": 7,
+          "abstained": 805,
+          "abstain_rate": 0.9914,
+          "raw_fp_frames": 229,
+          "raw_fp_frame_rate": 0.282,
+          "accepted_fp_frames": 7,
+          "accepted_fp_frame_rate": 0.0086,
+          "raw_fp_lanes": 609,
+          "accepted_fp_lanes": 21,
+          "frame_fp_reduction_pct": 96.94,
+          "lane_fp_reduction_pct": 96.55,
+          "cond_fp_among_accepted": 1.0
+        }
+      },
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table7_3State",
+      "name": "seglane_r34_fn_testin_allfr",
+      "expected_any": [
+        "$6{,}315/15{,}166$ ($41.6\\%$)"
+      ],
+      "raw_val": 6315,
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table7_3State",
+      "name": "seglane_r34_fn_test_allfr",
+      "expected_any": [
+        "$15{,}713/34{,}680$ ($45.3\\%$)"
+      ],
+      "raw_val": 15713,
+      "source": "stage2_logreg_per_category_cis.json",
+      "ok": true
+    },
+    {
+      "group": "Table8_PrevSens",
+      "name": "ufldv2_r18_pi_0.10_alpha_0.05_acc",
+      "expected_any": [
+        "87.0\\pm 0.9"
+      ],
+      "raw_val": {
+        "mean": 0.869526,
+        "std": 0.009279,
+        "n_valid": 100
+      },
+      "source": "stage3_prevalence_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table8_PrevSens",
+      "name": "ufldv2_r18_pi_0.10_alpha_0.05_clip_mass",
+      "expected_any": [
+        "0.0345",
+        ".0345"
+      ],
+      "raw_val": 0.034546,
+      "source": "stage3_prevalence_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table8_PrevSens",
+      "name": "ufldv2_r18_pi_0.10_alpha_0.05_cond_risk",
+      "expected_any": [
+        "3.0"
+      ],
+      "raw_val": 0.03031,
+      "source": "stage3_prevalence_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table8_PrevSens",
+      "name": "ufldv2_r18_pi_0.10_alpha_0.10_acc",
+      "expected_any": [
+        "96.3\\pm 0.4"
+      ],
+      "raw_val": {
+        "mean": 0.962799,
+        "std": 0.004235,
+        "n_valid": 100
+      },
+      "source": "stage3_prevalence_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table8_PrevSens",
+      "name": "ufldv2_r18_pi_0.10_alpha_0.10_clip_mass",
+      "expected_any": [
+        "0.1132",
+        ".1132"
+      ],
+      "raw_val": 0.113219,
+      "source": "stage3_prevalence_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table8_PrevSens",
+      "name": "ufldv2_r18_pi_0.10_alpha_0.10_cond_risk",
+      "expected_any": [
+        "6.8"
+      ],
+      "raw_val": 0.067692,
+      "source": "stage3_prevalence_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table8_PrevSens",
+      "name": "ufldv2_r18_pi_0.20_alpha_0.05_acc",
+      "expected_any": [
+        "64.1\\pm 2.5"
+      ],
+      "raw_val": {
+        "mean": 0.641096,
+        "std": 0.024958,
+        "n_valid": 100
+      },
+      "source": "stage3_prevalence_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table8_PrevSens",
+      "name": "ufldv2_r18_pi_0.20_alpha_0.05_clip_mass",
+      "expected_any": [
+        "0.0342",
+        ".0342"
+      ],
+      "raw_val": 0.034197,
+      "source": "stage3_prevalence_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table8_PrevSens",
+      "name": "ufldv2_r18_pi_0.20_alpha_0.05_cond_risk",
+      "expected_any": [
+        "3.8"
+      ],
+      "raw_val": 0.037529,
+      "source": "stage3_prevalence_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table8_PrevSens",
+      "name": "ufldv2_r18_pi_0.20_alpha_0.10_acc",
+      "expected_any": [
+        "84.3\\pm 0.5"
+      ],
+      "raw_val": {
+        "mean": 0.84265,
+        "std": 0.005199,
+        "n_valid": 100
+      },
+      "source": "stage3_prevalence_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table8_PrevSens",
+      "name": "ufldv2_r18_pi_0.20_alpha_0.10_clip_mass",
+      "expected_any": [
+        "0.0840",
+        ".0840"
+      ],
+      "raw_val": 0.084016,
+      "source": "stage3_prevalence_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table8_PrevSens",
+      "name": "ufldv2_r18_pi_0.20_alpha_0.10_cond_risk",
+      "expected_any": [
+        "8.3"
+      ],
+      "raw_val": 0.082703,
+      "source": "stage3_prevalence_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table8_PrevSens",
+      "name": "ufldv2_r18_pi_0.30_alpha_0.05_acc",
+      "expected_any": [
+        "41.3\\pm 1.9"
+      ],
+      "raw_val": {
+        "mean": 0.412785,
+        "std": 0.019244,
+        "n_valid": 100
+      },
+      "source": "stage3_prevalence_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table8_PrevSens",
+      "name": "ufldv2_r18_pi_0.30_alpha_0.05_clip_mass",
+      "expected_any": [
+        "0.0329",
+        ".0329"
+      ],
+      "raw_val": 0.032902,
+      "source": "stage3_prevalence_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table8_PrevSens",
+      "name": "ufldv2_r18_pi_0.30_alpha_0.05_cond_risk",
+      "expected_any": [
+        "5.1"
+      ],
+      "raw_val": 0.050779,
+      "source": "stage3_prevalence_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table8_PrevSens",
+      "name": "ufldv2_r18_pi_0.30_alpha_0.10_acc",
+      "expected_any": [
+        "71.9\\pm 0.4"
+      ],
+      "raw_val": {
+        "mean": 0.719102,
+        "std": 0.004041,
+        "n_valid": 100
+      },
+      "source": "stage3_prevalence_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table8_PrevSens",
+      "name": "ufldv2_r18_pi_0.30_alpha_0.10_clip_mass",
+      "expected_any": [
+        "0.0828",
+        ".0828"
+      ],
+      "raw_val": 0.082761,
+      "source": "stage3_prevalence_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table8_PrevSens",
+      "name": "ufldv2_r18_pi_0.30_alpha_0.10_cond_risk",
+      "expected_any": [
+        "9.9"
+      ],
+      "raw_val": 0.099186,
+      "source": "stage3_prevalence_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table8_PrevSens",
+      "name": "ufldv2_r18_pi_0.40_alpha_0.05_acc",
+      "expected_any": [
+        "22.7\\pm 0.0"
+      ],
+      "raw_val": {
+        "mean": 0.22658,
+        "std": 0.000167,
+        "n_valid": 100
+      },
+      "source": "stage3_prevalence_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table8_PrevSens",
+      "name": "ufldv2_r18_pi_0.40_alpha_0.05_clip_mass",
+      "expected_any": [
+        "0.0316",
+        ".0316"
+      ],
+      "raw_val": 0.031589,
+      "source": "stage3_prevalence_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table8_PrevSens",
+      "name": "ufldv2_r18_pi_0.40_alpha_0.05_cond_risk",
+      "expected_any": [
+        "8.2"
+      ],
+      "raw_val": 0.082162,
+      "source": "stage3_prevalence_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table8_PrevSens",
+      "name": "ufldv2_r18_pi_0.40_alpha_0.10_acc",
+      "expected_any": [
+        "59.0\\pm 0.0"
+      ],
+      "raw_val": {
+        "mean": 0.590118,
+        "std": 0.000308,
+        "n_valid": 100
+      },
+      "source": "stage3_prevalence_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table8_PrevSens",
+      "name": "ufldv2_r18_pi_0.40_alpha_0.10_clip_mass",
+      "expected_any": [
+        "0.0832",
+        ".0832"
+      ],
+      "raw_val": 0.083175,
+      "source": "stage3_prevalence_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table8_PrevSens",
+      "name": "ufldv2_r18_pi_0.40_alpha_0.10_cond_risk",
+      "expected_any": [
+        "11.7"
+      ],
+      "raw_val": 0.116817,
+      "source": "stage3_prevalence_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table8_PrevSens",
+      "name": "seglane_r34_pi_0.10_alpha_0.05_acc",
+      "expected_any": [
+        "84.7\\pm 0.8"
+      ],
+      "raw_val": {
+        "mean": 0.846812,
+        "std": 0.007817,
+        "n_valid": 100
+      },
+      "source": "stage3_prevalence_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table8_PrevSens",
+      "name": "seglane_r34_pi_0.10_alpha_0.05_clip_mass",
+      "expected_any": [
+        "0.0382",
+        ".0382"
+      ],
+      "raw_val": 0.038202,
+      "source": "stage3_prevalence_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table8_PrevSens",
+      "name": "seglane_r34_pi_0.10_alpha_0.05_cond_risk",
+      "expected_any": [
+        "3.3"
+      ],
+      "raw_val": 0.033462,
+      "source": "stage3_prevalence_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table8_PrevSens",
+      "name": "seglane_r34_pi_0.10_alpha_0.10_acc",
+      "expected_any": [
+        "94.5\\pm 0.3"
+      ],
+      "raw_val": {
+        "mean": 0.944832,
+        "std": 0.003325,
+        "n_valid": 100
+      },
+      "source": "stage3_prevalence_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table8_PrevSens",
+      "name": "seglane_r34_pi_0.10_alpha_0.10_clip_mass",
+      "expected_any": [
+        "0.0912",
+        ".0912"
+      ],
+      "raw_val": 0.091218,
+      "source": "stage3_prevalence_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table8_PrevSens",
+      "name": "seglane_r34_pi_0.10_alpha_0.10_cond_risk",
+      "expected_any": [
+        "5.8"
+      ],
+      "raw_val": 0.058045,
+      "source": "stage3_prevalence_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table8_PrevSens",
+      "name": "seglane_r34_pi_0.20_alpha_0.05_acc",
+      "expected_any": [
+        "68.5\\pm 0.7"
+      ],
+      "raw_val": {
+        "mean": 0.684541,
+        "std": 0.006567,
+        "n_valid": 100
+      },
+      "source": "stage3_prevalence_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table8_PrevSens",
+      "name": "seglane_r34_pi_0.20_alpha_0.05_clip_mass",
+      "expected_any": [
+        "0.0370",
+        ".0370"
+      ],
+      "raw_val": 0.037045,
+      "source": "stage3_prevalence_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table8_PrevSens",
+      "name": "seglane_r34_pi_0.20_alpha_0.05_cond_risk",
+      "expected_any": [
+        "5.2"
+      ],
+      "raw_val": 0.051522,
+      "source": "stage3_prevalence_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table8_PrevSens",
+      "name": "seglane_r34_pi_0.20_alpha_0.10_acc",
+      "expected_any": [
+        "80.9\\pm 0.5"
+      ],
+      "raw_val": {
+        "mean": 0.809215,
+        "std": 0.00479,
+        "n_valid": 100
+      },
+      "source": "stage3_prevalence_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table8_PrevSens",
+      "name": "seglane_r34_pi_0.20_alpha_0.10_clip_mass",
+      "expected_any": [
+        "0.0798",
+        ".0798"
+      ],
+      "raw_val": 0.079828,
+      "source": "stage3_prevalence_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table8_PrevSens",
+      "name": "seglane_r34_pi_0.20_alpha_0.10_cond_risk",
+      "expected_any": [
+        "8.0"
+      ],
+      "raw_val": 0.079761,
+      "source": "stage3_prevalence_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table8_PrevSens",
+      "name": "seglane_r34_pi_0.30_alpha_0.05_acc",
+      "expected_any": [
+        "56.5\\pm 0.5"
+      ],
+      "raw_val": {
+        "mean": 0.565085,
+        "std": 0.005405,
+        "n_valid": 100
+      },
+      "source": "stage3_prevalence_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table8_PrevSens",
+      "name": "seglane_r34_pi_0.30_alpha_0.05_clip_mass",
+      "expected_any": [
+        "0.0358",
+        ".0358"
+      ],
+      "raw_val": 0.03577,
+      "source": "stage3_prevalence_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table8_PrevSens",
+      "name": "seglane_r34_pi_0.30_alpha_0.05_cond_risk",
+      "expected_any": [
+        "6.9"
+      ],
+      "raw_val": 0.068982,
+      "source": "stage3_prevalence_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table8_PrevSens",
+      "name": "seglane_r34_pi_0.30_alpha_0.10_acc",
+      "expected_any": [
+        "69.0\\pm 0.4"
+      ],
+      "raw_val": {
+        "mean": 0.689735,
+        "std": 0.003763,
+        "n_valid": 100
+      },
+      "source": "stage3_prevalence_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table8_PrevSens",
+      "name": "seglane_r34_pi_0.30_alpha_0.10_clip_mass",
+      "expected_any": [
+        "0.0818",
+        ".0818"
+      ],
+      "raw_val": 0.081828,
+      "source": "stage3_prevalence_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table8_PrevSens",
+      "name": "seglane_r34_pi_0.30_alpha_0.10_cond_risk",
+      "expected_any": [
+        "10.7"
+      ],
+      "raw_val": 0.107169,
+      "source": "stage3_prevalence_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table8_PrevSens",
+      "name": "seglane_r34_pi_0.40_alpha_0.05_acc",
+      "expected_any": [
+        "46.4\\pm 0.0"
+      ],
+      "raw_val": {
+        "mean": 0.464199,
+        "std": 0.000388,
+        "n_valid": 100
+      },
+      "source": "stage3_prevalence_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table8_PrevSens",
+      "name": "seglane_r34_pi_0.40_alpha_0.05_clip_mass",
+      "expected_any": [
+        "0.0349",
+        ".0349"
+      ],
+      "raw_val": 0.034928,
+      "source": "stage3_prevalence_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table8_PrevSens",
+      "name": "seglane_r34_pi_0.40_alpha_0.05_cond_risk",
+      "expected_any": [
+        "8.6"
+      ],
+      "raw_val": 0.086472,
+      "source": "stage3_prevalence_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table8_PrevSens",
+      "name": "seglane_r34_pi_0.40_alpha_0.10_acc",
+      "expected_any": [
+        "58.1\\pm 0.1"
+      ],
+      "raw_val": {
+        "mean": 0.581117,
+        "std": 0.00052,
+        "n_valid": 100
+      },
+      "source": "stage3_prevalence_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table8_PrevSens",
+      "name": "seglane_r34_pi_0.40_alpha_0.10_clip_mass",
+      "expected_any": [
+        "0.0806",
+        ".0806"
+      ],
+      "raw_val": 0.080561,
+      "source": "stage3_prevalence_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table8_PrevSens",
+      "name": "seglane_r34_pi_0.40_alpha_0.10_cond_risk",
+      "expected_any": [
+        "13.7"
+      ],
+      "raw_val": 0.13736,
+      "source": "stage3_prevalence_sensitivity.json",
+      "ok": true
+    },
+    {
+      "group": "Table9_Transfer",
+      "name": "vanilla_risk_auroc",
+      "expected_any": [
+        "0.9185"
+      ],
+      "raw_val": 0.918471,
+      "source": "stage3_official_pretrained_transfer.json",
+      "ok": true
+    },
+    {
+      "group": "Table9_Transfer",
+      "name": "vanilla_risk_aupr",
+      "expected_any": [
+        "0.8819"
+      ],
+      "raw_val": 0.881873,
+      "source": "stage3_official_pretrained_transfer.json",
+      "ok": true
+    },
+    {
+      "group": "Table9_Transfer",
+      "name": "vanilla_risk_eaurc",
+      "expected_any": [
+        "0.0368"
+      ],
+      "raw_val": 0.036849,
+      "source": "stage3_official_pretrained_transfer.json",
+      "ok": true
+    },
+    {
+      "group": "Table9_Transfer",
+      "name": "vanilla_risk_self1_80",
+      "expected_any": [
+        "85.85"
+      ],
+      "raw_val": 85.85,
+      "source": "stage3_official_pretrained_transfer.json",
+      "ok": true
+    },
+    {
+      "group": "Table9_Transfer",
+      "name": "ego_energy_mean_auroc",
+      "expected_any": [
+        "0.9107"
+      ],
+      "raw_val": 0.910726,
+      "source": "stage3_official_pretrained_transfer.json",
+      "ok": true
+    },
+    {
+      "group": "Table9_Transfer",
+      "name": "ego_energy_mean_aupr",
+      "expected_any": [
+        "0.8726"
+      ],
+      "raw_val": 0.872643,
+      "source": "stage3_official_pretrained_transfer.json",
+      "ok": true
+    },
+    {
+      "group": "Table9_Transfer",
+      "name": "ego_energy_mean_eaurc",
+      "expected_any": [
+        "0.0417"
+      ],
+      "raw_val": 0.041717,
+      "source": "stage3_official_pretrained_transfer.json",
+      "ok": true
+    },
+    {
+      "group": "Table9_Transfer",
+      "name": "ego_energy_mean_self1_80",
+      "expected_any": [
+        "85.58"
+      ],
+      "raw_val": 85.58,
+      "source": "stage3_official_pretrained_transfer.json",
+      "ok": true
+    },
+    {
+      "group": "Table9_Transfer",
+      "name": "ego_h_loc_mean_auroc",
+      "expected_any": [
+        "0.9205"
+      ],
+      "raw_val": 0.920468,
+      "source": "stage3_official_pretrained_transfer.json",
+      "ok": true
+    },
+    {
+      "group": "Table9_Transfer",
+      "name": "ego_h_loc_mean_aupr",
+      "expected_any": [
+        "0.8904"
+      ],
+      "raw_val": 0.890374,
+      "source": "stage3_official_pretrained_transfer.json",
+      "ok": true
+    },
+    {
+      "group": "Table9_Transfer",
+      "name": "ego_h_loc_mean_eaurc",
+      "expected_any": [
+        "0.0397"
+      ],
+      "raw_val": 0.039668,
+      "source": "stage3_official_pretrained_transfer.json",
+      "ok": true
+    },
+    {
+      "group": "Table9_Transfer",
+      "name": "ego_h_loc_mean_self1_80",
+      "expected_any": [
+        "85.86"
+      ],
+      "raw_val": 85.86,
+      "source": "stage3_official_pretrained_transfer.json",
+      "ok": true
+    },
+    {
+      "group": "Table9_Transfer",
+      "name": "frozen_strict_oof_logreg_auroc",
+      "expected_any": [
+        "0.9160"
+      ],
+      "raw_val": 0.915959,
+      "source": "stage3_official_pretrained_transfer.json",
+      "ok": true
+    },
+    {
+      "group": "Table9_Transfer",
+      "name": "frozen_strict_oof_logreg_aupr",
+      "expected_any": [
+        "0.8912"
+      ],
+      "raw_val": 0.891167,
+      "source": "stage3_official_pretrained_transfer.json",
+      "ok": true
+    },
+    {
+      "group": "Table9_Transfer",
+      "name": "frozen_strict_oof_logreg_eaurc",
+      "expected_any": [
+        "0.0518"
+      ],
+      "raw_val": 0.051812,
+      "source": "stage3_official_pretrained_transfer.json",
+      "ok": true
+    },
+    {
+      "group": "Table9_Transfer",
+      "name": "frozen_strict_oof_logreg_self1_80",
+      "expected_any": [
+        "85.80"
+      ],
+      "raw_val": 85.8,
+      "source": "stage3_official_pretrained_transfer.json",
+      "ok": true
+    },
+    {
+      "group": "Table9_Transfer",
+      "name": "alpha_0.05_frozen_lam",
+      "expected_any": [
+        "-0.0579"
+      ],
+      "raw_val": -0.057882,
+      "source": "stage3_official_pretrained_transfer.json",
+      "ok": true
+    },
+    {
+      "group": "Table9_Transfer",
+      "name": "alpha_0.05_frozen_clip_mass",
+      "expected_any": [
+        "0.0047"
+      ],
+      "raw_val": 0.004698,
+      "source": "stage3_official_pretrained_transfer.json",
+      "ok": true
+    },
+    {
+      "group": "Table9_Transfer",
+      "name": "alpha_0.05_frozen_off_acc",
+      "expected_any": [
+        "1.58\\%"
+      ],
+      "raw_val": 0.015807,
+      "source": "stage3_official_pretrained_transfer.json",
+      "ok": true
+    },
+    {
+      "group": "Table9_Transfer",
+      "name": "alpha_0.05_frozen_fs_acc",
+      "expected_any": [
+        "13.91\\%"
+      ],
+      "raw_val": 0.139108,
+      "source": "stage3_official_pretrained_transfer.json",
+      "ok": true
+    },
+    {
+      "group": "Table9_Transfer",
+      "name": "alpha_0.05_frozen_cond_risk",
+      "expected_any": [
+        "18.11\\%"
+      ],
+      "raw_val": 0.18107,
+      "source": "stage3_official_pretrained_transfer.json",
+      "ok": true
+    },
+    {
+      "group": "Table9_Transfer",
+      "name": "alpha_0.05_frozen_cross_abst",
+      "expected_any": [
+        "99.90\\%"
+      ],
+      "raw_val": 0.999039,
+      "source": "stage3_official_pretrained_transfer.json",
+      "ok": true
+    },
+    {
+      "group": "Table9_Transfer",
+      "name": "alpha_0.10_frozen_lam",
+      "expected_any": [
+        "-0.1497"
+      ],
+      "raw_val": -0.149711,
+      "source": "stage3_official_pretrained_transfer.json",
+      "ok": true
+    },
+    {
+      "group": "Table9_Transfer",
+      "name": "alpha_0.10_frozen_clip_mass",
+      "expected_any": [
+        "0.0136"
+      ],
+      "raw_val": 0.013566,
+      "source": "stage3_official_pretrained_transfer.json",
+      "ok": true
+    },
+    {
+      "group": "Table9_Transfer",
+      "name": "alpha_0.10_frozen_off_acc",
+      "expected_any": [
+        "22.76\\%"
+      ],
+      "raw_val": 0.227607,
+      "source": "stage3_official_pretrained_transfer.json",
+      "ok": true
+    },
+    {
+      "group": "Table9_Transfer",
+      "name": "alpha_0.10_frozen_fs_acc",
+      "expected_any": [
+        "53.83\\%"
+      ],
+      "raw_val": 0.538281,
+      "source": "stage3_official_pretrained_transfer.json",
+      "ok": true
+    },
+    {
+      "group": "Table9_Transfer",
+      "name": "alpha_0.10_frozen_cond_risk",
+      "expected_any": [
+        "4.87\\%"
+      ],
+      "raw_val": 0.048728,
+      "source": "stage3_official_pretrained_transfer.json",
+      "ok": true
+    },
+    {
+      "group": "Table9_Transfer",
+      "name": "alpha_0.10_frozen_cross_abst",
+      "expected_any": [
+        "98.88\\%"
+      ],
+      "raw_val": 0.988789,
+      "source": "stage3_official_pretrained_transfer.json",
+      "ok": true
+    },
+    {
+      "group": "OOF",
+      "name": "strict_session_disjoint_verified",
+      "ok": true,
+      "detail": {
+        "ufldv2": 0,
+        "seglane": 0
+      },
+      "source": "stage2_strict_oof_audit.json"
+    },
+    {
+      "group": "BibTeX",
+      "name": "all_citations_verified_with_metadata",
+      "ok": true,
+      "detail": {
+        "verified": 31,
+        "matched": 31,
+        "failed": 0,
+        "mismatches": 0
+      },
+      "source": "literature/verified_metadata.json"
+    },
+    {
+      "group": "LaTeX",
+      "name": "zero_errors_zero_overfull",
+      "ok": true,
+      "detail": "checked main.log",
+      "source": "paper/main.log"
+    },
+    {
+      "group": "LaTeX",
+      "name": "no_resizebox_tables",
+      "ok": true,
+      "detail": "checked main.tex",
+      "source": "paper/main.tex"
+    },
+    {
+      "group": "LaTeX",
+      "name": "no_stray_markdown_bold",
+      "ok": true,
+      "detail": "checked main.tex",
+      "source": "paper/main.tex"
+    },
+    {
+      "group": "LaTeX",
+      "name": "author_metadata_present",
+      "ok": true,
+      "detail": "checked main.tex",
+      "source": "paper/main.tex"
+    },
+    {
+      "group": "LaTeX",
+      "name": "public_archive_url_present",
+      "ok": true,
+      "detail": "checked main.tex",
+      "source": "paper/main.tex"
+    },
+    {
+      "group": "PDF",
+      "name": "zero_type3_fonts",
+      "ok": true,
+      "detail": {
+        "main": 0,
+        "figs": 0
+      },
+      "source": "paper/main.pdf"
+    },
+    {
+      "group": "PDF",
+      "name": "abstract_le_250_words",
+      "ok": true,
+      "detail": {
+        "rendered_words": 227
+      },
+      "source": "paper/main.pdf"
+    },
+    {
+      "group": "Highlights",
+      "name": "five_bullets_le_85_chars_with_and_without_bullet",
+      "ok": true,
+      "detail": {
+        "without_bullet": [
+          75,
+          80,
+          80,
+          82,
+          78
+        ],
+        "with_bullet": [
+          77,
+          82,
+          82,
+          84,
+          80
+        ]
+      },
+      "source": "paper/highlights.txt"
+    },
+    {
+      "group": "PDF",
+      "name": "all_tables_and_fig6_before_or_top_of_conclusion",
+      "ok": true,
+      "detail": {
+        "fig6_page": 16,
+        "tab8_page": 17,
+        "tab9_page": 17,
+        "conclusion_page": 18
+      },
+      "source": "paper/main.pdf"
+    },
+    {
+      "group": "Repo",
+      "name": "protocol_deviations_archived",
+      "ok": true,
+      "detail": "PROTOCOL_DEVIATIONS.md exists and tab:deviations removed from main.tex",
+      "source": "PROTOCOL_DEVIATIONS.md"
+    },
+    {
+      "group": "Hygiene",
+      "name": "abstract_narrative_rules",
+      "ok": true,
+      "detail": "checked abstract and red-line phrases",
+      "source": "paper/main.tex"
+    }
+  ]
+}

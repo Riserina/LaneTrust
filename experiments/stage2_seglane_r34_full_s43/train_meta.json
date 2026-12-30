@@ -1,0 +1,74 @@
+{
+  "arch": "seglane_res34_fpn",
+  "k_folds": 0,
+  "fold": 0,
+  "strict_session_oof": false,
+  "seed": 43,
+  "epochs": 15,
+  "batch_size": 32,
+  "n_train_frames": 34019,
+  "n_oof_val_frames": 0,
+  "elapsed_min": 93.12,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.5391
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.4205
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.3882
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.3626
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.3429
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.3243
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.3061
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.2871
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.27
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.2504
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.2325
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.2181
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.2057
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.1969
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.1915
+    }
+  ]
+}

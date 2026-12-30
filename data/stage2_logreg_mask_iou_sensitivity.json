@@ -1,0 +1,103 @@
+{
+  "sampling_rule": "Deterministic systematic every-3rd-frame subsample of D_test_in (5,056 total frames -> 4,623 GT-ego frames across all 121 clips)",
+  "detector": "UFLDv2-R18 s42",
+  "primary_head": "oof_logreg (Stage-2 Strict Session-Disjoint OOF)",
+  "thresholds": {
+    "iou_0.3": {
+      "n_gt_ego_frames": 4623,
+      "y_fail_rate": 0.3249,
+      "y_miss_rate": 0.263,
+      "y_lat_and_miss_overlap": 0.0266,
+      "silent_lat_pos_rate_given_no_miss": 0.0772,
+      "overall_vanilla_auroc_aupr": [
+        0.9128,
+        0.8535
+      ],
+      "overall_logreg_auroc_aupr": [
+        0.9059,
+        0.8789
+      ],
+      "overall_mlp_seeded_auroc_aupr": [
+        0.8937,
+        0.8718
+      ],
+      "overall_delta_logreg_minus_van_aupr_pp": 2.54,
+      "silent_lat_vanilla_auroc_aupr": [
+        0.9324,
+        0.5795
+      ],
+      "silent_lat_logreg_auroc_aupr": [
+        0.712,
+        0.3689
+      ],
+      "silent_lat_mlp_seeded_auroc_aupr": [
+        0.7104,
+        0.3604
+      ]
+    },
+    "iou_0.5": {
+      "n_gt_ego_frames": 4623,
+      "y_fail_rate": 0.4084,
+      "y_miss_rate": 0.3712,
+      "y_lat_and_miss_overlap": 0.0143,
+      "silent_lat_pos_rate_given_no_miss": 0.0537,
+      "overall_vanilla_auroc_aupr": [
+        0.8847,
+        0.8563
+      ],
+      "overall_logreg_auroc_aupr": [
+        0.9041,
+        0.9029
+      ],
+      "overall_mlp_seeded_auroc_aupr": [
+        0.8793,
+        0.8868
+      ],
+      "overall_delta_logreg_minus_van_aupr_pp": 4.66,
+      "silent_lat_vanilla_auroc_aupr": [
+        0.9422,
+        0.5408
+      ],
+      "silent_lat_logreg_auroc_aupr": [
+        0.5931,
+        0.2535
+      ],
+      "silent_lat_mlp_seeded_auroc_aupr": [
+        0.5823,
+        0.2439
+      ]
+    },
+    "iou_0.7": {
+      "n_gt_ego_frames": 4623,
+      "y_fail_rate": 0.5864,
+      "y_miss_rate": 0.5706,
+      "y_lat_and_miss_overlap": 0.0084,
+      "silent_lat_pos_rate_given_no_miss": 0.0338,
+      "overall_vanilla_auroc_aupr": [
+        0.8232,
+        0.8755
+      ],
+      "overall_logreg_auroc_aupr": [
+        0.87,
+        0.9224
+      ],
+      "overall_mlp_seeded_auroc_aupr": [
+        0.8226,
+        0.8978
+      ],
+      "overall_delta_logreg_minus_van_aupr_pp": 4.69,
+      "silent_lat_vanilla_auroc_aupr": [
+        0.9247,
+        0.2598
+      ],
+      "silent_lat_logreg_auroc_aupr": [
+        0.4067,
+        0.0435
+      ],
+      "silent_lat_mlp_seeded_auroc_aupr": [
+        0.3612,
+        0.0363
+      ]
+    }
+  }
+}

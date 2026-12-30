@@ -1,0 +1,623 @@
+{
+  "verified_at": "2026-12-29T13:25:46",
+  "bib_file": "paper\\references.bib",
+  "total_entries": 31,
+  "verified_entries": 31,
+  "metadata_matched_entries": 31,
+  "standards_exempt": 1,
+  "failed_entries": [],
+  "metadata_mismatches": [],
+  "records": {
+    "pan2018scnn": {
+      "ok": true,
+      "source": "arXiv",
+      "id": "1712.06080",
+      "year": "2017",
+      "first_author": "Xingang Pan",
+      "title": "Spatial As Deep: Spatial CNN for Traffic Scene Understanding",
+      "metadata_check": {
+        "title_match": true,
+        "title_jaccard": 1.0,
+        "first_author_match": true,
+        "bib_first_surname": "pan",
+        "api_first_surname": "pan",
+        "year_match": true,
+        "bib_year": "2018",
+        "api_year": "2017",
+        "metadata_verified": true
+      }
+    },
+    "qin2022ufldv2": {
+      "ok": true,
+      "source": "CrossRef",
+      "id": "10.1109/TPAMI.2022.3182097",
+      "year": "2024",
+      "first_author": "Zequn Qin",
+      "title": "Ultra Fast Deep Lane Detection With Hybrid Anchor Driven Ordinal Classification",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "crossref_type": "journal-article",
+      "metadata_check": {
+        "title_match": true,
+        "title_jaccard": 1.0,
+        "first_author_match": true,
+        "bib_first_surname": "qin",
+        "api_first_surname": "qin",
+        "year_match": true,
+        "bib_year": "2024",
+        "api_year": "2024",
+        "metadata_verified": true
+      }
+    },
+    "zheng2022clrnet": {
+      "ok": true,
+      "source": "arXiv",
+      "id": "2203.10350",
+      "year": "2022",
+      "first_author": "Tu Zheng",
+      "title": "CLRNet: Cross Layer Refinement Network for Lane Detection",
+      "metadata_check": {
+        "title_match": true,
+        "title_jaccard": 1.0,
+        "first_author_match": true,
+        "bib_first_surname": "zheng",
+        "api_first_surname": "zheng",
+        "year_match": true,
+        "bib_year": "2022",
+        "api_year": "2022",
+        "metadata_verified": true
+      }
+    },
+    "honda2024clrernet": {
+      "ok": true,
+      "source": "arXiv",
+      "id": "2305.08366",
+      "year": "2023",
+      "first_author": "Hiroto Honda",
+      "title": "CLRerNet: Improving Confidence of Lane Detection with LaneIoU",
+      "metadata_check": {
+        "title_match": true,
+        "title_jaccard": 1.0,
+        "first_author_match": true,
+        "bib_first_surname": "honda",
+        "api_first_surname": "honda",
+        "year_match": true,
+        "bib_year": "2024",
+        "api_year": "2023",
+        "metadata_verified": true
+      }
+    },
+    "zhang2021vil100": {
+      "ok": true,
+      "source": "arXiv",
+      "id": "2108.08482",
+      "year": "2021",
+      "first_author": "Yujun Zhang",
+      "title": "VIL-100: A New Dataset and A Baseline Model for Video Instance Lane Detection",
+      "metadata_check": {
+        "title_match": true,
+        "title_jaccard": 1.0,
+        "first_author_match": true,
+        "bib_first_surname": "zhang",
+        "api_first_surname": "zhang",
+        "year_match": true,
+        "bib_year": "2021",
+        "api_year": "2021",
+        "metadata_verified": true
+      }
+    },
+    "lanevil2024": {
+      "ok": true,
+      "source": "arXiv",
+      "id": "2406.00934",
+      "year": "2024",
+      "first_author": "Tianyuan Zhang",
+      "title": "LanEvil: Benchmarking the Robustness of Lane Detection to Environmental Illusions",
+      "metadata_check": {
+        "title_match": true,
+        "title_jaccard": 1.0,
+        "first_author_match": true,
+        "bib_first_surname": "zhang",
+        "api_first_surname": "zhang",
+        "year_match": true,
+        "bib_year": "2024",
+        "api_year": "2024",
+        "metadata_verified": true
+      }
+    },
+    "laneperf2025": {
+      "ok": true,
+      "source": "arXiv",
+      "id": "2507.12894",
+      "year": "2025",
+      "first_author": "Yin Wu",
+      "title": "LanePerf: a Performance Estimation Framework for Lane Detection",
+      "metadata_check": {
+        "title_match": true,
+        "title_jaccard": 1.0,
+        "first_author_match": true,
+        "bib_first_surname": "wu",
+        "api_first_surname": "wu",
+        "year_match": true,
+        "bib_year": "2025",
+        "api_year": "2025",
+        "metadata_verified": true
+      }
+    },
+    "basavaraj2023lanenetpp": {
+      "ok": true,
+      "source": "CrossRef",
+      "id": "10.1007/978-3-031-47966-3_19",
+      "year": "2023",
+      "first_author": "Meghana Basavaraj",
+      "title": "LaneNet++: Uncertainty-Aware Lane Detection for\u00a0Autonomous Vehicle",
+      "venue": "Lecture Notes in Computer Science",
+      "crossref_type": "book-chapter",
+      "metadata_check": {
+        "title_match": true,
+        "title_jaccard": 1.0,
+        "first_author_match": true,
+        "bib_first_surname": "basavaraj",
+        "api_first_surname": "basavaraj",
+        "year_match": true,
+        "bib_year": "2023",
+        "api_year": "2023",
+        "metadata_verified": true
+      }
+    },
+    "frontiers2026lanesurvey": {
+      "ok": true,
+      "source": "CrossRef",
+      "id": "10.3389/fmech.2026.1978170",
+      "year": "2026",
+      "first_author": "Vinay Maddiralla",
+      "title": "Predict the lane ahead: a survey of classical to deep learning approaches in 2D and 3D lane detection for autonomous vehicles",
+      "venue": "Frontiers in Mechanical Engineering",
+      "crossref_type": "journal-article",
+      "metadata_check": {
+        "title_match": true,
+        "title_jaccard": 1.0,
+        "first_author_match": true,
+        "bib_first_surname": "maddiralla",
+        "api_first_surname": "maddiralla",
+        "year_match": true,
+        "bib_year": "2026",
+        "api_year": "2026",
+        "metadata_verified": true
+      }
+    },
+    "advani2026auditing": {
+      "ok": true,
+      "source": "arXiv",
+      "id": "2609.30557",
+      "year": "2026",
+      "first_author": "Nikhil Kamalkumar Advani",
+      "title": "Auditing Latent-Space Monitors for Autonomous Driving",
+      "metadata_check": {
+        "title_match": true,
+        "title_jaccard": 1.0,
+        "first_author_match": true,
+        "bib_first_surname": "advani",
+        "api_first_surname": "advani",
+        "year_match": true,
+        "bib_year": "2026",
+        "api_year": "2026",
+        "metadata_verified": true
+      }
+    },
+    "roadbench2025": {
+      "ok": true,
+      "source": "arXiv",
+      "id": "2511.18011",
+      "year": "2025",
+      "first_author": "Jun Zhang",
+      "title": "RoadBench: Benchmarking MLLMs on Fine-Grained Spatial Understanding and Reasoning under Urban Road Scenarios",
+      "metadata_check": {
+        "title_match": true,
+        "title_jaccard": 1.0,
+        "first_author_match": true,
+        "bib_first_surname": "zhang",
+        "api_first_surname": "zhang",
+        "year_match": true,
+        "bib_year": "2025",
+        "api_year": "2025",
+        "metadata_verified": true
+      }
+    },
+    "angelopoulos2024crc": {
+      "ok": true,
+      "source": "arXiv",
+      "id": "2208.02814",
+      "year": "2022",
+      "first_author": "Anastasios N. Angelopoulos",
+      "title": "Conformal Risk Control",
+      "metadata_check": {
+        "title_match": true,
+        "title_jaccard": 1.0,
+        "first_author_match": true,
+        "bib_first_surname": "angelopoulos",
+        "api_first_surname": "angelopoulos",
+        "year_match": true,
+        "bib_year": "2024",
+        "api_year": "2022",
+        "metadata_verified": true
+      }
+    },
+    "angelopoulos2021ltt": {
+      "ok": true,
+      "source": "CrossRef",
+      "id": "10.1214/24-AOAS1998",
+      "year": "2025",
+      "first_author": "Anastasios N. Angelopoulos",
+      "title": "Learn then test: Calibrating predictive algorithms to achieve risk control",
+      "venue": "The Annals of Applied Statistics",
+      "crossref_type": "journal-article",
+      "metadata_check": {
+        "title_match": true,
+        "title_jaccard": 1.0,
+        "first_author_match": true,
+        "bib_first_surname": "angelopoulos",
+        "api_first_surname": "angelopoulos",
+        "year_match": true,
+        "bib_year": "2025",
+        "api_year": "2025",
+        "metadata_verified": true
+      }
+    },
+    "romano2019cqr": {
+      "ok": true,
+      "source": "arXiv",
+      "id": "1905.03222",
+      "year": "2019",
+      "first_author": "Yaniv Romano",
+      "title": "Conformalized Quantile Regression",
+      "metadata_check": {
+        "title_match": true,
+        "title_jaccard": 1.0,
+        "first_author_match": true,
+        "bib_first_surname": "romano",
+        "api_first_surname": "romano",
+        "year_match": true,
+        "bib_year": "2019",
+        "api_year": "2019",
+        "metadata_verified": true
+      }
+    },
+    "tibshirani2019covariate": {
+      "ok": true,
+      "source": "arXiv",
+      "id": "1904.06019",
+      "year": "2019",
+      "first_author": "Ryan J. Tibshirani",
+      "title": "Conformal Prediction Under Covariate Shift",
+      "metadata_check": {
+        "title_match": true,
+        "title_jaccard": 1.0,
+        "first_author_match": true,
+        "bib_first_surname": "tibshirani",
+        "api_first_surname": "tibshirani",
+        "year_match": true,
+        "bib_year": "2019",
+        "api_year": "2019",
+        "metadata_verified": true
+      }
+    },
+    "barber2021limits": {
+      "ok": true,
+      "source": "CrossRef",
+      "id": "10.1093/imaiai/iaaa017",
+      "year": "2020",
+      "first_author": "Rina Foygel Barber",
+      "title": "The limits of distribution-free conditional predictive inference",
+      "venue": "Information and Inference: A Journal of the IMA",
+      "crossref_type": "journal-article",
+      "metadata_check": {
+        "title_match": true,
+        "title_jaccard": 1.0,
+        "first_author_match": true,
+        "bib_first_surname": "barber",
+        "api_first_surname": "barber",
+        "year_match": true,
+        "bib_year": "2021",
+        "api_year": "2020",
+        "metadata_verified": true
+      }
+    },
+    "hore2025localcp": {
+      "ok": true,
+      "source": "CrossRef",
+      "id": "10.1093/jrsssb/qkae103",
+      "year": "2024",
+      "first_author": "Rohan Hore",
+      "title": "Conformal prediction with local weights: randomization enables robust guarantees",
+      "venue": "Journal of the Royal Statistical Society Series B: Statistical Methodology",
+      "crossref_type": "journal-article",
+      "metadata_check": {
+        "title_match": true,
+        "title_jaccard": 1.0,
+        "first_author_match": true,
+        "bib_first_surname": "hore",
+        "api_first_surname": "hore",
+        "year_match": true,
+        "bib_year": "2025",
+        "api_year": "2024",
+        "metadata_verified": true
+      }
+    },
+    "seitzer2022pitfalls": {
+      "ok": true,
+      "source": "arXiv",
+      "id": "2203.09168",
+      "year": "2022",
+      "first_author": "Maximilian Seitzer",
+      "title": "On the Pitfalls of Heteroscedastic Uncertainty Estimation with Probabilistic Neural Networks",
+      "metadata_check": {
+        "title_match": true,
+        "title_jaccard": 1.0,
+        "first_author_match": true,
+        "bib_first_surname": "seitzer",
+        "api_first_surname": "seitzer",
+        "year_match": true,
+        "bib_year": "2022",
+        "api_year": "2022",
+        "metadata_verified": true
+      }
+    },
+    "shen2024edlmirage": {
+      "ok": true,
+      "source": "arXiv",
+      "id": "2402.06160",
+      "year": "2024",
+      "first_author": "Maohao Shen",
+      "title": "Are Uncertainty Quantification Capabilities of Evidential Deep Learning a Mirage?",
+      "metadata_check": {
+        "title_match": true,
+        "title_jaccard": 1.0,
+        "first_author_match": true,
+        "bib_first_surname": "shen",
+        "api_first_surname": "shen",
+        "year_match": true,
+        "bib_year": "2024",
+        "api_year": "2024",
+        "metadata_verified": true
+      }
+    },
+    "geifman2017selective": {
+      "ok": true,
+      "source": "arXiv",
+      "id": "1705.08500",
+      "year": "2017",
+      "first_author": "Yonatan Geifman",
+      "title": "Selective Classification for Deep Neural Networks",
+      "metadata_check": {
+        "title_match": true,
+        "title_jaccard": 1.0,
+        "first_author_match": true,
+        "bib_first_surname": "geifman",
+        "api_first_surname": "geifman",
+        "year_match": true,
+        "bib_year": "2017",
+        "api_year": "2017",
+        "metadata_verified": true
+      }
+    },
+    "guo2017calibration": {
+      "ok": true,
+      "source": "arXiv",
+      "id": "1706.04599",
+      "year": "2017",
+      "first_author": "Chuan Guo",
+      "title": "On Calibration of Modern Neural Networks",
+      "metadata_check": {
+        "title_match": true,
+        "title_jaccard": 1.0,
+        "first_author_match": true,
+        "bib_first_surname": "guo",
+        "api_first_surname": "guo",
+        "year_match": true,
+        "bib_year": "2017",
+        "api_year": "2017",
+        "metadata_verified": true
+      }
+    },
+    "lakshminarayanan2017ensemble": {
+      "ok": true,
+      "source": "arXiv",
+      "id": "1612.01474",
+      "year": "2016",
+      "first_author": "Balaji Lakshminarayanan",
+      "title": "Simple and Scalable Predictive Uncertainty Estimation using Deep Ensembles",
+      "metadata_check": {
+        "title_match": true,
+        "title_jaccard": 1.0,
+        "first_author_match": true,
+        "bib_first_surname": "lakshminarayanan",
+        "api_first_surname": "lakshminarayanan",
+        "year_match": true,
+        "bib_year": "2017",
+        "api_year": "2016",
+        "metadata_verified": true
+      }
+    },
+    "liu2020energy": {
+      "ok": true,
+      "source": "arXiv",
+      "id": "2010.03759",
+      "year": "2020",
+      "first_author": "Weitang Liu",
+      "title": "Energy-based Out-of-distribution Detection",
+      "metadata_check": {
+        "title_match": true,
+        "title_jaccard": 1.0,
+        "first_author_match": true,
+        "bib_first_surname": "liu",
+        "api_first_surname": "liu",
+        "year_match": true,
+        "bib_year": "2020",
+        "api_year": "2020",
+        "metadata_verified": true
+      }
+    },
+    "zaheer2017deepsets": {
+      "ok": true,
+      "source": "arXiv",
+      "id": "1703.06114",
+      "year": "2017",
+      "first_author": "Manzil Zaheer",
+      "title": "Deep Sets",
+      "metadata_check": {
+        "title_match": true,
+        "title_jaccard": 1.0,
+        "first_author_match": true,
+        "bib_first_surname": "zaheer",
+        "api_first_surname": "zaheer",
+        "year_match": true,
+        "bib_year": "2017",
+        "api_year": "2017",
+        "metadata_verified": true
+      }
+    },
+    "su2024roformer": {
+      "ok": true,
+      "source": "CrossRef",
+      "id": "10.1016/j.neucom.2023.127063",
+      "year": "2024",
+      "first_author": "Jianlin Su",
+      "title": "RoFormer: Enhanced transformer with Rotary Position Embedding",
+      "venue": "Neurocomputing",
+      "crossref_type": "journal-article",
+      "metadata_check": {
+        "title_match": true,
+        "title_jaccard": 1.0,
+        "first_author_match": true,
+        "bib_first_surname": "su",
+        "api_first_surname": "su",
+        "year_match": true,
+        "bib_year": "2024",
+        "api_year": "2024",
+        "metadata_verified": true
+      }
+    },
+    "vovk2005alrw": {
+      "ok": true,
+      "source": "CrossRef",
+      "id": "10.1007/b106715",
+      "year": "2005",
+      "first_author": "",
+      "title": "Algorithmic Learning in a Random World",
+      "venue": "Springer-Verlag",
+      "crossref_type": "book",
+      "metadata_check": {
+        "title_match": true,
+        "title_jaccard": 1.0,
+        "first_author_match": true,
+        "bib_first_surname": "vovk",
+        "api_first_surname": "",
+        "year_match": true,
+        "bib_year": "2005",
+        "api_year": "2005",
+        "metadata_verified": true
+      }
+    },
+    "iso21448sotif": {
+      "ok": true,
+      "source": "ISO_Standard",
+      "id": "iso21448sotif",
+      "year": "2022",
+      "first_author": "International Organization for Standardization",
+      "title": "ISO 21448:2022 --- Road vehicles --- Safety of the intended functionality",
+      "metadata_check": {
+        "title_match": true,
+        "title_jaccard": 1.0,
+        "first_author_match": true,
+        "bib_first_surname": "standardization",
+        "api_first_surname": "standardization",
+        "year_match": true,
+        "bib_year": "2022",
+        "api_year": "2022",
+        "metadata_verified": true
+      }
+    },
+    "lee2018mahalanobis": {
+      "ok": true,
+      "source": "arXiv",
+      "id": "1807.03888",
+      "year": "2018",
+      "first_author": "Kimin Lee",
+      "title": "A Simple Unified Framework for Detecting Out-of-Distribution Samples and Adversarial Attacks",
+      "metadata_check": {
+        "title_match": true,
+        "title_jaccard": 1.0,
+        "first_author_match": true,
+        "bib_first_surname": "lee",
+        "api_first_surname": "lee",
+        "year_match": true,
+        "bib_year": "2018",
+        "api_year": "2018",
+        "metadata_verified": true
+      }
+    },
+    "lu2025eaai_uncertainty": {
+      "ok": true,
+      "source": "CrossRef",
+      "id": "10.1016/j.engappai.2025.112108",
+      "year": "2025",
+      "first_author": "Ping Lu",
+      "title": "An uncertainty-aware safe-evolving reinforcement learning algorithm for decision-making and control in highway autonomous driving",
+      "venue": "Engineering Applications of Artificial Intelligence",
+      "crossref_type": "journal-article",
+      "metadata_check": {
+        "title_match": true,
+        "title_jaccard": 1.0,
+        "first_author_match": true,
+        "bib_first_surname": "lu",
+        "api_first_surname": "lu",
+        "year_match": true,
+        "bib_year": "2025",
+        "api_year": "2025",
+        "metadata_verified": true
+      }
+    },
+    "santos2025eaai_conformal": {
+      "ok": true,
+      "source": "CrossRef",
+      "id": "10.1016/j.engappai.2024.109724",
+      "year": "2025",
+      "first_author": "Paulo Henrique dos Santos",
+      "title": "Towards robust ferrous scrap material classification with deep learning and conformal prediction",
+      "venue": "Engineering Applications of Artificial Intelligence",
+      "crossref_type": "journal-article",
+      "metadata_check": {
+        "title_match": true,
+        "title_jaccard": 1.0,
+        "first_author_match": true,
+        "bib_first_surname": "santos",
+        "api_first_surname": "santos",
+        "year_match": true,
+        "bib_year": "2025",
+        "api_year": "2025",
+        "metadata_verified": true
+      }
+    },
+    "perumal2023eswa_lanescan": {
+      "ok": true,
+      "source": "CrossRef",
+      "id": "10.1016/j.eswa.2023.120970",
+      "year": "2023",
+      "first_author": "P. Shunmuga Perumal",
+      "title": "LaneScanNET: A deep-learning approach for simultaneous detection of obstacle-lane states for autonomous driving systems",
+      "venue": "Expert Systems with Applications",
+      "crossref_type": "journal-article",
+      "metadata_check": {
+        "title_match": true,
+        "title_jaccard": 1.0,
+        "first_author_match": true,
+        "bib_first_surname": "perumal",
+        "api_first_surname": "perumal",
+        "year_match": true,
+        "bib_year": "2023",
+        "api_year": "2023",
+        "metadata_verified": true
+      }
+    }
+  }
+}

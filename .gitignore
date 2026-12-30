@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+
+# Large datasets & raw images (NEVER commit or redistribute CULane/VIL-100/LanEvil)
+datasets/
+*.tar
+*.tar.gz
+*.zip
+*.7z
+*.jpg
+*.jpeg
+*.png
+!figures/*.png
+
+# Model checkpoints & large binary / array outputs
+checkpoints/
+weights/
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.safetensors
+*.npy
+*.npz
+*.parquet
+*.csv.gz
+experiments/_smoke_test_200/
+
+# LaTeX build artifacts & temporary previews
+paper/*.aux
+paper/*.log
+paper/*.bbl
+paper/*.blg
+paper/*.out
+paper/*.spl
+paper/*.toc
+paper/*.fls
+paper/*.fdb_latexmk
+paper/*.synctex.gz
+paper/preview_pages/
+figures/*.aux
+figures/*.log
+figures/*.fls
+figures/*.fdb_latexmk
+figures/*.synctex.gz
+
+# Third-party upstream repositories (clone externally per README.md)
+src/third_party/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/

@@ -1,0 +1,15 @@
+LaneTrust Split Protocol Manifest & Cryptographic Checksums
+===========================================================
+
+1. Locked Proportional Stratified Non-Crossroad CULane-C Manifest
+   File path: eval/splits/culane_c_stratified800.txt
+   Counts:    800 total frames, 0 crossroad frames, 776 GT-ego frames,
+              300 unique clips (1-9 frames/clip)
+   LF-normalized SHA-256: 8d43400a8fa89627b510032df811ec3e4938604656e88b421784eeb2ae2f9d78
+   Raw CRLF SHA-256:      3aad52f534d1fe1c14c98039705df7d91e86d6c488bcacf1b3025253be01cef3
+
+2. Official CULane Timestamp Audit Source
+   Official annotation list archive: list.tar.gz
+   Adjacent train/val boundary clips (driver_23_30frame, May 17, 0-min gap):
+     - Last train clip: 05170835_0717.MP4 (08:35-08:38)
+     - First val clip:  05170838_0718.MP4 (08:38-08:41)

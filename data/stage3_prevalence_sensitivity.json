@@ -1,0 +1,1274 @@
+{
+  "generated_at": "2026-12-30 01:57:23",
+  "script": "experiments/run_stage3_prevalence_sensitivity.py",
+  "scope_qualification": "Exploratory prevalence sensitivity via without-replacement failure-frame thinning (NOT a finite-sample coverage guarantee across shifted detectors).",
+  "method_notes": {
+    "subsampling_rule": "Retain all usable GT-ego frames (y_fail=0); when pi_obs > pi_target, subsample failure frames (y_fail=1) uniformly without replacement to n_pos' = round(n_neg * pi_target / (1 - pi_target)). When pi_obs <= pi_target, retain all frames.",
+    "why_no_importance_weighting": "Importance weighting breaks L_v(lambda) in [0, 1] boundedness required by CRC Theorem 1; without-replacement subsampling preserves bounded clip losses.",
+    "crc_rule": "Strict right-continuous c(X) = -s(X) > lambda fit on resampled D_cal via eval/metrics.py::fit_one_sided_crc.",
+    "pi_targets": [
+      0.1,
+      0.2,
+      0.3,
+      0.4
+    ],
+    "alphas": [
+      0.05,
+      0.1
+    ],
+    "n_reps": 100,
+    "base_seed": 42
+  },
+  "ufldv2_r18": {
+    "checkpoint": "experiments/stage2_artifacts/ufldv2_strict_oof_logreg.pt",
+    "feature_cols": [
+      "vanilla_conf",
+      "vanilla_max_conf",
+      "vanilla_risk",
+      "ego_yes_mean",
+      "ego_yes_min_lane",
+      "ego_h_ex_mean",
+      "ego_h_loc_mean",
+      "ego_energy_mean",
+      "near_ego_h_loc_mean",
+      "near_ego_yes_mean",
+      "ego_var_x_mean",
+      "n_active_ego",
+      "n_active_total",
+      "zero_lane_flag",
+      "lum_mean",
+      "lum_std",
+      "dark_ratio",
+      "glare_ratio",
+      "contrast_p90_p10",
+      "edge_h_mean",
+      "edge_v_mean",
+      "strong_edge_ratio",
+      "near_edge_mean"
+    ],
+    "ckpt_parity_lam_alpha05_abs_diff": 4.317989764357488e-09,
+    "unmodified_fixed_split_s42": {
+      "pi_obs_cal": 0.397022,
+      "pi_obs_test_in": 0.404752,
+      "pi_obs_test": 0.391335,
+      "alpha_0.05": {
+        "lam_hat": -0.057882,
+        "test_in": {
+          "video_accepted_failure_mass": 0.03195155480807487,
+          "frame_accepted_failure_mass": 0.018847487001733103,
+          "video_acceptance_rate": 0.251511825886577,
+          "frame_acceptance_rate": 0.22515886770652802,
+          "empirical_conditional_selective_risk": 0.08370750481077614,
+          "n_eval_videos": 118,
+          "n_videos_with_ge1_accepted": 102,
+          "n_videos_all_abstained": 16
+        },
+        "culane_test_empirical": {
+          "video_accepted_failure_mass": 0.006267276602848545,
+          "frame_accepted_failure_mass": 0.005073830742210369,
+          "video_acceptance_rate": 0.1502230529121565,
+          "frame_acceptance_rate": 0.1391075261822676,
+          "empirical_conditional_selective_risk": 0.0364741641337386,
+          "n_eval_videos": 411,
+          "n_videos_with_ge1_accepted": 319,
+          "n_videos_all_abstained": 92
+        }
+      },
+      "alpha_0.10": {
+        "lam_hat": -0.149711,
+        "test_in": {
+          "video_accepted_failure_mass": 0.08407752150709143,
+          "frame_accepted_failure_mass": 0.06975736568457538,
+          "video_acceptance_rate": 0.5586850735089821,
+          "frame_acceptance_rate": 0.5867995378393992,
+          "empirical_conditional_selective_risk": 0.11887767659365,
+          "n_eval_videos": 118,
+          "n_videos_with_ge1_accepted": 108,
+          "n_videos_all_abstained": 10
+        },
+        "culane_test_empirical": {
+          "video_accepted_failure_mass": 0.05423526035435296,
+          "frame_accepted_failure_mass": 0.048103818382879075,
+          "video_acceptance_rate": 0.5167804147192888,
+          "frame_acceptance_rate": 0.5382814024588565,
+          "empirical_conditional_selective_risk": 0.0893655589123867,
+          "n_eval_videos": 411,
+          "n_videos_with_ge1_accepted": 379,
+          "n_videos_all_abstained": 32
+        }
+      }
+    },
+    "prevalence_grid": {
+      "pi_0.10": {
+        "pi_target": 0.1,
+        "n_reps": 100,
+        "achieved_pi_cal_mean": 0.100022,
+        "achieved_pi_test_in_mean": 0.100011,
+        "achieved_pi_test_mean": 0.099986,
+        "n_active_clips_cal_mean": 117.94,
+        "n_active_clips_test_in_mean": 118.0,
+        "n_active_clips_test_mean": 407.28,
+        "alpha_0.05": {
+          "lam_hat": {
+            "mean": -0.258667,
+            "std": 0.024481,
+            "n_valid": 100
+          },
+          "test_in": {
+            "clip_mass": {
+              "mean": 0.034546,
+              "std": 0.003606,
+              "n_valid": 100
+            },
+            "frame_mass": {
+              "mean": 0.026376,
+              "std": 0.002479,
+              "n_valid": 100
+            },
+            "clip_acc": {
+              "mean": 0.764821,
+              "std": 0.008873,
+              "n_valid": 100
+            },
+            "frame_acc": {
+              "mean": 0.869526,
+              "std": 0.009279,
+              "n_valid": 100
+            },
+            "cond_risk": {
+              "mean": 0.03031,
+              "std": 0.002568,
+              "n_valid": 100
+            },
+            "frac_draws_le_alpha": 1.0
+          },
+          "culane_test_empirical": {
+            "clip_mass": {
+              "mean": 0.033683,
+              "std": 0.003865,
+              "n_valid": 100
+            },
+            "frame_mass": {
+              "mean": 0.021377,
+              "std": 0.001763,
+              "n_valid": 100
+            },
+            "clip_acc": {
+              "mean": 0.748672,
+              "std": 0.013387,
+              "n_valid": 100
+            },
+            "frame_acc": {
+              "mean": 0.842757,
+              "std": 0.013067,
+              "n_valid": 100
+            },
+            "cond_risk": {
+              "mean": 0.025342,
+              "std": 0.001752,
+              "n_valid": 100
+            },
+            "frac_draws_le_alpha": 1.0
+          }
+        },
+        "alpha_0.10": {
+          "lam_hat": {
+            "mean": -0.921254,
+            "std": 0.031009,
+            "n_valid": 100
+          },
+          "test_in": {
+            "clip_mass": {
+              "mean": 0.113219,
+              "std": 0.008486,
+              "n_valid": 100
+            },
+            "frame_mass": {
+              "mean": 0.065188,
+              "std": 0.003582,
+              "n_valid": 100
+            },
+            "clip_acc": {
+              "mean": 0.897811,
+              "std": 0.010582,
+              "n_valid": 100
+            },
+            "frame_acc": {
+              "mean": 0.962799,
+              "std": 0.004235,
+              "n_valid": 100
+            },
+            "cond_risk": {
+              "mean": 0.067692,
+              "std": 0.003429,
+              "n_valid": 100
+            },
+            "frac_draws_le_alpha": 0.08
+          },
+          "culane_test_empirical": {
+            "clip_mass": {
+              "mean": 0.096072,
+              "std": 0.006625,
+              "n_valid": 100
+            },
+            "frame_mass": {
+              "mean": 0.057149,
+              "std": 0.003421,
+              "n_valid": 100
+            },
+            "clip_acc": {
+              "mean": 0.895859,
+              "std": 0.008891,
+              "n_valid": 100
+            },
+            "frame_acc": {
+              "mean": 0.953695,
+              "std": 0.004746,
+              "n_valid": 100
+            },
+            "cond_risk": {
+              "mean": 0.059908,
+              "std": 0.003298,
+              "n_valid": 100
+            },
+            "frac_draws_le_alpha": 0.71
+          }
+        }
+      },
+      "pi_0.20": {
+        "pi_target": 0.2,
+        "n_reps": 100,
+        "achieved_pi_cal_mean": 0.199981,
+        "achieved_pi_test_in_mean": 0.200019,
+        "achieved_pi_test_mean": 0.199983,
+        "n_active_clips_cal_mean": 118.0,
+        "n_active_clips_test_in_mean": 118.0,
+        "n_active_clips_test_mean": 409.59,
+        "alpha_0.05": {
+          "lam_hat": {
+            "mean": -0.110172,
+            "std": 0.007717,
+            "n_valid": 100
+          },
+          "test_in": {
+            "clip_mass": {
+              "mean": 0.034197,
+              "std": 0.002606,
+              "n_valid": 100
+            },
+            "frame_mass": {
+              "mean": 0.024097,
+              "std": 0.002274,
+              "n_valid": 100
+            },
+            "clip_acc": {
+              "mean": 0.574092,
+              "std": 0.02093,
+              "n_valid": 100
+            },
+            "frame_acc": {
+              "mean": 0.641096,
+              "std": 0.024958,
+              "n_valid": 100
+            },
+            "cond_risk": {
+              "mean": 0.037529,
+              "std": 0.002396,
+              "n_valid": 100
+            },
+            "frac_draws_le_alpha": 1.0
+          },
+          "culane_test_empirical": {
+            "clip_mass": {
+              "mean": 0.017226,
+              "std": 0.002818,
+              "n_valid": 100
+            },
+            "frame_mass": {
+              "mean": 0.014484,
+              "std": 0.002103,
+              "n_valid": 100
+            },
+            "clip_acc": {
+              "mean": 0.490389,
+              "std": 0.027817,
+              "n_valid": 100
+            },
+            "frame_acc": {
+              "mean": 0.55358,
+              "std": 0.031252,
+              "n_valid": 100
+            },
+            "cond_risk": {
+              "mean": 0.026044,
+              "std": 0.002319,
+              "n_valid": 100
+            },
+            "frac_draws_le_alpha": 1.0
+          }
+        },
+        "alpha_0.10": {
+          "lam_hat": {
+            "mean": -0.396594,
+            "std": 0.022915,
+            "n_valid": 100
+          },
+          "test_in": {
+            "clip_mass": {
+              "mean": 0.084016,
+              "std": 0.003752,
+              "n_valid": 100
+            },
+            "frame_mass": {
+              "mean": 0.069703,
+              "std": 0.002776,
+              "n_valid": 100
+            },
+            "clip_acc": {
+              "mean": 0.750194,
+              "std": 0.005823,
+              "n_valid": 100
+            },
+            "frame_acc": {
+              "mean": 0.84265,
+              "std": 0.005199,
+              "n_valid": 100
+            },
+            "cond_risk": {
+              "mean": 0.082703,
+              "std": 0.002821,
+              "n_valid": 100
+            },
+            "frac_draws_le_alpha": 1.0
+          },
+          "culane_test_empirical": {
+            "clip_mass": {
+              "mean": 0.077921,
+              "std": 0.00411,
+              "n_valid": 100
+            },
+            "frame_mass": {
+              "mean": 0.057516,
+              "std": 0.002541,
+              "n_valid": 100
+            },
+            "clip_acc": {
+              "mean": 0.745075,
+              "std": 0.006555,
+              "n_valid": 100
+            },
+            "frame_acc": {
+              "mean": 0.82034,
+              "std": 0.005779,
+              "n_valid": 100
+            },
+            "cond_risk": {
+              "mean": 0.070095,
+              "std": 0.00262,
+              "n_valid": 100
+            },
+            "frac_draws_le_alpha": 1.0
+          }
+        }
+      },
+      "pi_0.30": {
+        "pi_target": 0.3,
+        "n_reps": 100,
+        "achieved_pi_cal_mean": 0.300017,
+        "achieved_pi_test_in_mean": 0.300017,
+        "achieved_pi_test_mean": 0.299993,
+        "n_active_clips_cal_mean": 118.0,
+        "n_active_clips_test_in_mean": 118.0,
+        "n_active_clips_test_mean": 410.44,
+        "alpha_0.05": {
+          "lam_hat": {
+            "mean": -0.074217,
+            "std": 0.002884,
+            "n_valid": 100
+          },
+          "test_in": {
+            "clip_mass": {
+              "mean": 0.032902,
+              "std": 0.002336,
+              "n_valid": 100
+            },
+            "frame_mass": {
+              "mean": 0.02098,
+              "std": 0.00157,
+              "n_valid": 100
+            },
+            "clip_acc": {
+              "mean": 0.394481,
+              "std": 0.015639,
+              "n_valid": 100
+            },
+            "frame_acc": {
+              "mean": 0.412785,
+              "std": 0.019244,
+              "n_valid": 100
+            },
+            "cond_risk": {
+              "mean": 0.050779,
+              "std": 0.002056,
+              "n_valid": 100
+            },
+            "frac_draws_le_alpha": 1.0
+          },
+          "culane_test_empirical": {
+            "clip_mass": {
+              "mean": 0.010228,
+              "std": 0.001043,
+              "n_valid": 100
+            },
+            "frame_mass": {
+              "mean": 0.008691,
+              "std": 0.000919,
+              "n_valid": 100
+            },
+            "clip_acc": {
+              "mean": 0.275308,
+              "std": 0.019664,
+              "n_valid": 100
+            },
+            "frame_acc": {
+              "mean": 0.289081,
+              "std": 0.021775,
+              "n_valid": 100
+            },
+            "cond_risk": {
+              "mean": 0.030014,
+              "std": 0.001395,
+              "n_valid": 100
+            },
+            "frac_draws_le_alpha": 1.0
+          }
+        },
+        "alpha_0.10": {
+          "lam_hat": {
+            "mean": -0.225951,
+            "std": 0.006271,
+            "n_valid": 100
+          },
+          "test_in": {
+            "clip_mass": {
+              "mean": 0.082761,
+              "std": 0.002496,
+              "n_valid": 100
+            },
+            "frame_mass": {
+              "mean": 0.071334,
+              "std": 0.002222,
+              "n_valid": 100
+            },
+            "clip_acc": {
+              "mean": 0.652245,
+              "std": 0.003715,
+              "n_valid": 100
+            },
+            "frame_acc": {
+              "mean": 0.719102,
+              "std": 0.004041,
+              "n_valid": 100
+            },
+            "cond_risk": {
+              "mean": 0.099186,
+              "std": 0.002569,
+              "n_valid": 100
+            },
+            "frac_draws_le_alpha": 1.0
+          },
+          "culane_test_empirical": {
+            "clip_mass": {
+              "mean": 0.068896,
+              "std": 0.00277,
+              "n_valid": 100
+            },
+            "frame_mass": {
+              "mean": 0.057669,
+              "std": 0.001422,
+              "n_valid": 100
+            },
+            "clip_acc": {
+              "mean": 0.633253,
+              "std": 0.004982,
+              "n_valid": 100
+            },
+            "frame_acc": {
+              "mean": 0.68417,
+              "std": 0.004238,
+              "n_valid": 100
+            },
+            "cond_risk": {
+              "mean": 0.084282,
+              "std": 0.001604,
+              "n_valid": 100
+            },
+            "frac_draws_le_alpha": 1.0
+          }
+        }
+      },
+      "pi_0.40": {
+        "pi_target": 0.4,
+        "n_reps": 100,
+        "achieved_pi_cal_mean": 0.397022,
+        "achieved_pi_test_in_mean": 0.399985,
+        "achieved_pi_test_mean": 0.391335,
+        "n_active_clips_cal_mean": 118.0,
+        "n_active_clips_test_in_mean": 118.0,
+        "n_active_clips_test_mean": 411.0,
+        "alpha_0.05": {
+          "lam_hat": {
+            "mean": -0.057882,
+            "std": 0.0,
+            "n_valid": 100
+          },
+          "test_in": {
+            "clip_mass": {
+              "mean": 0.031589,
+              "std": 0.000287,
+              "n_valid": 100
+            },
+            "frame_mass": {
+              "mean": 0.018616,
+              "std": 0.000167,
+              "n_valid": 100
+            },
+            "clip_acc": {
+              "mean": 0.252438,
+              "std": 0.000285,
+              "n_valid": 100
+            },
+            "frame_acc": {
+              "mean": 0.22658,
+              "std": 0.000167,
+              "n_valid": 100
+            },
+            "cond_risk": {
+              "mean": 0.082162,
+              "std": 0.000675,
+              "n_valid": 100
+            },
+            "frac_draws_le_alpha": 1.0
+          },
+          "culane_test_empirical": {
+            "clip_mass": {
+              "mean": 0.006267,
+              "std": 0.0,
+              "n_valid": 100
+            },
+            "frame_mass": {
+              "mean": 0.005074,
+              "std": 0.0,
+              "n_valid": 100
+            },
+            "clip_acc": {
+              "mean": 0.150223,
+              "std": 0.0,
+              "n_valid": 100
+            },
+            "frame_acc": {
+              "mean": 0.139108,
+              "std": 0.0,
+              "n_valid": 100
+            },
+            "cond_risk": {
+              "mean": 0.036474,
+              "std": 0.0,
+              "n_valid": 100
+            },
+            "frac_draws_le_alpha": 1.0
+          }
+        },
+        "alpha_0.10": {
+          "lam_hat": {
+            "mean": -0.149711,
+            "std": 0.0,
+            "n_valid": 100
+          },
+          "test_in": {
+            "clip_mass": {
+              "mean": 0.083175,
+              "std": 0.000399,
+              "n_valid": 100
+            },
+            "frame_mass": {
+              "mean": 0.068936,
+              "std": 0.000308,
+              "n_valid": 100
+            },
+            "clip_acc": {
+              "mean": 0.56055,
+              "std": 0.000375,
+              "n_valid": 100
+            },
+            "frame_acc": {
+              "mean": 0.590118,
+              "std": 0.000308,
+              "n_valid": 100
+            },
+            "cond_risk": {
+              "mean": 0.116817,
+              "std": 0.000461,
+              "n_valid": 100
+            },
+            "frac_draws_le_alpha": 1.0
+          },
+          "culane_test_empirical": {
+            "clip_mass": {
+              "mean": 0.054235,
+              "std": 0.0,
+              "n_valid": 100
+            },
+            "frame_mass": {
+              "mean": 0.048104,
+              "std": 0.0,
+              "n_valid": 100
+            },
+            "clip_acc": {
+              "mean": 0.51678,
+              "std": 0.0,
+              "n_valid": 100
+            },
+            "frame_acc": {
+              "mean": 0.538281,
+              "std": 0.0,
+              "n_valid": 100
+            },
+            "cond_risk": {
+              "mean": 0.089366,
+              "std": 0.0,
+              "n_valid": 100
+            },
+            "frac_draws_le_alpha": 1.0
+          }
+        }
+      }
+    }
+  },
+  "seglane_r34": {
+    "checkpoint": "experiments/stage2_artifacts/seglane_r34_logreg.pt",
+    "feature_cols": [
+      "vanilla_conf",
+      "vanilla_max_conf",
+      "vanilla_risk",
+      "ego_yes_mean",
+      "ego_yes_min_lane",
+      "ego_h_ex_mean",
+      "ego_h_loc_mean",
+      "ego_energy_mean",
+      "near_ego_h_loc_mean",
+      "near_ego_yes_mean",
+      "ego_var_x_mean",
+      "n_active_ego",
+      "n_active_total",
+      "zero_lane_flag",
+      "lum_mean",
+      "lum_std",
+      "dark_ratio",
+      "glare_ratio",
+      "contrast_p90_p10",
+      "edge_h_mean",
+      "edge_v_mean",
+      "strong_edge_ratio",
+      "near_edge_mean"
+    ],
+    "ckpt_parity_lam_alpha05_abs_diff": 7.856419098617451e-09,
+    "unmodified_fixed_split_s42": {
+      "pi_obs_cal": 0.399263,
+      "pi_obs_test_in": 0.414356,
+      "pi_obs_test": 0.375431,
+      "alpha_0.05": {
+        "lam_hat": -0.247545,
+        "test_in": {
+          "video_accepted_failure_mass": 0.03619659977340195,
+          "frame_accepted_failure_mass": 0.0415944540727903,
+          "video_acceptance_rate": 0.3514710466958394,
+          "frame_acceptance_rate": 0.45551704217215483,
+          "empirical_conditional_selective_risk": 0.09131261889663919,
+          "n_eval_videos": 118,
+          "n_videos_with_ge1_accepted": 94,
+          "n_videos_all_abstained": 24
+        },
+        "culane_test_empirical": {
+          "video_accepted_failure_mass": 0.04365956562548562,
+          "frame_accepted_failure_mass": 0.03824887790281663,
+          "video_acceptance_rate": 0.4755034082098848,
+          "frame_acceptance_rate": 0.5103428088206596,
+          "empirical_conditional_selective_risk": 0.07494742208909566,
+          "n_eval_videos": 411,
+          "n_videos_with_ge1_accepted": 371,
+          "n_videos_all_abstained": 40
+        }
+      },
+      "alpha_0.10": {
+        "lam_hat": -0.376496,
+        "test_in": {
+          "video_accepted_failure_mass": 0.08314295341726578,
+          "frame_accepted_failure_mass": 0.08268341998844599,
+          "video_acceptance_rate": 0.49050335471368667,
+          "frame_acceptance_rate": 0.571995956094743,
+          "empirical_conditional_selective_risk": 0.1445524554980432,
+          "n_eval_videos": 118,
+          "n_videos_with_ge1_accepted": 104,
+          "n_videos_all_abstained": 14
+        },
+        "culane_test_empirical": {
+          "video_accepted_failure_mass": 0.07765159050280411,
+          "frame_accepted_failure_mass": 0.06911468158459637,
+          "video_acceptance_rate": 0.5808809389907715,
+          "frame_acceptance_rate": 0.6149743056007285,
+          "empirical_conditional_selective_risk": 0.11238629151681828,
+          "n_eval_videos": 411,
+          "n_videos_with_ge1_accepted": 379,
+          "n_videos_all_abstained": 32
+        }
+      }
+    },
+    "prevalence_grid": {
+      "pi_0.10": {
+        "pi_target": 0.1,
+        "n_reps": 100,
+        "achieved_pi_cal_mean": 0.099968,
+        "achieved_pi_test_in_mean": 0.099989,
+        "achieved_pi_test_mean": 0.100014,
+        "n_active_clips_cal_mean": 118.0,
+        "n_active_clips_test_in_mean": 118.0,
+        "n_active_clips_test_mean": 407.81,
+        "alpha_0.05": {
+          "lam_hat": {
+            "mean": -0.529267,
+            "std": 0.021278,
+            "n_valid": 100
+          },
+          "test_in": {
+            "clip_mass": {
+              "mean": 0.038202,
+              "std": 0.003226,
+              "n_valid": 100
+            },
+            "frame_mass": {
+              "mean": 0.028348,
+              "std": 0.001824,
+              "n_valid": 100
+            },
+            "clip_acc": {
+              "mean": 0.705027,
+              "std": 0.011708,
+              "n_valid": 100
+            },
+            "frame_acc": {
+              "mean": 0.846812,
+              "std": 0.007817,
+              "n_valid": 100
+            },
+            "cond_risk": {
+              "mean": 0.033462,
+              "std": 0.001911,
+              "n_valid": 100
+            },
+            "frac_draws_le_alpha": 1.0
+          },
+          "culane_test_empirical": {
+            "clip_mass": {
+              "mean": 0.033839,
+              "std": 0.003055,
+              "n_valid": 100
+            },
+            "frame_mass": {
+              "mean": 0.025958,
+              "std": 0.001403,
+              "n_valid": 100
+            },
+            "clip_acc": {
+              "mean": 0.771017,
+              "std": 0.007796,
+              "n_valid": 100
+            },
+            "frame_acc": {
+              "mean": 0.862516,
+              "std": 0.006019,
+              "n_valid": 100
+            },
+            "cond_risk": {
+              "mean": 0.030088,
+              "std": 0.001466,
+              "n_valid": 100
+            },
+            "frac_draws_le_alpha": 1.0
+          }
+        },
+        "alpha_0.10": {
+          "lam_hat": {
+            "mean": -0.902761,
+            "std": 0.011803,
+            "n_valid": 100
+          },
+          "test_in": {
+            "clip_mass": {
+              "mean": 0.091218,
+              "std": 0.005366,
+              "n_valid": 100
+            },
+            "frame_mass": {
+              "mean": 0.054849,
+              "std": 0.002063,
+              "n_valid": 100
+            },
+            "clip_acc": {
+              "mean": 0.859876,
+              "std": 0.008214,
+              "n_valid": 100
+            },
+            "frame_acc": {
+              "mean": 0.944832,
+              "std": 0.003325,
+              "n_valid": 100
+            },
+            "cond_risk": {
+              "mean": 0.058045,
+              "std": 0.001989,
+              "n_valid": 100
+            },
+            "frac_draws_le_alpha": 0.97
+          },
+          "culane_test_empirical": {
+            "clip_mass": {
+              "mean": 0.079185,
+              "std": 0.003981,
+              "n_valid": 100
+            },
+            "frame_mass": {
+              "mean": 0.053441,
+              "std": 0.001562,
+              "n_valid": 100
+            },
+            "clip_acc": {
+              "mean": 0.886178,
+              "std": 0.004778,
+              "n_valid": 100
+            },
+            "frame_acc": {
+              "mean": 0.945438,
+              "std": 0.002431,
+              "n_valid": 100
+            },
+            "cond_risk": {
+              "mean": 0.056522,
+              "std": 0.001511,
+              "n_valid": 100
+            },
+            "frac_draws_le_alpha": 1.0
+          }
+        }
+      },
+      "pi_0.20": {
+        "pi_target": 0.2,
+        "n_reps": 100,
+        "achieved_pi_cal_mean": 0.200039,
+        "achieved_pi_test_in_mean": 0.200039,
+        "achieved_pi_test_mean": 0.200008,
+        "n_active_clips_cal_mean": 118.0,
+        "n_active_clips_test_in_mean": 118.0,
+        "n_active_clips_test_mean": 409.5,
+        "alpha_0.05": {
+          "lam_hat": {
+            "mean": -0.346069,
+            "std": 0.008061,
+            "n_valid": 100
+          },
+          "test_in": {
+            "clip_mass": {
+              "mean": 0.037045,
+              "std": 0.002106,
+              "n_valid": 100
+            },
+            "frame_mass": {
+              "mean": 0.035278,
+              "std": 0.001665,
+              "n_valid": 100
+            },
+            "clip_acc": {
+              "mean": 0.523674,
+              "std": 0.008674,
+              "n_valid": 100
+            },
+            "frame_acc": {
+              "mean": 0.684541,
+              "std": 0.006567,
+              "n_valid": 100
+            },
+            "cond_risk": {
+              "mean": 0.051522,
+              "std": 0.002059,
+              "n_valid": 100
+            },
+            "frac_draws_le_alpha": 1.0
+          },
+          "culane_test_empirical": {
+            "clip_mass": {
+              "mean": 0.039828,
+              "std": 0.002505,
+              "n_valid": 100
+            },
+            "frame_mass": {
+              "mean": 0.033021,
+              "std": 0.001231,
+              "n_valid": 100
+            },
+            "clip_acc": {
+              "mean": 0.62901,
+              "std": 0.005555,
+              "n_valid": 100
+            },
+            "frame_acc": {
+              "mean": 0.718239,
+              "std": 0.005284,
+              "n_valid": 100
+            },
+            "cond_risk": {
+              "mean": 0.045967,
+              "std": 0.001446,
+              "n_valid": 100
+            },
+            "frac_draws_le_alpha": 1.0
+          }
+        },
+        "alpha_0.10": {
+          "lam_hat": {
+            "mean": -0.606094,
+            "std": 0.013039,
+            "n_valid": 100
+          },
+          "test_in": {
+            "clip_mass": {
+              "mean": 0.079828,
+              "std": 0.003333,
+              "n_valid": 100
+            },
+            "frame_mass": {
+              "mean": 0.064554,
+              "std": 0.002325,
+              "n_valid": 100
+            },
+            "clip_acc": {
+              "mean": 0.693874,
+              "std": 0.005965,
+              "n_valid": 100
+            },
+            "frame_acc": {
+              "mean": 0.809215,
+              "std": 0.00479,
+              "n_valid": 100
+            },
+            "cond_risk": {
+              "mean": 0.079761,
+              "std": 0.002457,
+              "n_valid": 100
+            },
+            "frac_draws_le_alpha": 1.0
+          },
+          "culane_test_empirical": {
+            "clip_mass": {
+              "mean": 0.073806,
+              "std": 0.002904,
+              "n_valid": 100
+            },
+            "frame_mass": {
+              "mean": 0.060225,
+              "std": 0.001554,
+              "n_valid": 100
+            },
+            "clip_acc": {
+              "mean": 0.748161,
+              "std": 0.004197,
+              "n_valid": 100
+            },
+            "frame_acc": {
+              "mean": 0.818137,
+              "std": 0.003498,
+              "n_valid": 100
+            },
+            "cond_risk": {
+              "mean": 0.073607,
+              "std": 0.001629,
+              "n_valid": 100
+            },
+            "frac_draws_le_alpha": 1.0
+          }
+        }
+      },
+      "pi_0.30": {
+        "pi_target": 0.3,
+        "n_reps": 100,
+        "achieved_pi_cal_mean": 0.299975,
+        "achieved_pi_test_in_mean": 0.300017,
+        "achieved_pi_test_mean": 0.300004,
+        "n_active_clips_cal_mean": 118.0,
+        "n_active_clips_test_in_mean": 118.0,
+        "n_active_clips_test_mean": 410.52,
+        "alpha_0.05": {
+          "lam_hat": {
+            "mean": -0.285808,
+            "std": 0.004836,
+            "n_valid": 100
+          },
+          "test_in": {
+            "clip_mass": {
+              "mean": 0.03577,
+              "std": 0.001677,
+              "n_valid": 100
+            },
+            "frame_mass": {
+              "mean": 0.038989,
+              "std": 0.001611,
+              "n_valid": 100
+            },
+            "clip_acc": {
+              "mean": 0.424502,
+              "std": 0.006009,
+              "n_valid": 100
+            },
+            "frame_acc": {
+              "mean": 0.565085,
+              "std": 0.005405,
+              "n_valid": 100
+            },
+            "cond_risk": {
+              "mean": 0.068982,
+              "std": 0.002359,
+              "n_valid": 100
+            },
+            "frac_draws_le_alpha": 1.0
+          },
+          "culane_test_empirical": {
+            "clip_mass": {
+              "mean": 0.043774,
+              "std": 0.001811,
+              "n_valid": 100
+            },
+            "frame_mass": {
+              "mean": 0.038139,
+              "std": 0.001005,
+              "n_valid": 100
+            },
+            "clip_acc": {
+              "mean": 0.540977,
+              "std": 0.004512,
+              "n_valid": 100
+            },
+            "frame_acc": {
+              "mean": 0.60188,
+              "std": 0.004637,
+              "n_valid": 100
+            },
+            "cond_risk": {
+              "mean": 0.063359,
+              "std": 0.001244,
+              "n_valid": 100
+            },
+            "frac_draws_le_alpha": 1.0
+          }
+        },
+        "alpha_0.10": {
+          "lam_hat": {
+            "mean": -0.455831,
+            "std": 0.007486,
+            "n_valid": 100
+          },
+          "test_in": {
+            "clip_mass": {
+              "mean": 0.081828,
+              "std": 0.002371,
+              "n_valid": 100
+            },
+            "frame_mass": {
+              "mean": 0.073925,
+              "std": 0.001863,
+              "n_valid": 100
+            },
+            "clip_acc": {
+              "mean": 0.585141,
+              "std": 0.004877,
+              "n_valid": 100
+            },
+            "frame_acc": {
+              "mean": 0.689735,
+              "std": 0.003763,
+              "n_valid": 100
+            },
+            "cond_risk": {
+              "mean": 0.107169,
+              "std": 0.002224,
+              "n_valid": 100
+            },
+            "frac_draws_le_alpha": 1.0
+          },
+          "culane_test_empirical": {
+            "clip_mass": {
+              "mean": 0.077902,
+              "std": 0.00196,
+              "n_valid": 100
+            },
+            "frame_mass": {
+              "mean": 0.067212,
+              "std": 0.001403,
+              "n_valid": 100
+            },
+            "clip_acc": {
+              "mean": 0.652739,
+              "std": 0.003714,
+              "n_valid": 100
+            },
+            "frame_acc": {
+              "mean": 0.703847,
+              "std": 0.003034,
+              "n_valid": 100
+            },
+            "cond_risk": {
+              "mean": 0.095486,
+              "std": 0.001605,
+              "n_valid": 100
+            },
+            "frac_draws_le_alpha": 1.0
+          }
+        }
+      },
+      "pi_0.40": {
+        "pi_target": 0.4,
+        "n_reps": 100,
+        "achieved_pi_cal_mean": 0.399263,
+        "achieved_pi_test_in_mean": 0.400015,
+        "achieved_pi_test_mean": 0.375431,
+        "n_active_clips_cal_mean": 118.0,
+        "n_active_clips_test_in_mean": 118.0,
+        "n_active_clips_test_mean": 411.0,
+        "alpha_0.05": {
+          "lam_hat": {
+            "mean": -0.247545,
+            "std": 0.0,
+            "n_valid": 100
+          },
+          "test_in": {
+            "clip_mass": {
+              "mean": 0.034928,
+              "std": 0.000361,
+              "n_valid": 100
+            },
+            "frame_mass": {
+              "mean": 0.040141,
+              "std": 0.000388,
+              "n_valid": 100
+            },
+            "clip_acc": {
+              "mean": 0.354815,
+              "std": 0.000383,
+              "n_valid": 100
+            },
+            "frame_acc": {
+              "mean": 0.464199,
+              "std": 0.000388,
+              "n_valid": 100
+            },
+            "cond_risk": {
+              "mean": 0.086472,
+              "std": 0.000764,
+              "n_valid": 100
+            },
+            "frac_draws_le_alpha": 1.0
+          },
+          "culane_test_empirical": {
+            "clip_mass": {
+              "mean": 0.04366,
+              "std": 0.0,
+              "n_valid": 100
+            },
+            "frame_mass": {
+              "mean": 0.038249,
+              "std": 0.0,
+              "n_valid": 100
+            },
+            "clip_acc": {
+              "mean": 0.475503,
+              "std": 0.0,
+              "n_valid": 100
+            },
+            "frame_acc": {
+              "mean": 0.510343,
+              "std": 0.0,
+              "n_valid": 100
+            },
+            "cond_risk": {
+              "mean": 0.074947,
+              "std": 0.0,
+              "n_valid": 100
+            },
+            "frac_draws_le_alpha": 1.0
+          }
+        },
+        "alpha_0.10": {
+          "lam_hat": {
+            "mean": -0.376496,
+            "std": 0.0,
+            "n_valid": 100
+          },
+          "test_in": {
+            "clip_mass": {
+              "mean": 0.080561,
+              "std": 0.00056,
+              "n_valid": 100
+            },
+            "frame_mass": {
+              "mean": 0.079822,
+              "std": 0.00052,
+              "n_valid": 100
+            },
+            "clip_acc": {
+              "mean": 0.494711,
+              "std": 0.000541,
+              "n_valid": 100
+            },
+            "frame_acc": {
+              "mean": 0.581117,
+              "std": 0.00052,
+              "n_valid": 100
+            },
+            "cond_risk": {
+              "mean": 0.13736,
+              "std": 0.000772,
+              "n_valid": 100
+            },
+            "frac_draws_le_alpha": 1.0
+          },
+          "culane_test_empirical": {
+            "clip_mass": {
+              "mean": 0.077652,
+              "std": 0.0,
+              "n_valid": 100
+            },
+            "frame_mass": {
+              "mean": 0.069115,
+              "std": 0.0,
+              "n_valid": 100
+            },
+            "clip_acc": {
+              "mean": 0.580881,
+              "std": 0.0,
+              "n_valid": 100
+            },
+            "frame_acc": {
+              "mean": 0.614974,
+              "std": 0.0,
+              "n_valid": 100
+            },
+            "cond_risk": {
+              "mean": 0.112386,
+              "std": 0.0,
+              "n_valid": 100
+            },
+            "frac_draws_le_alpha": 1.0
+          }
+        }
+      }
+    }
+  }
+}

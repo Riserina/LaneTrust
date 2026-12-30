@@ -1,0 +1,391 @@
+\documentclass[tikz,border=2pt]{standalone}
+\usepackage{newtxtext,newtxmath}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usetikzlibrary{arrows.meta, backgrounds, calc, positioning, shapes.geometric, shapes.misc}
+
+% =========================================================================
+% LaneTrust Architecture — Native 7.15 in (18.15 cm) 1:1 Print Canvas
+% ALL fonts >= 7.2 pt so effective print size at \textwidth (7.20 in) is >= 7.2 pt!
+% ALL border-straddling titles uniformly use pure white background (fill=white).
+% =========================================================================
+\definecolor{tfContainer}{HTML}{FFFFFF}
+\definecolor{tfContainerBd}{HTML}{1A1A1A}
+\definecolor{tfSubBg}{HTML}{F3F3F6}
+\definecolor{tfSubBd}{HTML}{64748B}
+
+\definecolor{tfPeach}{HTML}{FCE6D2}
+\definecolor{tfSky}{HTML}{D5EAF8}
+\definecolor{tfYellow}{HTML}{FBF2CE}
+\definecolor{tfRose}{HTML}{F8E1E4}
+\definecolor{tfMint}{HTML}{D9F0DC}
+\definecolor{tfLavender}{HTML}{E2DDF5}
+\definecolor{tfTeal}{HTML}{D3EEEB}
+\definecolor{tfStone}{HTML}{E9EDF2}
+
+\definecolor{tfInk}{HTML}{1A1A1A}
+\definecolor{tfMuted}{HTML}{4A5568}
+\definecolor{tfStroke}{HTML}{2D3748}
+\definecolor{iceFill}{HTML}{B9DDF8}
+\definecolor{flameOuter}{HTML}{F8B862}
+\definecolor{flameInner}{HTML}{EF8D84}
+\definecolor{sgRed}{HTML}{B91C1C}
+\definecolor{sgBg}{HTML}{FEE2E2}
+\definecolor{edgePass}{HTML}{2E7D32}
+\definecolor{edgeFail}{HTML}{B84A39}
+\definecolor{edgeMem}{HTML}{6D597A}
+
+\tikzset{
+    >={Stealth[length=2.1mm, width=1.45mm]},
+    tfcontainer/.style={rounded corners=5.5pt, fill=tfContainer, draw=tfContainerBd, line width=0.90pt},
+    tfsubbox/.style={rounded corners=4.5pt, fill=tfSubBg, draw=tfSubBd, line width=0.78pt, dashed},
+    tfblock/.style={
+        rectangle, rounded corners=3.0pt, fill=#1, draw=tfStroke, line width=0.82pt,
+        align=center, inner xsep=3.2pt, inner ysep=2.8pt, text=tfInk,
+        font=\fontsize{7.4}{8.4}\selectfont,
+    },
+    tfpill/.style={
+        rounded rectangle, fill=#1, draw=tfStroke, line width=0.82pt,
+        align=center, inner xsep=4.5pt, inner ysep=2.0pt, text=tfInk,
+        font=\fontsize{7.2}{8.0}\selectfont\bfseries,
+    },
+    tfdb/.style={
+        cylinder, cylinder uses custom fill, cylinder body fill=#1, cylinder end fill=#1!82!white,
+        shape border rotate=90, aspect=0.22, draw=tfStroke, line width=0.82pt,
+        align=center, inner xsep=3.0pt, inner ysep=2.6pt, text=tfInk,
+        font=\fontsize{7.2}{8.2}\selectfont,
+    },
+    tfsg/.style={
+        rounded rectangle, fill=sgBg, draw=sgRed, line width=0.95pt,
+        align=center, inner xsep=4.0pt, inner ysep=1.8pt, text=sgRed,
+        font=\fontsize{7.2}{7.8}\selectfont\bfseries,
+    },
+    tfopw/.style={
+        circle, fill=white, draw=tfStroke, line width=0.90pt, minimum size=0.48cm,
+        inner sep=0pt, text=tfInk, font=\fontsize{8.5}{8.5}\selectfont\bfseries,
+    },
+    tfthumb/.style={
+        rectangle, sharp corners, draw=none, fill=none, inner sep=0pt,
+        append after command={
+            \pgfextra{\draw[black, line width=0.78pt, sharp corners]
+                (\tikzlastnode.south west) rectangle (\tikzlastnode.north east);}
+        },
+    },
+    tfarr/.style={->, line width=1.12pt, color=tfStroke, rounded corners=0pt},
+    tfline/.style={line width=1.12pt, color=tfStroke, rounded corners=0pt},
+    tfarrpass/.style={->, line width=1.20pt, color=edgePass, rounded corners=0pt},
+    tfarrfail/.style={->, line width=1.20pt, color=edgeFail, rounded corners=0pt},
+    tfarrmem/.style={->, line width=1.14pt, dashed, color=edgeMem, rounded corners=0pt},
+    tflblon/.style={font=\fontsize{7.2}{8.0}\selectfont, text=tfInk, fill=#1, inner sep=1.6pt},
+}
+
+\newcommand{\btitle}[1]{{\fontsize{7.6}{8.6}\selectfont\bfseries #1}}
+\newcommand{\bsub}[1]{{\fontsize{7.2}{8.0}\selectfont #1}}
+
+\newcommand{\drawsnowflake}[2]{%
+    \begin{scope}[shift={(#1,#2)}, scale=0.84, line cap=round, line join=round]
+        \filldraw[fill=iceFill, draw=tfInk, line width=0.55pt]
+            (0:0.088) -- (30:0.056) -- (60:0.088) -- (90:0.056) -- (120:0.088) -- (150:0.056)
+            -- (180:0.088) -- (210:0.056) -- (240:0.088) -- (270:0.056) -- (300:0.088) -- (330:0.056) -- cycle;
+        \foreach \ang in {0,60,120,180,240,300}{
+            \draw[color=tfInk, line width=0.60pt] (0,0) -- (\ang:0.195);
+            \draw[color=tfInk, line width=0.54pt] (\ang:0.125) -- ++(\ang+50:0.058);
+            \draw[color=tfInk, line width=0.54pt] (\ang:0.125) -- ++(\ang-50:0.058);
+        }
+    \end{scope}
+}
+
+\newcommand{\drawflame}[2]{%
+    \begin{scope}[shift={(#1,#2)}, scale=0.84, line cap=round, line join=round]
+        \filldraw[fill=flameOuter, draw=tfInk, line width=0.64pt]
+            (0.00,-0.185)
+            .. controls (0.140,-0.175) and (0.165,-0.045) .. (0.112,0.068)
+            .. controls (0.095,0.032) and (0.078,0.028) .. (0.068,0.055)
+            .. controls (0.052,0.122) and (0.015,0.178) .. (-0.018,0.205)
+            .. controls (-0.030,0.122) and (-0.115,0.065) .. (-0.132,-0.045)
+            .. controls (-0.145,-0.128) and (-0.092,-0.185) .. (0.00,-0.185) -- cycle;
+        \filldraw[fill=flameInner, draw=tfInk, line width=0.54pt]
+            (0.00,-0.180)
+            .. controls (0.072,-0.172) and (0.082,-0.095) .. (0.048,-0.035)
+            .. controls (0.035,-0.055) and (0.024,-0.052) .. (0.018,-0.032)
+            .. controls (0.008,0.015) and (-0.012,0.045) .. (-0.028,0.062)
+            .. controls (-0.038,0.005) and (-0.080,-0.042) .. (-0.078,-0.108)
+            .. controls (-0.075,-0.155) and (-0.045,-0.180) .. (0.00,-0.180) -- cycle;
+    \end{scope}
+}
+
+\newcommand{\drawlock}[2]{%
+    \begin{scope}[shift={(#1,#2)}, scale=0.86, line cap=round, line join=round]
+        \draw[tfInk, line width=0.75pt]
+            (-0.072,0.04) -- (-0.072,0.115) arc[start angle=180,end angle=0,radius=0.072] -- (0.072,0.04);
+        \filldraw[fill=tfYellow, draw=tfInk, line width=0.70pt, rounded corners=1.2pt]
+            (-0.125,-0.135) rectangle (0.125,0.045);
+        \fill[tfInk] (0,-0.025) circle (0.025);
+        \draw[tfInk, line width=0.75pt] (0,-0.035) -- (0,-0.088);
+    \end{scope}
+}
+
+\newcommand{\drawslab}[7]{%
+    \begin{scope}[shift={(#1,#2)}]
+        \pgfmathsetmacro{\hw}{#3/2}
+        \pgfmathsetmacro{\hh}{#4/2}
+        \pgfmathsetmacro{\dx}{#5}
+        \pgfmathsetmacro{\dy}{#5*0.62}
+        \filldraw[fill=#6!68!white, draw=tfStroke, line width=0.68pt, line join=round]
+            (-\hw,\hh) -- (-\hw+\dx,\hh+\dy) -- (\hw+\dx,\hh+\dy) -- (\hw,\hh) -- cycle;
+        \filldraw[fill=#6!82!black!20!#6, draw=tfStroke, line width=0.68pt, line join=round]
+            (\hw,-\hh) -- (\hw+\dx,-\hh+\dy) -- (\hw+\dx,\hh+\dy) -- (\hw,\hh) -- cycle;
+        \filldraw[fill=#6, draw=tfStroke, line width=0.78pt, line join=round]
+            (-\hw,-\hh) rectangle (\hw,\hh);
+        \node[align=center, font=\fontsize{7.2}{8.0}\selectfont\bfseries, text=tfInk] at (0,0) {#7};
+    \end{scope}
+}
+
+\newcommand{\drawstack}[6]{%
+    \begin{scope}[shift={(#1,#2)}]
+        \pgfmathsetmacro{\hw}{#3/2}
+        \pgfmathsetmacro{\hh}{#4/2}
+        \filldraw[fill=#5!64!white, draw=tfStroke, line width=0.72pt, rounded corners=2.0pt]
+            (-\hw+0.14,-\hh+0.14) rectangle (\hw+0.14,\hh+0.14);
+        \filldraw[fill=#5!82!white, draw=tfStroke, line width=0.76pt, rounded corners=2.0pt]
+            (-\hw+0.07,-\hh+0.07) rectangle (\hw+0.07,\hh+0.07);
+        \filldraw[fill=#5, draw=tfStroke, line width=0.82pt, rounded corners=2.0pt]
+            (-\hw,-\hh) rectangle (\hw,\hh);
+        \node[align=center, font=\fontsize{7.2}{8.0}\selectfont\bfseries, text=tfInk] at (0,0) {#6};
+    \end{scope}
+}
+
+\newcommand{\drawvec}[7]{%
+    \begin{scope}[shift={(#1,#2)}]
+        \pgfmathsetmacro{\hw}{#3/2}
+        \pgfmathsetmacro{\hh}{#4/2}
+        \filldraw[fill=#6, draw=tfStroke, line width=0.82pt, rounded corners=1.8pt]
+            (-\hw,-\hh) rectangle (\hw,\hh);
+        \pgfmathsetmacro{\step}{#3/#5}
+        \pgfmathsetmacro{\nmax}{#5-1}
+        \foreach \k in {1,...,\nmax}{
+            \draw[tfStroke!45!white, line width=0.52pt] (-\hw+\k*\step, -\hh) -- (-\hw+\k*\step, \hh);
+        }
+        \node[align=center, font=\fontsize{7.2}{8.0}\selectfont\bfseries, text=tfInk,
+              fill=#6, fill opacity=0.86, text opacity=1, inner xsep=2.6pt, inner ysep=0.5pt] at (0,0) {#7};
+    \end{scope}
+}
+
+\begin{document}
+\begin{tikzpicture}[font=\rmfamily]
+
+% ===================== TOP LEGEND BAR (x = 0.00..18.10, y = 11.40..11.95) =====================
+\draw[rounded corners=3.0pt, fill=tfSubBg, draw=tfStroke, line width=0.78pt]
+    (0.00, 11.40) rectangle (18.10, 11.95);
+\drawsnowflake{0.34}{11.675}
+\node[anchor=west, font=\fontsize{7.4}{8.2}\selectfont, text=tfInk] at (0.58, 11.675) {Frozen};
+\drawflame{2.22}{11.675}
+\node[anchor=west, font=\fontsize{7.4}{8.2}\selectfont, text=tfInk] at (2.45, 11.675) {Trainable (OOF)};
+\node[tfsg, inner xsep=3.2pt, inner ysep=1.2pt] at (5.38, 11.675) {$\oslash\,$sg};
+\node[anchor=west, font=\fontsize{7.4}{8.2}\selectfont, text=tfInk] at (5.92, 11.675) {Stop-Grad};
+\drawlock{8.10}{11.675}
+\node[anchor=west, font=\fontsize{7.4}{8.2}\selectfont, text=tfInk] at (8.34, 11.675) {Locked Cal.};
+\draw[tfarr] (10.75, 11.675) -- (11.35, 11.675);
+\node[anchor=west, font=\fontsize{7.4}{8.2}\selectfont, text=tfInk] at (11.42, 11.675) {Online ($7.7\text{--}13.8\,\mathrm{ms}$ E2E)};
+\draw[tfarrmem] (15.85, 11.675) -- (16.45, 11.675);
+\node[anchor=west, font=\fontsize{7.4}{8.2}\selectfont, text=edgeMem] at (16.52, 11.675) {Offline};
+
+% =========================================================================
+% STAGE 1 (COL 1: x = 0.00..5.55, y = 0.00..11.06)
+% =========================================================================
+\draw[tfcontainer] (0.00, 0.00) rectangle (5.55, 11.06);
+\node[tflblon=white, anchor=west, font=\fontsize{8.0}{9.0}\selectfont\bfseries] at (0.30, 11.06)
+    {Stage 1: Frozen Detector \& 23-d};
+\drawsnowflake{5.20}{10.62}
+
+% 1A) Road Frame + 3D Feature Pyramid
+\node[tfblock=tfRose, minimum width=2.04cm, text width=1.84cm, minimum height=1.78cm] (imgcard) at (1.24, 9.52) {};
+\node[tfthumb] (thumb) at (1.24, 9.76) {\includegraphics[width=1.70cm, height=0.92cm]{thumb_road_input.jpg}};
+\begin{scope}[shift={(1.24, 9.76)}]
+    \draw[yellow!95!orange, dashed, line width=0.80pt] (-0.85, 0.09) -- (0.85, 0.09);
+    \node[font=\fontsize{7.2}{7.6}\selectfont\bfseries, text=yellow!95!white, fill=black!60, inner sep=0.8pt] at (0.25, -0.26) {60\% ROI};
+\end{scope}
+\node[align=center, text=tfInk] at (1.24, 8.90) {\btitle{Frame $X_t$}};
+
+\drawslab{3.08}{9.52}{0.38}{1.24}{0.12}{tfSky}{$C_3$}
+\drawslab{4.00}{9.52}{0.38}{0.96}{0.12}{tfSky}{$C_4$}
+\drawslab{4.92}{9.52}{0.38}{0.72}{0.12}{tfSky}{$C_5$}
+\draw[tfarr] (imgcard.east) -- (2.89, 9.52);
+\draw[tfarr] (3.39, 9.52) -- (3.81, 9.52);
+\draw[tfarr] (4.31, 9.52) -- (4.73, 9.52);
+\node[font=\fontsize{7.2}{7.8}\selectfont, text=tfMuted] at (3.72, 8.60) {UFLDv2 / SegLane};
+
+% 1B) Dual Logit Slabs
+\drawslab{2.36}{7.22}{1.52}{0.72}{0.12}{tfSky}{Row Logits}
+\drawslab{4.42}{7.22}{1.52}{0.72}{0.12}{tfTeal}{Exist Logits}
+\draw[tfarr] (4.92, 9.16) -- (4.92, 8.14) -| (2.36, 7.66);
+\draw[tfarr] (4.92, 8.14) -| (4.42, 7.66);
+
+% 1C) Stop-Grad + Decoded Lanes
+\node[tfsg] (sg) at (2.88, 5.56) {$\oslash\,$sg};
+\node[tfpill=tfMint, inner xsep=4.2pt, inner ysep=1.8pt] (dec) at (4.60, 5.56) {$\hat{\mathcal{L}}_t$ Lanes};
+\draw[tfarr] (2.36, 6.86) -- (2.36, 6.32) -| (sg.north);
+\draw[tfarr] (4.42, 6.86) -- (4.42, 6.32) -| (sg.north);
+\draw[tfarr] (4.42, 6.32) -| (dec.north);
+
+% 1D) Dual Feature Extractors
+\node[tfblock=tfLavender, minimum width=2.24cm, text width=2.04cm, minimum height=1.42cm] (roi_ext) at (1.42, 3.60)
+    {\btitle{9-d ROI Stats}\\[2pt]\bsub{Lum / Glare}\\\bsub{$P_{90\text{-}10},\,\nabla_x,\nabla_y$}};
+\node[tfblock=tfPeach, minimum width=2.34cm, text width=2.14cm, minimum height=1.42cm] (det_ext) at (4.12, 3.60)
+    {\btitle{14-d Det.\ Stats}\\[2pt]\bsub{Ent.\ $\bar{H}_{\mathrm{loc}},\,E$}\\\bsub{$p_{\mathrm{ex}},\,\mathrm{Var}_x$}};
+
+\draw[tfarr] (0.98, 8.63) -- (0.98, 4.31);
+\node[tflblon=white, font=\fontsize{7.2}{7.8}\selectfont, text=tfMuted, rotate=90] at (0.64, 6.45) {60\% ROI};
+\draw[tfarr] (sg.south) -- (2.88, 4.86) -| (det_ext.north);
+
+% 1E) Concat + 23-d Vector
+\node[tfopw] (cat) at (2.78, 1.96) {C};
+\draw[tfarr] (roi_ext.south) |- (cat.west);
+\draw[tfarr] (det_ext.south) |- (cat.east);
+
+\drawvec{2.78}{0.82}{3.86}{0.56}{12}{tfTeal}{$z_t \in \mathbb{R}^{23}$ (9 ROI $\oplus$ 14 Det.)}
+\draw[tfarr] (cat.south) -- (2.78, 1.10);
+
+% =========================================================================
+% STAGE 2 (COL 2: x = 6.20..11.85, y = 0.00..11.06)
+% =========================================================================
+\draw[tfcontainer] (6.20, 0.00) rectangle (11.85, 11.06);
+\node[tflblon=white, anchor=west, font=\fontsize{8.0}{9.0}\selectfont\bfseries] at (6.50, 11.06)
+    {Stage 2: OOF Monitor \& EMA};
+
+% 2A) Online Sub-Zone (y = 5.66..10.66)
+\draw[tfsubbox] (6.42, 5.66) rectangle (11.63, 10.66);
+\node[tflblon=white, font=\fontsize{7.5}{8.4}\selectfont\bfseries] at (8.82, 10.66)
+    {Online Head (24-p LogReg)};
+\drawsnowflake{11.34}{10.30}
+
+\drawvec{9.02}{10.00}{2.95}{0.44}{10}{tfStone}{Standardize(23)}
+
+% Primary 24-param LogReg Block
+\begin{scope}[shift={(9.02, 8.80)}]
+    \filldraw[fill=tfYellow, draw=tfStroke, line width=0.82pt, rounded corners=2.4pt]
+        (-1.98, 0.44) -- (1.98, 0.44) -- (1.76, -0.44) -- (-1.76, -0.44) -- cycle;
+    \node[align=center, text=tfInk] at (0, 0.00) {\btitle{LogReg $\sigma(w^\top \tilde{z}_t + b)$}\\[-0.5pt]\bsub{0.042\,ms (MLP/DS 0.16--0.37)}};
+\end{scope}
+
+% Causal EMA Loop
+\node[tfpill=tfLavender, minimum width=1.02cm] (wbeta) at (7.52, 7.02) {$\times\beta$};
+\node[tfopw] (ema_add) at (9.22, 7.02) {$+$};
+\node[tfpill=tfStone, minimum width=0.96cm] (zinv) at (10.82, 6.08) {$z^{-1}$};
+\node[tfpill=tfLavender, minimum width=1.24cm] (w1mb) at (9.22, 6.08) {$\times(1{-}\beta)$};
+\node[font=\fontsize{7.2}{7.8}\selectfont, text=tfMuted] at (7.48, 6.08) {$2.3\times$ flip$\downarrow$};
+
+\draw[tfarr] (9.02, 9.78) -- (9.02, 9.24);
+\draw[tfarr] (9.02, 8.36) -- (9.02, 7.80) -| (wbeta.north);
+\node[tflblon=tfSubBg, font=\fontsize{7.2}{7.8}\selectfont\bfseries] at (8.27, 7.80) {$s_t$};
+\draw[tfarr] (wbeta.east) -- (ema_add.west);
+\draw[tfline] (ema_add.east) -- (11.42, 7.02);
+\draw[tfarr] (11.42, 7.02) |- (zinv.east);
+\draw[tfarr] (zinv.west) -- (w1mb.east);
+\draw[tfarr] (w1mb.north) -- (ema_add.south);
+
+% 2B) Offline OOF Training Sub-Zone (y = 0.28..4.76)
+\draw[tfsubbox] (6.42, 0.28) rectangle (11.63, 4.76);
+\node[tflblon=white, font=\fontsize{7.5}{8.4}\selectfont\bfseries] at (8.82, 4.76)
+    {Offline Strict OOF Training};
+\drawflame{11.34}{4.40}
+
+\node[tfdb=tfStone, minimum width=1.48cm, minimum height=1.02cm] (dtr) at (7.32, 3.36)
+    {\btitle{$\mathcal{D}_{\text{train}}^{\text{dedup}}$}\\[-0.5pt]\bsub{20 sess.}};
+\drawstack{9.16}{3.34}{1.40}{0.82}{tfSky}{Strict OOF\\[-0.5pt]\bsub{0 split}}
+\node[tfopw] (orgate) at (10.88, 3.36) {$\lor$};
+\node[font=\fontsize{7.2}{7.8}\selectfont, text=sgRed] at (10.72, 3.92) {M$|$L$|$FP};
+
+\node[tfdb=tfLavender, minimum width=1.48cm, minimum height=0.96cm] (dsel) at (7.32, 1.06)
+    {\btitle{$\mathcal{D}_{\text{select}}$}\\[-0.5pt]\bsub{5 sess.}};
+\node[tfblock=tfYellow, minimum width=2.42cm, text width=2.24cm, minimum height=0.98cm] (train_bce) at (10.14, 1.06)
+    {\btitle{OOF LogReg Fit}\\[0.5pt]\bsub{$\mathcal{L}_{\mathrm{BCE}}(s_\theta, Y^{\mathrm{fail}})$}};
+
+\draw[tfarr] (dtr.east) -- (8.46, 3.36);
+\draw[tfarr] (10.00, 3.36) -- (orgate.west);
+\draw[tfarr] (orgate.south) -- (10.88, 1.55);
+\node[tflblon=tfSubBg, font=\fontsize{7.2}{7.8}\selectfont\bfseries] at (11.24, 2.42) {$Y^{\mathrm{fail}}$};
+\draw[tfarr] (dsel.east) -- (train_bce.west);
+
+\draw[tfarrmem] (9.02, 4.76) -- (9.02, 5.66);
+\node[tflblon=white, anchor=west, font=\fontsize{7.2}{8.0}\selectfont\bfseries, text=edgeMem] at (9.16, 5.21)
+    {Frozen $\theta^\star$};
+
+% =========================================================================
+% STAGE 3 (COL 3: x = 12.50..18.10, y = 0.00..11.06)
+% =========================================================================
+\draw[tfcontainer] (12.50, 0.00) rectangle (18.10, 11.06);
+\node[tflblon=white, anchor=west, font=\fontsize{8.0}{9.0}\selectfont\bfseries] at (12.80, 11.06)
+    {Stage 3: Calibration \& Gating};
+
+% 3A) Online Gate Sub-Zone (y = 5.66..10.66)
+\draw[tfsubbox] (12.72, 5.66) rectangle (17.88, 10.66);
+\node[tflblon=white, font=\fontsize{7.5}{8.4}\selectfont\bfseries] at (15.10, 10.66)
+    {Online CRC Gate ($c > \hat{\lambda}_\alpha$)};
+\drawlock{17.58}{10.30}
+
+\node[diamond, aspect=1.45, fill=tfTeal, draw=tfStroke, line width=0.84pt,
+      align=center, inner xsep=2.2pt, inner ysep=2.0pt, text=tfInk,
+      font=\fontsize{7.4}{8.2}\selectfont\bfseries] (crc_gate) at (15.30, 9.16)
+      {$\tilde{s}_t < -\hat{\lambda}_\alpha$?};
+
+\node[tfblock=tfMint, minimum width=2.06cm, text width=1.88cm, minimum height=1.68cm] (acc_out) at (13.94, 6.82) {};
+\node[align=center, text=tfInk] at (13.94, 7.40) {\btitle{Accept}};
+\begin{scope}[shift={(13.94, 6.58)}]
+    \filldraw[fill=tfStone!60!white, draw=tfStroke, line width=0.55pt, rounded corners=1.4pt]
+        (-0.74, -0.40) rectangle (0.74, 0.40);
+    \fill[tfSky!85!blue!45!white, opacity=0.65] (-0.60, -0.37) -- (-0.26, -0.37) -- (-0.07, 0.36) -- (-0.22, 0.36) -- cycle;
+    \fill[tfSky!85!blue!45!white, opacity=0.65] ( 0.26, -0.37) -- ( 0.60, -0.37) -- ( 0.22, 0.36) -- ( 0.07, 0.36) -- cycle;
+    \draw[edgePass, line width=1.05pt] (-0.43, -0.37) -- (-0.14, 0.36);
+    \draw[edgePass, line width=1.05pt] ( 0.43, -0.37) -- ( 0.14, 0.36);
+    \node[font=\fontsize{7.2}{7.6}\selectfont\bfseries, text=tfInk] at (0.00, -0.20) {$\pm\hat{q}$};
+\end{scope}
+
+\node[tfblock=tfRose, minimum width=2.06cm, text width=1.88cm, minimum height=1.68cm] (abs_out) at (16.66, 6.82)
+    {\btitle{Abstain}\\[2pt]\bsub{Safe Handover}\\[1pt]\bsub{97--98\% FP$\downarrow$}};
+
+\draw[tfarrpass] (crc_gate.west) -| (acc_out.north);
+\node[tflblon=tfSubBg, font=\fontsize{7.2}{7.8}\selectfont\bfseries, text=edgePass] at (13.94, 8.38) {Yes};
+\draw[tfarrfail] (crc_gate.east) -| (abs_out.north);
+\node[tflblon=tfSubBg, font=\fontsize{7.2}{7.8}\selectfont\bfseries, text=edgeFail] at (16.66, 8.38) {No};
+
+% 3B) Offline Calibration Sub-Zone (y = 0.28..4.76) — Stacked Vertically, ZERO Line Wraps!
+\draw[tfsubbox] (12.72, 0.28) rectangle (17.88, 4.76);
+\node[tflblon=white, font=\fontsize{7.5}{8.4}\selectfont\bfseries] at (15.10, 4.76)
+    {Offline Calibration};
+\drawlock{13.02}{4.40}
+
+% Stacked full-width boxes (left edge 12.92, right edge 17.16; clean right rail x=17.56)
+\node[tfblock=tfMint, minimum width=4.24cm, text width=4.04cm, minimum height=0.72cm] (cp_op) at (15.04, 3.74)
+    {\btitle{2) Same-Clip CP}\\[0.5pt]\bsub{$Q_{1-\alpha}(S_v^{\mathrm{acc}})$ over accepted clips}};
+
+\node[tfblock=tfTeal, minimum width=4.24cm, text width=4.04cm, minimum height=0.78cm] (crc_op) at (15.04, 2.48)
+    {\btitle{1) Strict CRC}\\[0.5pt]\bsub{$\inf\{\lambda:\frac{n}{n+1}\hat{R}_n(\lambda)+\frac{1}{n+1}\le\alpha\}$}};
+
+\node[tfdb=tfYellow, minimum width=2.84cm, minimum height=0.84cm] (dcal) at (15.04, 1.06)
+    {\btitle{$\mathcal{D}_{\text{cal}}$ (Split)}\\[-0.5pt]\bsub{118 act. (59/59)}};
+
+\draw[tfarr] (dcal.north) -- (crc_op.south);
+\draw[tfarr] (crc_op.north) -- (cp_op.south);
+
+% Dashed purple arrow for q_hat: straight up from cp_op at x=13.94 into Accept box
+\draw[tfarrmem] (13.94, 4.10) -- (13.94, 5.98);
+\node[tfpill=tfYellow, draw=edgeMem, text=edgeMem, inner xsep=4.2pt, inner ysep=1.4pt] at (13.94, 5.21) {$\hat{q}$};
+
+% Dashed purple arrow for lambda_hat: right from crc_op.east -> up right rail x=17.56 -> horizontal left at y=5.21 -> up into crc_gate.south at x=15.30
+\draw[tfarrmem] (crc_op.east) -- (17.56, 2.48) -- (17.56, 5.21) -- (15.30, 5.21) -- (crc_gate.south);
+% Pill EXACTLY centered on the horizontal segment [15.30, 17.56] -> midpoint x = 16.43!
+\node[tfpill=tfYellow, draw=edgeMem, text=edgeMem, inner xsep=4.0pt, inner ysep=1.4pt] at (16.43, 5.21) {$\hat{\lambda}_\alpha$};
+
+% ===================== INTER-COLUMN ORTHOGONAL BRIDGES =====================
+\draw[tfarr] (4.71, 0.82) -- (5.88, 0.82) -- (5.88, 10.00) -- (7.54, 10.00);
+\node[tflblon=white, font=\fontsize{7.5}{8.2}\selectfont\bfseries] at (5.88, 5.45) {$z_t$};
+
+\draw[tfarr] (11.42, 7.02) -- (12.18, 7.02) -- (12.18, 10.22) -| (crc_gate.north);
+\node[tflblon=white, font=\fontsize{7.5}{8.2}\selectfont\bfseries] at (12.18, 8.62) {$\tilde{s}_t$};
+
+\draw[tfarr] (train_bce.east) -- (dcal.west);
+\node[tflblon=white, anchor=south, font=\fontsize{7.2}{7.8}\selectfont\bfseries, text=tfMuted, inner sep=1.0pt] at (12.18, 1.12) {Eval};
+
+\end{tikzpicture}
+\end{document}

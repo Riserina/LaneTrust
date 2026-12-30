@@ -1,0 +1,245 @@
+{
+  "feature_parity": {
+    "n_frames_tested": 120,
+    "detector_14_parity_note": "Both offline evaluation and online GPU inference call the exact same PyTorch tensor function (`extract_detector_stats_and_tokens_tensor` for UFLDv2; `extract_seglane_uncertainty_tensor` for SegLane), so 0.0 is a shared-implementation wrapper consistency check rather than an independent CPU/GPU re-implementation.",
+    "ufldv2_detector_14_wrapper_max_abs_diff": 0.0,
+    "image_9_independent_numpy_vs_gpu_matched_410x148_max_abs_diff": 8.046627044677734e-07,
+    "image_9_full_gpu_area_vs_cv2_inter_area_max_abs_diff": 0.009217053651809692,
+    "image_9_full_gpu_area_vs_cv2_inter_area_mean_abs_diff": 0.001079501467756927,
+    "logreg_risk_matched_410x148_max_abs_diff": {
+      "ufldv2": 1.1920928955078125e-07,
+      "seglane": 1.1920928955078125e-07
+    },
+    "logreg_risk_gpu_area_only_max_mean_diff": {
+      "ufldv2_max": 0.005136817693710327,
+      "ufldv2_mean": 0.0006409353421380123,
+      "seglane_max": 0.0024126172065734863,
+      "seglane_mean": 0.00033731733759244283
+    },
+    "mlp_seeded_risk_matched_410x148_max_abs_diff": {
+      "ufldv2": 2.384185791015625e-07,
+      "seglane": 1.7881393432617188e-07
+    },
+    "gpu_bilinear_plus_area_vs_offline_cv2_e2e_audit": {
+      "ufldv2": {
+        "input_tensor_mean_abs_diff": 0.000904,
+        "det14_mean_abs_diff": 0.002969,
+        "det14_max_abs_diff": 0.107675,
+        "logreg_risk_mean_abs_diff": 0.001128,
+        "logreg_risk_max_abs_diff": 0.016861,
+        "crc05_decision_agreement_rate": 1.0
+      },
+      "seglane": {
+        "input_tensor_mean_abs_diff": 0.000903,
+        "det14_mean_abs_diff": 0.002824,
+        "det14_max_abs_diff": 0.119778,
+        "logreg_risk_mean_abs_diff": 0.001171,
+        "logreg_risk_max_abs_diff": 0.028166,
+        "crc05_decision_agreement_rate": 1.0
+      }
+    }
+  },
+  "latency_vram_fps": {
+    "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "pytorch_version": "2.6.0+cu124",
+    "n_warmup": 30,
+    "n_iters": 200,
+    "sample_frame": "driver_161_90frame/06040132_1030.MP4/00000.jpg",
+    "checkpoints": {
+      "ufldv2_detector": "experiments/phase_b_ufldv2_full_s42/model_final.pth",
+      "ufldv2_logreg": "experiments/stage2_artifacts/ufldv2_strict_oof_logreg.pt",
+      "ufldv2_mlp_seeded": "experiments/stage2_artifacts/ufldv2_strict_oof_mlp_s42.pt",
+      "seglane_detector": "experiments/stage2_seglane_r34_full_s42/model_final.pth",
+      "seglane_logreg": "experiments/stage2_artifacts/seglane_r34_logreg.pt",
+      "seglane_mlp_seeded": "experiments/stage2_artifacts/seglane_r34_mlp_s42.pt"
+    },
+    "params": {
+      "oof_logreg": 24,
+      "oof_mlp_23": 3695,
+      "oof_deepsets": 15375,
+      "oof_row_rope": 77935,
+      "ufldv2_res18": 206300640,
+      "seglane_r34": 22360393
+    },
+    "monitor_forward_only": {
+      "oof_logreg": {
+        "mean_ms": 0.0418,
+        "std_ms": 0.0064,
+        "p50_ms": 0.0407,
+        "p95_ms": 0.0564,
+        "p99_ms": 0.0681,
+        "measured_fps": 23896.86,
+        "peak_vram_mb": 894.02
+      },
+      "oof_mlp_23": {
+        "mean_ms": 0.1644,
+        "std_ms": 0.0155,
+        "p50_ms": 0.1621,
+        "p95_ms": 0.1935,
+        "p99_ms": 0.2117,
+        "measured_fps": 6081.17,
+        "peak_vram_mb": 895.02
+      },
+      "oof_deepsets": {
+        "mean_ms": 0.367,
+        "std_ms": 0.0429,
+        "p50_ms": 0.3607,
+        "p95_ms": 0.449,
+        "p99_ms": 0.5163,
+        "measured_fps": 2724.51,
+        "peak_vram_mb": 895.03
+      },
+      "oof_row_rope": {
+        "mean_ms": 1.6472,
+        "std_ms": 0.1135,
+        "p50_ms": 1.6502,
+        "p95_ms": 1.8257,
+        "p99_ms": 1.8844,
+        "measured_fps": 607.11,
+        "peak_vram_mb": 895.27
+      }
+    },
+    "ufldv2_r18": {
+      "base_fp16_gpu_only": {
+        "mean_ms": 10.3694,
+        "std_ms": 0.1725,
+        "p50_ms": 10.3212,
+        "p95_ms": 10.7221,
+        "p99_ms": 10.8732,
+        "measured_fps": 96.44,
+        "peak_vram_mb": 1292.26
+      },
+      "e2e_gpu_resident_logreg": {
+        "mean_ms": 11.8027,
+        "std_ms": 0.33,
+        "p50_ms": 11.6888,
+        "p95_ms": 12.6776,
+        "p99_ms": 12.9695,
+        "measured_fps": 84.73,
+        "peak_vram_mb": 1309.74
+      },
+      "e2e_sensor_h2d_to_crc_logreg": {
+        "mean_ms": 12.4238,
+        "std_ms": 0.5886,
+        "p50_ms": 12.2408,
+        "p95_ms": 13.5351,
+        "p99_ms": 13.933,
+        "measured_fps": 80.49,
+        "peak_vram_mb": 1309.24
+      },
+      "e2e_sensor_h2d_to_polyline_plus_crc_logreg": {
+        "mean_ms": 13.7581,
+        "std_ms": 0.5263,
+        "p50_ms": 13.8105,
+        "p95_ms": 14.5287,
+        "p99_ms": 15.1795,
+        "measured_fps": 72.68,
+        "peak_vram_mb": 1309.24
+      },
+      "e2e_sensor_h2d_to_polyline_plus_crc_mlp": {
+        "mean_ms": 13.984,
+        "std_ms": 0.5343,
+        "p50_ms": 13.995,
+        "p95_ms": 14.9627,
+        "p99_ms": 15.7428,
+        "measured_fps": 71.51,
+        "peak_vram_mb": 1309.24
+      },
+      "e2e_hybrid_cpu_410x148_polyline_plus_crc_logreg": {
+        "mean_ms": 15.977,
+        "std_ms": 0.6573,
+        "p50_ms": 15.8022,
+        "p95_ms": 17.0258,
+        "p99_ms": 18.5739,
+        "measured_fps": 62.59,
+        "peak_vram_mb": 1297.74
+      }
+    },
+    "seglane_r34": {
+      "base_fp16_gpu_only": {
+        "mean_ms": 5.197,
+        "std_ms": 0.3208,
+        "p50_ms": 5.0839,
+        "p95_ms": 5.9114,
+        "p99_ms": 6.2331,
+        "measured_fps": 192.42,
+        "peak_vram_mb": 969.29
+      },
+      "e2e_gpu_resident_logreg": {
+        "mean_ms": 6.8638,
+        "std_ms": 0.6313,
+        "p50_ms": 6.7137,
+        "p95_ms": 7.7223,
+        "p99_ms": 9.1816,
+        "measured_fps": 145.69,
+        "peak_vram_mb": 983.61
+      },
+      "e2e_sensor_h2d_to_crc_logreg": {
+        "mean_ms": 7.2544,
+        "std_ms": 0.5325,
+        "p50_ms": 7.1484,
+        "p95_ms": 8.1542,
+        "p99_ms": 8.9587,
+        "measured_fps": 137.85,
+        "peak_vram_mb": 982.29
+      },
+      "e2e_sensor_h2d_to_polyline_plus_crc_logreg": {
+        "mean_ms": 7.7097,
+        "std_ms": 0.6331,
+        "p50_ms": 7.5889,
+        "p95_ms": 9.1307,
+        "p99_ms": 9.5658,
+        "measured_fps": 129.71,
+        "peak_vram_mb": 982.29
+      },
+      "e2e_sensor_h2d_to_polyline_plus_crc_mlp": {
+        "mean_ms": 7.8363,
+        "std_ms": 0.5831,
+        "p50_ms": 7.7634,
+        "p95_ms": 8.8091,
+        "p99_ms": 9.6781,
+        "measured_fps": 127.61,
+        "peak_vram_mb": 982.29
+      },
+      "e2e_hybrid_cpu_410x148_polyline_plus_crc_logreg": {
+        "mean_ms": 10.0321,
+        "std_ms": 0.5824,
+        "p50_ms": 9.9325,
+        "p95_ms": 11.1409,
+        "p99_ms": 11.6492,
+        "measured_fps": 99.68,
+        "peak_vram_mb": 970.8
+      }
+    },
+    "cpu_image_stats": {
+      "deployed_resize_plus_410x148": {
+        "mean_ms": 2.0507,
+        "std_ms": 0.1286,
+        "p50_ms": 2.0355,
+        "p95_ms": 2.2565,
+        "p99_ms": 2.4373,
+        "measured_fps": 487.63
+      },
+      "stats_410x148_only": {
+        "mean_ms": 0.5672,
+        "std_ms": 0.0533,
+        "p50_ms": 0.555,
+        "p95_ms": 0.6711,
+        "p99_ms": 0.7271,
+        "measured_fps": 1762.95
+      },
+      "unoptimized_native_1640x590": {
+        "mean_ms": 13.9402,
+        "std_ms": 0.5756,
+        "p50_ms": 13.858,
+        "p95_ms": 14.8987,
+        "p99_ms": 15.8126,
+        "measured_fps": 71.74
+      }
+    },
+    "standalone_peak_vram_mb": {
+      "ufldv2_standalone_e2e_peak_vram_mb": 1211.38,
+      "seglane_standalone_e2e_peak_vram_mb": 180.68
+    }
+  }
+}

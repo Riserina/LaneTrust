@@ -1,0 +1,86 @@
+{
+  "seed": 42,
+  "session_gap_minutes": 5,
+  "protocol_note": "Official CULane train+val re-pooled because official val is 100% driver_23 from a single continuous drive (drv23_0517_s000) overlapping official train. train, select, and (cal U test_in) are strictly session-disjoint; cal and test_in are exchangeable 3-min clip units within held-out sessions.",
+  "splits": {
+    "train": {
+      "frames": 50938,
+      "clips": 397,
+      "sessions": 20,
+      "drivers": {
+        "driver_161_90frame": 9692,
+        "driver_182_30frame": 9690,
+        "driver_23_30frame": 31556
+      }
+    },
+    "select": {
+      "frames": 17418,
+      "clips": 121,
+      "sessions": 5,
+      "drivers": {
+        "driver_161_90frame": 2057,
+        "driver_182_30frame": 2700,
+        "driver_23_30frame": 12661
+      }
+    },
+    "select_fit": {
+      "frames": 7329,
+      "clips": 48,
+      "sessions": 5,
+      "drivers": {
+        "driver_161_90frame": 557,
+        "driver_182_30frame": 900,
+        "driver_23_30frame": 5872
+      }
+    },
+    "select_cal": {
+      "frames": 4860,
+      "clips": 37,
+      "sessions": 5,
+      "drivers": {
+        "driver_161_90frame": 900,
+        "driver_182_30frame": 720,
+        "driver_23_30frame": 3240
+      }
+    },
+    "select_val": {
+      "frames": 5229,
+      "clips": 36,
+      "sessions": 5,
+      "drivers": {
+        "driver_161_90frame": 600,
+        "driver_182_30frame": 1080,
+        "driver_23_30frame": 3549
+      }
+    },
+    "cal": {
+      "frames": 15033,
+      "clips": 120,
+      "sessions": 9,
+      "drivers": {
+        "driver_161_90frame": 3198,
+        "driver_182_30frame": 2880,
+        "driver_23_30frame": 8955
+      }
+    },
+    "test_in": {
+      "frames": 15166,
+      "clips": 121,
+      "sessions": 9,
+      "drivers": {
+        "driver_161_90frame": 3286,
+        "driver_182_30frame": 2520,
+        "driver_23_30frame": 9360
+      }
+    }
+  },
+  "checksums": {
+    "culane_train.txt": "2a3084ab1ac8d411",
+    "culane_select.txt": "3b91ef7b264d8694",
+    "culane_select_fit.txt": "7f00c421f5f1da3f",
+    "culane_select_cal.txt": "84a0f9875215aa77",
+    "culane_select_val.txt": "a6631dd35ff63c6e",
+    "culane_cal.txt": "38d5d7e767856c1c",
+    "culane_test_in.txt": "b64055c5f934e68e"
+  }
+}

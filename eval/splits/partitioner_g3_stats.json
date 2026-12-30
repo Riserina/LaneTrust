@@ -1,0 +1,11 @@
+{
+  "G": 3,
+  "group_names": [
+    "low_light",
+    "degraded_day",
+    "clear_day"
+  ],
+  "lum_thresh": 0.27958981808274985,
+  "edge_thresh": 0.02135418334768878,
+  "glare_thresh": 0.025372704850644013
+}
